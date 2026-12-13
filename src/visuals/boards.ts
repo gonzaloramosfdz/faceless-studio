@@ -18,6 +18,9 @@ import { DataCrossBoard } from '../puzzles/data-cross/Board';
 import { GeoSizeBoard } from '../puzzles/geo-size/Board';
 import { GeoLengthBoard } from '../puzzles/geo-length/Board';
 import { GeoBordersBoard } from '../puzzles/geo-borders/Board';
+import { IllusionBoard } from '../puzzles/illusion/Board';
+import { CountShapesBoard } from '../puzzles/count-shapes/Board';
+import { MatchsticksBoard } from '../puzzles/matchsticks/Board';
 
 export type BoardProps = { puzzle: Puzzle<any>; timeline: Timeline; size: number };
 
@@ -41,4 +44,7 @@ export const boards: Record<string, React.FC<BoardProps>> = {
   'geo-size': GeoSizeBoard,
   'geo-length': GeoLengthBoard,
   'geo-borders': GeoBordersBoard,
+  illusion: IllusionBoard,
+  'count-shapes': CountShapesBoard,
+  matchsticks: MatchsticksBoard,
 };

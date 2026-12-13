@@ -17,6 +17,9 @@ import { dataCross } from './data-cross';
 import { geoSize } from './geo-size';
 import { geoLength } from './geo-length';
 import { geoBorders } from './geo-borders';
+import { illusion } from './illusion';
+import { countShapes } from './count-shapes';
+import { matchsticks } from './matchsticks';
 import { storyFamilies } from '../stories';
 
 export const families: Record<string, Family<any>> = {
@@ -38,5 +41,8 @@ export const families: Record<string, Family<any>> = {
   [geoSize.id]: geoSize,
   [geoLength.id]: geoLength,
   [geoBorders.id]: geoBorders,
+  [illusion.id]: illusion,
+  [countShapes.id]: countShapes,
+  [matchsticks.id]: matchsticks,
   ...Object.fromEntries(storyFamilies.map((f) => [f.id, f])),
 };
