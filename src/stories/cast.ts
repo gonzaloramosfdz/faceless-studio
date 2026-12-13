@@ -40,7 +40,10 @@ function person(r: R, names: string[], he: 'he' | 'she', voices: string[], hats:
   taken.add(name);
   const voice = r.pick(voices.filter((v) => !taken.has(v)));
   taken.add(voice);
-  return { name, he, voice, look: { skin: r.pick(SKIN), shirt: r.pick(SHIRT), pants: r.pick(PANTS), hat: r.pick(hats), hatColor: r.pick(HATC) } };
+  // Every character in a story wears a different shirt, so viewers can tell them apart.
+  const shirt = r.pick(SHIRT.filter((c) => !taken.has(c)));
+  taken.add(shirt);
+  return { name, he, voice, look: { skin: r.pick(SKIN), shirt, pants: r.pick(PANTS), hat: r.pick(hats), hatColor: r.pick(HATC) } };
 }
 
 /** Hero, rival and friend for one story, all different names and voices. */

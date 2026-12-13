@@ -140,7 +140,8 @@ export const StoryVideo: React.FC<{ puzzle: Puzzle<StoryParams>; timeline: Timel
             const dir = a.dir ?? (a.x <= 0.5 ? 1 : -1);
             const walking = a.toX !== undefined && (a.action === 'walk' || a.action === 'run' || a.action === 'sneak');
             const d = walking ? Math.sign((a.toX ?? a.x) - a.x) || dir : dir;
-            const drop = a.action === 'fall' ? Math.max(0, t - 8) ** 2 * 0.9 : 0;
+            // Falls far enough to read as a fall, but stays in the shot.
+            const drop = a.action === 'fall' ? Math.min(240, Math.max(0, t - 10) ** 2 * 0.3) : 0;
             return (
               <g key={k} transform={`translate(${x},${GROUND + 6 + drop}) scale(${SCALE * d},${SCALE})`}>
                 <ellipse cx={0} cy={0} rx={22} ry={4} fill="rgba(0,0,0,0.25)" />
