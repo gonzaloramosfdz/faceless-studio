@@ -5,6 +5,9 @@ Checked 2026-11-11. Items marked [unverified] must be confirmed on the linked pa
 | Asset | License | Source | Notes |
 |---|---|---|---|
 | Remotion | Remotion License, free for individuals | https://github.com/remotion-dev/remotion/blob/main/LICENSE.md | A company of 4+ people needs a paid license |
+| three.js | MIT | https://github.com/mrdoob/three.js/blob/dev/LICENSE | 3D for the story shorts |
+| @react-three/fiber | MIT | https://github.com/pmndrs/react-three-fiber/blob/master/LICENSE | |
+| 3D characters, worlds and textures | original | `src/visuals/story3d/` | Built from boxes and canvas drawings by our own code; no game assets, logos or faces |
 | Kokoro-82M model weights and voices | Apache 2.0 | https://huggingface.co/hexgrad/Kokoro-82M | Stock voice; no real person's voice is cloned |
 | kokoro-onnx runtime | [unverified] | https://github.com/thewh1teagle/kokoro-onnx | |
 | espeak-ng (used by Kokoro) | GPLv3 | https://huggingface.co/hexgrad/Kokoro-82M | Used as a tool, not redistributed |

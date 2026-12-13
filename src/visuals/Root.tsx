@@ -2,10 +2,10 @@ import React from 'react';
 import { Composition } from 'remotion';
 import type { VideoProps } from '../core/types';
 import { Shell } from './Shell';
-import { StoryVideo } from './story/StoryVideo';
+import { StoryVideo3D } from './story3d/StoryVideo3D';
 
 const Puzzle = Shell as unknown as React.FC<Record<string, unknown>>;
-const Story = StoryVideo as unknown as React.FC<Record<string, unknown>>;
+const Story = StoryVideo3D as unknown as React.FC<Record<string, unknown>>;
 
 const meta = ({ props }: { props: Record<string, unknown> }) => {
   const p = props as unknown as VideoProps;

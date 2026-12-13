@@ -73,14 +73,14 @@ export async function renderVideo(o: RenderOptions): Promise<RenderResult> {
   const browserExecutable = process.env.CHROME_PATH || undefined;
   if (!browserExecutable) await ensureBrowser();
   const serveUrl = o.serveUrl ?? (await timed('bundle', makeBundle));
-  const composition = await selectComposition({ serveUrl, id: story ? 'Story' : 'Puzzle', inputProps, browserExecutable });
+  const composition = await selectComposition({ serveUrl, id: story ? 'Story' : 'Puzzle', inputProps, browserExecutable, chromiumOptions: { gl: story ? 'swangle' : undefined } });
   const silent = path.join(work, 'silent.mp4');
   await timed('render', () =>
-    renderMedia({ composition, serveUrl, codec: 'h264', outputLocation: silent, inputProps, browserExecutable, crf: 20, muted: true }),
+    renderMedia({ composition, serveUrl, codec: 'h264', outputLocation: silent, inputProps, browserExecutable, crf: 20, muted: true, chromiumOptions: { gl: story ? 'swangle' : undefined } }),
   );
   const thumbnail = path.join(outDir, `${o.name}.jpg`);
   await timed('thumbnail', () =>
-    renderStill({ composition, serveUrl, inputProps, browserExecutable, frame: timeline.countdown.from + 5, output: thumbnail, imageFormat: 'jpeg' }),
+    renderStill({ composition, serveUrl, inputProps, browserExecutable, frame: timeline.countdown.from + 5, output: thumbnail, imageFormat: 'jpeg', chromiumOptions: { gl: story ? 'swangle' : undefined } }),
   );
   const video = path.join(outDir, `${o.name}.mp4`);
   await timed('mux', () =>

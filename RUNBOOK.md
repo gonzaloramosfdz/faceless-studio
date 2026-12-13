@@ -15,7 +15,7 @@ Scheduled runs only happen while the repo variable `SCHEDULE_ENABLED` is `true`.
 
 ## What the channel posts
 
-Two Roblox-style story shorts a day: original blocky characters, a narrator and character voices, big captions and music, all made by code. The repo variable `CONTENT` switches it: `stories` (default) or `puzzles` for the old physics puzzles.
+Two Roblox-style story shorts a day, rendered in real 3D: original blocky toy figures in block worlds, name tags and chat bubbles over heads, a narrator and character voices, word-by-word captions and music, all made by code. A story video takes about 7 minutes to render on a GitHub runner (software WebGL, no GPU needed). The repo variable `CONTENT` switches it: `stories` (default) or `puzzles` for the old physics puzzles.
 
 ## Pause and resume
 

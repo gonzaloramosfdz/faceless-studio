@@ -25,7 +25,7 @@ Node 22 + TypeScript (tsx), Remotion 4 for visuals, Python (kokoro-onnx) for voi
 ## How a story works
 - `src/stories/`: `worlds.ts` (7 places, each its own planner family `story-<world>`), `arcs.ts` (6 story types; each beat is one sentence and one shot: actors, actions, faces, effects), `cast.ts` (names, pronouns, Kokoro voices, looks), `index.ts` (families, token filling, title/description/tags).
 - Idea = `story-<world>:<arc>` (42 ideas). Two stories a day, never two in the same world on one day, no idea twice within 12 days.
-- `src/visuals/story/`: `Blocky.tsx` (character + poses), `World.tsx` (backgrounds), `StoryVideo.tsx` (camera punch-ins, captions, name tags, effects). Composition id `Story`.
+- `src/visuals/story3d/`: real 3D with three.js through `@remotion/three`. `Avatar.tsx` (blocky toy figure, painted faces, hats, poses), `Worlds3D.tsx` (the 7 block worlds, lights, sky), `StoryVideo3D.tsx` (one camera move per sentence, name tags over heads, chat bubbles for spoken lines, word-by-word narrator captions, effects), `textures.ts` (canvas-drawn studs, faces, lava, signs). Composition id `Story`. Story renders need WebGL: `chromiumOptions.gl = 'swangle'` (software, no GPU), about 7 minutes per 45 s video on 4 cores. Dev stills without voices: `work/` is gitignored, see RUNBOOK.
 - `buildStoryTimeline` in `src/core/timeline.ts`: one shot per sentence; SFX follow each shot's effects; `music: 'story'` picks the upbeat bed in `mix.py`.
 - To add variety: add an arc to `ARCS` (every beat needs at least one actor) or a world to `WORLDS` plus its drawing in `World.tsx`, then `npm test`.
 

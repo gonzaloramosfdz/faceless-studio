@@ -9,6 +9,7 @@ None installed. The `gh` CLI covers the repo, secrets, issues and workflow runs,
 | Tool | Source | Purpose |
 |---|---|---|
 | Remotion 4.0.542 | npm | Renders the animation |
+| three.js 0.170, @react-three/fiber 8, @remotion/three | npm (MIT) | 3D scenes for the story shorts |
 | React 18.3.1 | npm | Required by Remotion |
 | @fontsource/inter | npm | Font files |
 | tsx, TypeScript | npm | Runs the TypeScript code |

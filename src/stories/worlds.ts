@@ -1,5 +1,5 @@
 // The places a story can happen. Each world is its own planner family (story-<id>), so a day's two posts never share a world.
-// Words only: the look of each world is drawn in src/visuals/story/World.tsx.
+// Words only: the look of each world is built in 3D in src/visuals/story3d/Worlds3D.tsx.
 
 export interface World {
   id: string;

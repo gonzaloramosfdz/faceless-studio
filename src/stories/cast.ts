@@ -18,7 +18,8 @@ export interface Person {
   look: Look;
 }
 
-const SKIN = ['#f2c7a0', '#e0ac82', '#c68a5d', '#8d5a3b', '#f7d9bd', '#b07650'];
+// Includes the bright toy yellow that blocky game avatars are known for.
+const SKIN = ['#f5cd30', '#f2c7a0', '#e0ac82', '#c68a5d', '#8d5a3b', '#f5cd30', '#b07650'];
 const SHIRT = ['#e63946', '#2a9d8f', '#3a86ff', '#ff9f1c', '#8338ec', '#06d6a0', '#ef476f', '#118ab2', '#f4a261', '#43aa8b'];
 const PANTS = ['#1d3557', '#264653', '#3d405b', '#2b2d42', '#5c4033', '#22223b', '#0b3954'];
 const HATC = ['#ffbe0b', '#fb5607', '#ff006e', '#3a86ff', '#111111', '#7b2cbf', '#2ec4b6', '#e9ecef'];
