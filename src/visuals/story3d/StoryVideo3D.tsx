@@ -91,7 +91,9 @@ function cameraFor(beat: Beat, i: number, t: number, len: number, fx: Set<Effect
     const f = facingOf(actors[0], actors);
     const k2 = Math.min(1, Math.max(0, t - 4) / 14);
     target.add(new THREE.Vector3(-Math.cos(f) * 2.4 * k2, -1.6 * k2, Math.sin(f) * 2.4 * k2));
-    height -= 1.2 * k2;
+    // a little higher and further back than a talking shot, so the whole body stays in frame
+    dist = Math.max(dist, 15);
+    height = Math.max(height, 6) - 1.2 * k2;
   }
   // Slow push-in and drift across the shot.
   dist *= punch * (1 - 0.1 * k);

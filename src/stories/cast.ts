@@ -20,7 +20,8 @@ export interface Person {
 
 // Includes the bright toy yellow that blocky game avatars are known for.
 const SKIN = ['#f5cd30', '#f2c7a0', '#e0ac82', '#c68a5d', '#8d5a3b', '#f5cd30', '#b07650'];
-const SHIRT = ['#e63946', '#2a9d8f', '#3a86ff', '#ff9f1c', '#8338ec', '#06d6a0', '#ef476f', '#118ab2', '#f4a261', '#43aa8b'];
+// Clearly different shirt colours (no two greens or two blues), so a cast never looks alike.
+const SHIRT = ['#e63946', '#3a86ff', '#ff9f1c', '#8338ec', '#06d6a0', '#ff5dc8', '#f1f1f1', '#8d99ae'];
 const PANTS = ['#1d3557', '#264653', '#3d405b', '#2b2d42', '#5c4033', '#22223b', '#0b3954'];
 const HATC = ['#ffbe0b', '#fb5607', '#ff006e', '#3a86ff', '#111111', '#7b2cbf', '#2ec4b6', '#e9ecef'];
 
@@ -44,7 +45,13 @@ function person(r: R, names: string[], he: 'he' | 'she', voices: string[], hats:
   // Every character in a story wears a different shirt, so viewers can tell them apart.
   const shirt = r.pick(SHIRT.filter((c) => !taken.has(c)));
   taken.add(shirt);
-  return { name, he, voice, look: { skin: r.pick(SKIN), shirt, pants: r.pick(PANTS), hat: r.pick(hats), hatColor: r.pick(HATC) } };
+  // Hats and hat colours differ too where the pools allow it.
+  const hatPool = hats.filter((h) => h === 'none' || !taken.has(`hat:${h}`));
+  const hat = r.pick(hatPool.length ? hatPool : hats);
+  taken.add(`hat:${hat}`);
+  const hatColor = r.pick(HATC.filter((c) => !taken.has(`hatc:${c}`)));
+  taken.add(`hatc:${hatColor}`);
+  return { name, he, voice, look: { skin: r.pick(SKIN), shirt, pants: r.pick(PANTS), hat, hatColor } };
 }
 
 /** Hero, rival and friend for one story, all different names and voices. */
