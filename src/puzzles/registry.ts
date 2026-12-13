@@ -8,6 +8,7 @@ import { projectile } from './projectile';
 import { collision } from './collision';
 import { rampRace } from './ramp-race';
 import { pendulum } from './pendulum';
+import { storyFamilies } from '../stories';
 
 export const families: Record<string, Family<any>> = {
   [magicSquare.id]: magicSquare,
@@ -19,4 +20,5 @@ export const families: Record<string, Family<any>> = {
   [collision.id]: collision,
   [rampRace.id]: rampRace,
   [pendulum.id]: pendulum,
+  ...Object.fromEntries(storyFamilies.map((f) => [f.id, f])),
 };

@@ -6,12 +6,16 @@ How to operate the channel once it is running. Everything here works from a phon
 
 | Workflow | When (Monterrey time) | What it does |
 |---|---|---|
-| Post | 11:30 and 17:30 daily | Renders the next planned puzzle and publishes it |
-| Weekly batch | Sunday 03:17 | Stats report issue, plans the next 14 posts (long-form video only if `LONGFORM_ENABLED` is `true`) |
+| Post | 12:00 and 15:00 daily (catch-up runs 18:30 and 21:00) | Renders the next planned story and publishes it; plans 7 days itself if the queue is empty |
+| Weekly batch | Sunday 03:17 | Stats report issue, plans the next 14 stories (long-form video only if `LONGFORM_ENABLED` is `true`) |
 | Login check | 1st and 15th of the month | Tests the YouTube and Instagram logins and renews the Instagram token |
 | Publish approved | Only when you run it | Publishes a post waiting in the review queue |
 
 Scheduled runs only happen while the repo variable `SCHEDULE_ENABLED` is `true`.
+
+## What the channel posts
+
+Two Roblox-style story shorts a day: original blocky characters, a narrator and character voices, big captions and music, all made by code. The repo variable `CONTENT` switches it: `stories` (default) or `puzzles` for the old physics puzzles.
 
 ## Pause and resume
 
@@ -47,7 +51,7 @@ A failed run retries once, then opens an issue titled "Pipeline failure: …" wi
 | `graph.instagram.com … 190` or `OAuthException` | Instagram token expired or revoked | "Refresh tokens" below |
 | `quotaExceeded` or `uploadLimitExceeded` | YouTube daily limit hit | Wait a day; nothing else to do |
 | `nothing due` with 0 items queued | The queue is empty | Run Weekly batch with dry run off |
-| `puzzle changed since it was planned` | Puzzle code was edited after planning | Run Weekly batch again; delete the stale entry from `data/queue.json` |
+| `puzzle changed since it was planned` | Story or puzzle code was edited after planning | Set `data/queue.json` to `[]`; the next Post run plans a fresh week |
 | `Instagram processing failed` | Meta rejected the video file | Re-run once; if it repeats, open a maintenance session |
 | Render or `npm ci` errors | Dependency or runner change | Open a maintenance session |
 

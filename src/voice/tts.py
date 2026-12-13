@@ -11,7 +11,10 @@ def main(job_path, out_dir):
     os.makedirs(out_dir, exist_ok=True)
     out = {}
     for line in job["lines"]:
-        samples, sr = k.create(line["text"], voice=voice, speed=job.get("speed", 1.05), lang="en-us")
+        v = line.get("voice") or voice
+        # Stories: the narrator reads a little faster, characters a little faster still, like the genre.
+        speed = job.get("speed", 1.05) if not line.get("speaker") else (1.12 if line["speaker"] == "N" else 1.16)
+        samples, sr = k.create(line["text"], voice=v, speed=speed, lang="en-us")
         path = os.path.join(out_dir, f"{line['id']}.wav")
         sf.write(path, samples, sr)
         out[line["id"]] = {"file": path, "seconds": len(samples) / sr}

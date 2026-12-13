@@ -8,6 +8,8 @@ export function youtubeMeta(item: QueueItem) {
     title: `${item.title} #shorts`.slice(0, 100),
     description: `${item.description}\n\n${hashtags(item.tags)}`,
     tags: item.tags,
+    // 1 = Film & Animation for stories, 27 = Education for puzzles.
+    categoryId: item.family.startsWith('story-') ? '1' : '27',
   };
 }
 /** Instagram takes a single caption. */

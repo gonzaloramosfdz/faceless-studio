@@ -8,6 +8,10 @@ export interface Line {
   kind: LineKind;
   text: string;
   step?: number;
+  /** Voice id for this sentence (stories give each character a voice). Default: the narrator. */
+  voice?: string;
+  /** Who says it in a story: N narrator, H hero, R rival, F friend. */
+  speaker?: string;
 }
 
 /** A puzzle produced by a generator and checked by its solver. The LLM never edits this. */
@@ -45,7 +49,7 @@ export interface TimedLine extends Line {
   audio: string;
 }
 
-export type SfxEvent = { type: 'tick' | 'pop' | 'chime'; frame: number };
+export type SfxEvent = { type: 'tick' | 'pop' | 'chime' | 'whoosh' | 'coin' | 'fail' | 'boom' | 'sparkle' | 'cheer'; frame: number };
 
 export interface Timeline {
   fps: number;
@@ -55,6 +59,8 @@ export interface Timeline {
   /** Frame at which each solver step becomes visible. */
   reveals: number[];
   sfx: SfxEvent[];
+  /** Music style for the mix. Default: the calm puzzle bed. */
+  music?: 'puzzle' | 'story';
 }
 
 export interface VideoProps {

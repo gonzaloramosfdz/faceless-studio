@@ -1,11 +1,12 @@
 name: Post
-# Renders one puzzle and publishes it. Runs four times a day; times are in UTC (Monterrey is UTC-6 all year).
+# Renders one story short and publishes it. Two posts are planned per day; the job runs four times so a failed run is retried.
+# Times are in UTC (Monterrey is UTC-6 all year).
 on:
   schedule:
-    - cron: "30 14 * * *" # 08:30 Monterrey, slot 1
-    - cron: "30 18 * * *" # 12:30 Monterrey, slot 2
-    - cron: "30 23 * * *" # 17:30 Monterrey, slot 3
-    - cron: "0 3 * * *"   # 21:00 Monterrey, slot 4
+    - cron: "0 18 * * *"  # 12:00 Monterrey: first post of the day
+    - cron: "0 21 * * *"  # 15:00 Monterrey: second post of the day
+    - cron: "30 0 * * *"  # 18:30 Monterrey: catch-up if an earlier run failed
+    - cron: "0 3 * * *"   # 21:00 Monterrey: catch-up
   workflow_dispatch:
     inputs:
       dry_run:
@@ -50,12 +51,17 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           PLATFORMS: ${{ vars.PLATFORMS || 'youtube' }}
+          CONTENT: ${{ vars.CONTENT || 'stories' }}
           POST_ID: ${{ inputs.id }}
           COUNT: ${{ inputs.count || '1' }}
         run: |
           set -o pipefail
           args=()
           [ -n "$POST_ID" ] && args+=(--id "$POST_ID")
+          if [ "$DRY" != "true" ]; then
+            # Never run dry: if nothing is waiting, plan the next 7 days (2 stories a day) first.
+            npx tsx src/cli/batch.ts --days 7 --start "$(TZ=America/Monterrey date +%F)" --if-empty 2>&1 | tee run.log
+          fi
           if [ "$DRY" = "true" ]; then
             args+=(--dry-run)
             # A dry run on an empty queue plans one day first; nothing is committed.

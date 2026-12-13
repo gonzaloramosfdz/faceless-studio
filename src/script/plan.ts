@@ -4,6 +4,13 @@ import { rng } from '../core/rng';
 import { daysBetween } from '../core/util';
 import { categoryOf } from '../core/categories';
 import { IDEA_GAP_DAYS, MAX_PER_CATEGORY_PER_DAY, SLOTS, ideaOf, type QueueItem } from './queue';
+import { isStory } from '../stories';
+
+/** What the channel posts: Roblox-style story shorts (default) or the older physics puzzles. Repo variable CONTENT. */
+export type Content = 'stories' | 'puzzles';
+export const CONTENT: Content = process.env.CONTENT === 'puzzles' ? 'puzzles' : 'stories';
+/** Posts planned per day. Stories: 2 a day, each in a different world. Puzzles: 2 a day (all current families are physics, capped at 2). */
+export const POSTS_PER_DAY: Record<Content, number> = { stories: 2, puzzles: 2 };
 
 /** Families in the daily rotation. Others stay in the code but are not scheduled. */
 export const ROTATION_EXCLUDE = new Set(['magic-square']);
@@ -13,6 +20,7 @@ export interface PlanInput {
   past: Pick<QueueItem, 'key' | 'idea' | 'date' | 'family'>[]; // history + still-queued items
   weights: Record<string, number>; // family -> weight from analytics, default 1
   seedBase: number;
+  content?: Content;
 }
 export interface Planned {
   date: string;
@@ -24,10 +32,10 @@ export interface Planned {
 }
 
 /** Finds every idea each family can produce by sampling seeds. */
-export function discoverIdeas(sample = 400): Map<string, { family: string; seeds: number[] }> {
+export function discoverIdeas(sample = 400, content: Content = CONTENT): Map<string, { family: string; seeds: number[] }> {
   const ideas = new Map<string, { family: string; seeds: number[] }>();
   for (const [id, family] of Object.entries(families)) {
-    if (ROTATION_EXCLUDE.has(id)) continue;
+    if (ROTATION_EXCLUDE.has(id) || isStory(id) !== (content === 'stories')) continue;
     for (let seed = 1; seed <= sample; seed++) {
       const idea = ideaOf(family.generate(seed).key);
       if (!ideas.has(idea)) ideas.set(idea, { family: id, seeds: [] });
@@ -38,7 +46,8 @@ export function discoverIdeas(sample = 400): Map<string, { family: string; seeds
 
 export function plan(input: PlanInput): { items: Planned[]; warnings: string[] } {
   const r = rng(input.seedBase);
-  const ideas = discoverIdeas();
+  const content = input.content ?? CONTENT;
+  const ideas = discoverIdeas(400, content);
   const usedKeys = new Set(input.past.map((p) => p.key));
   const lastUsed = new Map<string, string>();
   for (const p of input.past) if (!lastUsed.has(p.idea) || lastUsed.get(p.idea)! < p.date) lastUsed.set(p.idea, p.date);
@@ -48,7 +57,7 @@ export function plan(input: PlanInput): { items: Planned[]; warnings: string[] }
   for (const date of input.dates) {
     const today = new Set<string>();
     const perCategory = new Map<string, number>();
-    for (const slot of SLOTS) {
+    for (const slot of SLOTS.slice(0, POSTS_PER_DAY[content])) {
       // Rest time of each idea in days; an idea never used counts as fully rested.
       const scored = [...ideas.entries()]
         // A family appears once a day and no category more than MAX_PER_CATEGORY_PER_DAY times.

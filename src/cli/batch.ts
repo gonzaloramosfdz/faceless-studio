@@ -4,10 +4,17 @@ import { families } from '../puzzles/registry';
 import { arg, localDate, readJson } from '../core/util';
 import { plan } from '../script/plan';
 import { loadHistory, loadQueue, saveQueue, type QueueItem } from '../script/queue';
-import { wordBatch } from '../script/wording';
+import { wordBatch, type Wording } from '../script/wording';
+import { isStory, storyWording } from '../stories';
+import { flag } from '../core/util';
 
 const days = Number(arg('days', '7'));
 const queue = loadQueue().filter((q) => q.status === 'queued' || q.status === 'review');
+// --if-empty: plan only when nothing is waiting (used by the daily post job so an empty queue never stops posting).
+if (flag('if-empty') && queue.some((q) => q.status === 'queued')) {
+  console.log(`queue has ${queue.filter((q) => q.status === 'queued').length} posts waiting; nothing to plan`);
+  process.exit(0);
+}
 const history = loadHistory();
 const lastPlanned = [...queue.map((q) => q.date), localDate()].sort().pop()!;
 const start = arg('start') ?? localDate(new Date(lastPlanned + 'T12:00:00Z'), 1);
@@ -24,7 +31,10 @@ const drafts = items.map((it) => {
   const puzzle = families[it.family].generate(it.seed);
   return { id: `${it.date}-${it.slot}`, it, puzzle, lines: families[it.family].narrate(puzzle) };
 });
-const wording = await wordBatch(drafts);
+const wording: Record<string, Wording> = {
+  ...(drafts.some((d) => !isStory(d.it.family)) ? await wordBatch(drafts.filter((d) => !isStory(d.it.family))) : {}),
+  ...Object.fromEntries(drafts.filter((d) => isStory(d.it.family)).map((d) => [d.id, storyWording(d.puzzle as any, d.lines)])),
+};
 const fresh: QueueItem[] = drafts.map(({ id, it }) => {
   const w = wording[id];
   return { id, ...it, lines: w.lines, title: w.title, description: w.description, tags: w.tags, wording: w.source, status: 'queued', platforms: {} };

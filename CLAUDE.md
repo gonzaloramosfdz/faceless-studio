@@ -1,10 +1,11 @@
 # faceless-studio
 
-Automated physics puzzle channel ("predict, then watch"). English. YouTube Shorts only for now; Instagram Reels is built but off (repo variable `PLATFORMS`, default `youtube`; set `youtube,instagram` to add it). Facebook and TikTok dropped. Weekly long-form is built but off (`LONGFORM_ENABLED`). Budget $0. Public repo. Full plan: PLAN.md. Research cache: research/ (reuse if under 30 days old).
+Automated channel of Roblox-style animated story shorts (original blocky characters, narrator plus character voices, captions). The older physics puzzles ("predict, then watch") are still in the code and come back with the repo variable `CONTENT=puzzles`. English. YouTube Shorts only for now; Instagram Reels is built but off (repo variable `PLATFORMS`, default `youtube`; set `youtube,instagram` to add it). Facebook and TikTok dropped. Weekly long-form is built but off (`LONGFORM_ENABLED`). Budget $0. Public repo. Full plan: PLAN.md. Research cache: research/ (reuse if under 30 days old).
 
 ## Rules that always apply
 - The daily pipeline is plain code. No Claude session, no extensions.
 - Code generates and solves every puzzle. The LLM only words narration and metadata; a template is the fallback.
+- Stories are built by code from a seed (world, arc, cast, wording choices). No Roblox assets, logos or the Roblox name in titles or on screen; the description says the channel is not affiliated with Roblox.
 - Never commit, print or log secrets. Check `.gitignore` before each commit. Rendered media never enters the repo.
 - Official platform APIs only. No paid tools.
 - Stop and ask before: first push, enabling schedules, publishing outside the review flow, anything needing app review.
@@ -15,11 +16,18 @@ Node 22 + TypeScript (tsx), Remotion 4 for visuals, Python (kokoro-onnx) for voi
 ## Commands
 - `npm test` runs every family's solver tests plus planner and wording tests.
 - `npm run models` downloads the voice model into models/.
-- `npm run make -- --family <id> --seed <n> --out output/test [--layout landscape]` renders one video.
-- `npx tsx src/cli/batch.ts --days 7` plans posts into data/queue.json (LLM wording if GITHUB_TOKEN is set, else template).
+- `npm run make -- --family <id> --seed <n> --out output/test [--layout landscape]` renders one video (stories: `--family story-obby`).
+- `npx tsx src/cli/batch.ts --days 7 [--if-empty]` plans posts into data/queue.json (stories use template wording; puzzles try the LLM if GITHUB_TOKEN is set).
 - `npx tsx src/cli/post.ts --dry-run` renders the next due post without uploading.
-- Local Chrome: set `CHROME_PATH` to a chrome-headless-shell binary if Remotion cannot download its own.
+- Local Chrome: set `CHROME_PATH` to a chrome-headless-shell binary if Remotion cannot download its own. In a Claude cloud session the browser hosts are blocked; `npm i @sparticuz/chromium` in a scratch folder gives one at /tmp/chromium (set LD_LIBRARY_PATH=/tmp/al2023/lib).
 - Local secrets for testing: `.env` (gitignored), run with `node --env-file=.env --import tsx <file>`.
+
+## How a story works
+- `src/stories/`: `worlds.ts` (7 places, each its own planner family `story-<world>`), `arcs.ts` (6 story types; each beat is one sentence and one shot: actors, actions, faces, effects), `cast.ts` (names, pronouns, Kokoro voices, looks), `index.ts` (families, token filling, title/description/tags).
+- Idea = `story-<world>:<arc>` (42 ideas). Two stories a day, never two in the same world on one day, no idea twice within 12 days.
+- `src/visuals/story/`: `Blocky.tsx` (character + poses), `World.tsx` (backgrounds), `StoryVideo.tsx` (camera punch-ins, captions, name tags, effects). Composition id `Story`.
+- `buildStoryTimeline` in `src/core/timeline.ts`: one shot per sentence; SFX follow each shot's effects; `music: 'story'` picks the upbeat bed in `mix.py`.
+- To add variety: add an arc to `ARCS` (every beat needs at least one actor) or a world to `WORLDS` plus its drawing in `World.tsx`, then `npm test`.
 
 ## How a puzzle works
 "Predict, then watch": setup, three choices, thinking timer, the simulation plays, one-sentence reason. Each family is `src/puzzles/<id>/index.ts` (generator + physics + template narration), `Board.tsx` (SVG simulation), `<id>.test.ts` (300 seeds checked against an independent simulation). Reference family: `freefall`.
@@ -44,6 +52,11 @@ Node 22 + TypeScript (tsx), Remotion 4 for visuals, Python (kokoro-onnx) for voi
 
 ## Measured (4-CPU machine, same size as the public-repo runner)
 - Voice about 2 s per sentence plus about 10 s model load. Render about 60 to 80 s for a 40 to 60 s video. Whole video under 2 minutes.
+
+## Status (2026-12-13)
+- Switched to story shorts on branch `roblox-stories`. Queue cleared; the Post job plans 7 days by itself when the queue is empty.
+- Posting has failed since 2026-11-19: `invalid_grant`, the YouTube refresh token expired because the Google OAuth app is still in Testing. Owner must publish the app to production and replace `YT_REFRESH_TOKEN` (SETUP.md block 2). Schedules are off (`SCHEDULE_ENABLED` is not `true`).
+- `data/review.json` already counts 5 YouTube approvals, so once the schedule is on, stories go public with no review step. Set `youtube` to 0 there to review the first stories again.
 
 ## Cloud status (2026-11-11)
 - Repo: github.com/gonzaloramosfdz/faceless-studio (public). `gh` GraphQL is blocked in Claude sessions: use `gh api` REST calls.

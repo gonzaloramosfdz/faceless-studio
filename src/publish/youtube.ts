@@ -29,6 +29,7 @@ export interface YtUpload {
   description: string;
   tags: string[];
   privacy: 'private' | 'public';
+  categoryId?: string;
 }
 
 export async function upload(u: YtUpload): Promise<{ id: string; url: string }> {
@@ -43,7 +44,7 @@ export async function upload(u: YtUpload): Promise<{ id: string; url: string }> 
       'X-Upload-Content-Length': String(size),
     },
     body: JSON.stringify({
-      snippet: { title: u.title, description: u.description, tags: u.tags, categoryId: '27', defaultLanguage: 'en' },
+      snippet: { title: u.title, description: u.description, tags: u.tags, categoryId: u.categoryId ?? '27', defaultLanguage: 'en' },
       status: { privacyStatus: u.privacy, selfDeclaredMadeForKids: false, containsSyntheticMedia: true, embeddable: true },
     }),
   });

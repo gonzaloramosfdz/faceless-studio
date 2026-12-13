@@ -5,7 +5,8 @@ import path from 'node:path';
 import { bundle } from '@remotion/bundler';
 import { ensureBrowser, renderMedia, renderStill, selectComposition } from '@remotion/renderer';
 import { families } from '../puzzles/registry';
-import { buildTimeline } from './timeline';
+import { buildStoryTimeline, buildTimeline } from './timeline';
+import { isStory, type StoryParams } from '../stories';
 import type { Line, Puzzle, VideoProps } from './types';
 
 export const ROOT = path.resolve(import.meta.dirname, '../..');
@@ -59,7 +60,10 @@ export async function renderVideo(o: RenderOptions): Promise<RenderResult> {
     execFileSync(python, [path.join(ROOT, 'src/voice/tts.py'), path.join(work, 'job.json'), work], { stdio: 'inherit' }),
   );
   const audio = JSON.parse(readFileSync(path.join(work, 'durations.json'), 'utf8'));
-  const timeline = buildTimeline(lines, audio, (puzzle.thinkSeconds ?? 6) + (o.extraThink ?? 0));
+  const story = isStory(o.family);
+  const timeline = story
+    ? buildStoryTimeline(lines, audio, (i) => (puzzle.params as StoryParams).beats[i]?.scene.fx ?? [])
+    : buildTimeline(lines, audio, (puzzle.thinkSeconds ?? 6) + (o.extraThink ?? 0));
   writeFileSync(path.join(work, 'timeline.json'), JSON.stringify(timeline));
   await timed('audio', () =>
     execFileSync(python, [path.join(ROOT, 'src/edit/mix.py'), path.join(work, 'timeline.json'), path.join(work, 'audio.wav'), String(o.seed)], { stdio: 'inherit' }),
@@ -69,7 +73,7 @@ export async function renderVideo(o: RenderOptions): Promise<RenderResult> {
   const browserExecutable = process.env.CHROME_PATH || undefined;
   if (!browserExecutable) await ensureBrowser();
   const serveUrl = o.serveUrl ?? (await timed('bundle', makeBundle));
-  const composition = await selectComposition({ serveUrl, id: 'Puzzle', inputProps, browserExecutable });
+  const composition = await selectComposition({ serveUrl, id: story ? 'Story' : 'Puzzle', inputProps, browserExecutable });
   const silent = path.join(work, 'silent.mp4');
   await timed('render', () =>
     renderMedia({ composition, serveUrl, codec: 'h264', outputLocation: silent, inputProps, browserExecutable, crf: 20, muted: true }),
