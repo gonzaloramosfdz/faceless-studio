@@ -21,6 +21,9 @@ import { GeoBordersBoard } from '../puzzles/geo-borders/Board';
 import { IllusionBoard } from '../puzzles/illusion/Board';
 import { CountShapesBoard } from '../puzzles/count-shapes/Board';
 import { MatchsticksBoard } from '../puzzles/matchsticks/Board';
+import { SpaceBoard } from '../puzzles/space/Board';
+import { ElementsBoard } from '../puzzles/elements/Board';
+import { MoneyBoard } from '../puzzles/money-math/Board';
 
 export type BoardProps = { puzzle: Puzzle<any>; timeline: Timeline; size: number };
 
@@ -47,4 +50,7 @@ export const boards: Record<string, React.FC<BoardProps>> = {
   illusion: IllusionBoard,
   'count-shapes': CountShapesBoard,
   matchsticks: MatchsticksBoard,
+  space: SpaceBoard,
+  elements: ElementsBoard,
+  'money-math': MoneyBoard,
 };

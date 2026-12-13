@@ -1,0 +1,98 @@
+{
+ "source": "NASA NSSDCA Planetary Fact Sheet (metric), https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+ "accessed": "2026-12-13",
+ "lastUpdatedBySource": "13 November 2026",
+ "notes": "dayHours = Length of Day (sunrise to sunrise). sunDistMKm = mean distance from Sun in 10^6 km (null for the Moon; its orbit is around Earth). orbitDays for the Moon is around Earth.",
+ "bodies": [
+  {
+   "name": "Mercury",
+   "diameterKm": 4879,
+   "massE24kg": 0.33,
+   "gravity": 3.7,
+   "dayHours": 4222.6,
+   "sunDistMKm": 57.9,
+   "orbitDays": 88.0,
+   "moons": 0
+  },
+  {
+   "name": "Venus",
+   "diameterKm": 12104,
+   "massE24kg": 4.87,
+   "gravity": 8.9,
+   "dayHours": 2802.0,
+   "sunDistMKm": 108.2,
+   "orbitDays": 224.7,
+   "moons": 0
+  },
+  {
+   "name": "Earth",
+   "diameterKm": 12756,
+   "massE24kg": 5.97,
+   "gravity": 9.8,
+   "dayHours": 24.0,
+   "sunDistMKm": 149.6,
+   "orbitDays": 365.2,
+   "moons": 1
+  },
+  {
+   "name": "Moon",
+   "diameterKm": 3475,
+   "massE24kg": 0.073,
+   "gravity": 1.6,
+   "dayHours": 708.7,
+   "sunDistMKm": null,
+   "orbitDays": 27.3,
+   "moons": 0
+  },
+  {
+   "name": "Mars",
+   "diameterKm": 6792,
+   "massE24kg": 0.642,
+   "gravity": 3.7,
+   "dayHours": 24.7,
+   "sunDistMKm": 228.0,
+   "orbitDays": 687.0,
+   "moons": 2
+  },
+  {
+   "name": "Jupiter",
+   "diameterKm": 142984,
+   "massE24kg": 1898,
+   "gravity": 23.1,
+   "dayHours": 9.9,
+   "sunDistMKm": 778.5,
+   "orbitDays": 4331,
+   "moons": 95
+  },
+  {
+   "name": "Saturn",
+   "diameterKm": 120536,
+   "massE24kg": 568,
+   "gravity": 9.0,
+   "dayHours": 10.7,
+   "sunDistMKm": 1432.0,
+   "orbitDays": 10747,
+   "moons": 274
+  },
+  {
+   "name": "Uranus",
+   "diameterKm": 51118,
+   "massE24kg": 86.8,
+   "gravity": 8.7,
+   "dayHours": 17.2,
+   "sunDistMKm": 2867.0,
+   "orbitDays": 30589,
+   "moons": 28
+  },
+  {
+   "name": "Neptune",
+   "diameterKm": 49528,
+   "massE24kg": 102,
+   "gravity": 11.0,
+   "dayHours": 16.1,
+   "sunDistMKm": 4515.0,
+   "orbitDays": 59800,
+   "moons": 16
+  }
+ ]
+}

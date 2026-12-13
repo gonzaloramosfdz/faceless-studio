@@ -20,6 +20,9 @@ import { geoBorders } from './geo-borders';
 import { illusion } from './illusion';
 import { countShapes } from './count-shapes';
 import { matchsticks } from './matchsticks';
+import { space } from './space';
+import { elements } from './elements';
+import { moneyMath } from './money-math';
 import { storyFamilies } from '../stories';
 
 export const families: Record<string, Family<any>> = {
@@ -44,5 +47,8 @@ export const families: Record<string, Family<any>> = {
   [illusion.id]: illusion,
   [countShapes.id]: countShapes,
   [matchsticks.id]: matchsticks,
+  [space.id]: space,
+  [elements.id]: elements,
+  [moneyMath.id]: moneyMath,
   ...Object.fromEntries(storyFamilies.map((f) => [f.id, f])),
 };
