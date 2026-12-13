@@ -119,3 +119,42 @@ export async function check(): Promise<string> {
   const rep: any = await (await http(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${start}&endDate=${end}&metrics=views`, auth)).json();
   return `channel found, scopes ok, Analytics API answered (28-day views: ${rep.rows?.[0]?.[0] ?? 0})`;
 }
+
+export interface VideoAnalytics {
+  averageViewPercentage: number;
+  averageViewDuration: number;
+  subscribersGained: number;
+}
+
+/** YouTube Analytics API v2 for one batch of video ids (keep batches at 50). Throws on HTTP failure; the caller records it. */
+export async function analyticsBatch(ids: string[], startDate: string, endDate: string): Promise<Record<string, VideoAnalytics>> {
+  if (!ids.length) return {};
+  const token = await accessToken();
+  const q = new URLSearchParams({
+    ids: 'channel==MINE',
+    startDate,
+    endDate,
+    dimensions: 'video',
+    metrics: 'averageViewPercentage,averageViewDuration,subscribersGained',
+    filters: `video==${ids.join(',')}`,
+  });
+  const res = await http(`https://youtubeanalytics.googleapis.com/v2/reports?${q}`, { headers: { Authorization: `Bearer ${token}` } });
+  return parseAnalyticsRows(await res.json());
+}
+
+/** Reads the Analytics response by column name, so a changed column order cannot shift the numbers. */
+export function parseAnalyticsRows(data: any): Record<string, VideoAnalytics> {
+  const cols: string[] = (data?.columnHeaders ?? []).map((c: any) => String(c?.name ?? ''));
+  const at = (name: string) => cols.indexOf(name);
+  const out: Record<string, VideoAnalytics> = {};
+  for (const row of data?.rows ?? []) {
+    const id = row[at('video')];
+    if (typeof id !== 'string') continue;
+    out[id] = {
+      averageViewPercentage: Number(row[at('averageViewPercentage')] ?? 0),
+      averageViewDuration: Number(row[at('averageViewDuration')] ?? 0),
+      subscribersGained: Number(row[at('subscribersGained')] ?? 0),
+    };
+  }
+  return out;
+}

@@ -12,6 +12,15 @@ import * as youtube from '../publish/youtube';
 import { PLATFORMS, REVIEW_POSTS, loadHistory, loadQueue, loadReview, saveHistory, saveQueue, type Platform, type QueueItem } from '../script/queue';
 
 const dry = flag('dry-run');
+// Fail-safe: an open issue labeled "paused" (opened after two failed runs in a row) stops posting until it is closed.
+if (!dry && process.env.GITHUB_REPOSITORY) {
+  const { gate, ghCli } = await import('../publish/failsafe');
+  const g = await gate(ghCli, process.env.GITHUB_REPOSITORY).catch(() => ({ paused: false, url: undefined }));
+  if (g.paused) {
+    console.log(`posting is paused: ${g.url} (close that issue to resume)`);
+    process.exit(0);
+  }
+}
 const queue = loadQueue();
 const today = localDate();
 const wanted = arg('id');
@@ -21,8 +30,8 @@ if (!item) {
   process.exit(queue.some((q) => q.status === 'queued') || dry ? 0 : 1); // an empty queue is a real failure
 }
 
-console.log(`posting ${item.id}: ${item.idea} (${item.wording} wording)${dry ? ' [dry run: no uploads]' : ''}`);
-const r = await renderVideo({ family: item.family, seed: item.seed, lines: item.lines, outDir: 'output/post', name: item.id });
+console.log(`posting ${item.id}: ${item.idea}${item.experiment ? ` (experiment #${item.experiment}, hook ${item.hook}, length ${item.length})` : ''} (${item.wording} wording)${dry ? ' [dry run: no uploads]' : ''}`);
+const r = await renderVideo({ family: item.family, seed: item.seed, lines: item.lines, extraThink: item.extraThink, outDir: 'output/post', name: item.id });
 item.seconds = r.seconds;
 if (r.puzzle.key !== item.key) throw new Error(`puzzle changed since it was planned: ${item.key} -> ${r.puzzle.key}`);
 console.log(`rendered ${r.seconds.toFixed(1)}s video`);

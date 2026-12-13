@@ -23,8 +23,15 @@ export interface QueueItem {
   family: string;
   seed: number;
   key: string;
-  /** `family:variant`. Never repeated within IDEA_GAP_DAYS. */
+  /** `family:variant`, the format. Never repeated within IDEA_GAP_DAYS. */
   idea: string;
+  /** Experiment post number (experiments/plan.json), if this post is part of the 50-video experiment. */
+  experiment?: number;
+  /** Variables of the post, recorded for analysis. */
+  hook?: string;
+  length?: string;
+  /** Seconds added to the family's thinking time when rendering. */
+  extraThink?: number;
   lines: Line[];
   title: string;
   description: string;
@@ -42,7 +49,8 @@ export const SLOTS = [1, 2, 3, 4] as const;
 export const SLOT_TIMES: Record<number, string> = { 1: '08:30', 2: '12:30', 3: '17:30', 4: '21:00' };
 /** Most posts from one category (physics, logic, math, chance) in a single day. */
 export const MAX_PER_CATEGORY_PER_DAY = 2;
-export const IDEA_GAP_DAYS = 12;
+/** The same format at most once per 7 days. Seeds are never reused (src/script/plan.ts). */
+export const IDEA_GAP_DAYS = 7;
 export const REVIEW_POSTS = 5;
 
 export const ideaOf = (key: string) => key.split(':').slice(0, 2).join(':');

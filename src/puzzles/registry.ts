@@ -8,6 +8,15 @@ import { projectile } from './projectile';
 import { collision } from './collision';
 import { rampRace } from './ramp-race';
 import { pendulum } from './pendulum';
+import { makeNumber } from './make-number';
+import { liars } from './liars';
+import { chance } from './chance';
+import { dataRank } from './data-rank';
+import { dataGrowth } from './data-growth';
+import { dataCross } from './data-cross';
+import { geoSize } from './geo-size';
+import { geoLength } from './geo-length';
+import { geoBorders } from './geo-borders';
 import { storyFamilies } from '../stories';
 
 export const families: Record<string, Family<any>> = {
@@ -20,5 +29,14 @@ export const families: Record<string, Family<any>> = {
   [collision.id]: collision,
   [rampRace.id]: rampRace,
   [pendulum.id]: pendulum,
+  [makeNumber.id]: makeNumber,
+  [liars.id]: liars,
+  [chance.id]: chance,
+  [dataRank.id]: dataRank,
+  [dataGrowth.id]: dataGrowth,
+  [dataCross.id]: dataCross,
+  [geoSize.id]: geoSize,
+  [geoLength.id]: geoLength,
+  [geoBorders.id]: geoBorders,
   ...Object.fromEntries(storyFamilies.map((f) => [f.id, f])),
 };

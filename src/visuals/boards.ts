@@ -9,6 +9,15 @@ import { ProjectileBoard } from '../puzzles/projectile/Board';
 import { CollisionBoard } from '../puzzles/collision/Board';
 import { RampRaceBoard } from '../puzzles/ramp-race/Board';
 import { PendulumBoard } from '../puzzles/pendulum/Board';
+import { MakeNumberBoard } from '../puzzles/make-number/Board';
+import { LiarsBoard } from '../puzzles/liars/Board';
+import { ChanceBoard } from '../puzzles/chance/Board';
+import { DataRankBoard } from '../puzzles/data-rank/Board';
+import { DataGrowthBoard } from '../puzzles/data-growth/Board';
+import { DataCrossBoard } from '../puzzles/data-cross/Board';
+import { GeoSizeBoard } from '../puzzles/geo-size/Board';
+import { GeoLengthBoard } from '../puzzles/geo-length/Board';
+import { GeoBordersBoard } from '../puzzles/geo-borders/Board';
 
 export type BoardProps = { puzzle: Puzzle<any>; timeline: Timeline; size: number };
 
@@ -23,4 +32,13 @@ export const boards: Record<string, React.FC<BoardProps>> = {
   collision: CollisionBoard,
   'ramp-race': RampRaceBoard,
   pendulum: PendulumBoard,
+  'make-number': MakeNumberBoard,
+  liars: LiarsBoard,
+  chance: ChanceBoard,
+  'data-rank': DataRankBoard,
+  'data-growth': DataGrowthBoard,
+  'data-cross': DataCrossBoard,
+  'geo-size': GeoSizeBoard,
+  'geo-length': GeoLengthBoard,
+  'geo-borders': GeoBordersBoard,
 };

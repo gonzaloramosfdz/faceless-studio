@@ -1,77 +1,114 @@
-// Weekly report: pulls stats for recent posts, saves them, sets family weights for the next batch, opens one issue.
+// Weekly analytics job: fetches YouTube metrics for every posted video (experiment and baseline), scores them,
+// writes data/analytics/videos.json and data/analytics/<date>.json, and selects or swaps formats.
+// Opens no issue: the weekly review is src/analytics/review.ts.
 // Usage: tsx src/analytics/report.ts
-import { localDate, writeJson, daysBetween } from '../core/util';
-import { openIssue } from '../publish/github';
-import { instagramStats } from '../publish/meta';
-import * as youtube from '../publish/youtube';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { localDate, writeJson } from '../core/util';
+import { loadHistory, loadQueue } from '../script/queue';
+import { EXPERIMENT_SIZE, loadPlan } from '../script/experiment';
+import { loadFormatsFile, saveFormatsFile } from '../script/formats';
 import { discoverIdeas } from '../script/plan';
-import { categoryOf } from '../core/categories';
-import { IDEA_GAP_DAYS, PLATFORMS, SLOT_TIMES, loadHistory, loadQueue, type Platform } from '../script/queue';
+import * as youtube from '../publish/youtube';
+import { experimentScored, formatScores, nicheScores, scoreVideos, type MetricsFile, type VideoMetrics, type VideoRef } from './score';
+import { decideInitial, decideSwap } from './selection';
+import { chunks, loadMetrics, loadSwapLog, saveMetrics, saveSwapLog, videoRefs } from './store';
 
-const today = localDate();
-const history = loadHistory();
-const recent = history.filter((h) => daysBetween(h.date, today) <= 28);
-const ids = (p: Platform) => recent.map((h) => h.platforms[p]?.id).filter(Boolean) as string[];
-const safe = async <T>(name: string, fn: () => Promise<T>, fallback: T): Promise<T> => {
-  try {
-    return await fn();
-  } catch (e) {
-    console.log(`[report] ${name} stats unavailable: ${(e as Error).message}`);
-    return fallback;
+const BATCH = 50;
+const msg = (e: unknown) => (e instanceof Error ? e.message : String(e)).slice(0, 300);
+
+/** Stats and analytics per video. A failed call is recorded on the video and the job carries on with the rest. */
+export interface MetricsApi {
+  stats: (ids: string[]) => Promise<Record<string, { views: number; likes: number; comments: number }>>;
+  analytics: (ids: string[], start: string, end: string) => Promise<Record<string, youtube.VideoAnalytics>>;
+}
+const liveApi: MetricsApi = { stats: youtube.stats, analytics: youtube.analyticsBatch };
+
+export async function collectMetrics(refs: VideoRef[], today: string, prev: MetricsFile, now: string, api: MetricsApi = liveApi): Promise<MetricsFile> {
+  const out: MetricsFile = { ...prev };
+  const first = refs.map((r) => r.date).sort()[0] ?? today;
+  for (const batch of chunks(refs.map((r) => r.id), BATCH)) {
+    let stats: Awaited<ReturnType<MetricsApi["stats"]>> | undefined;
+    let statsErr: string | undefined;
+    try {
+      stats = await api.stats(batch);
+    } catch (e) {
+      statsErr = msg(e);
+    }
+    let analytics: Awaited<ReturnType<MetricsApi["analytics"]>> | undefined;
+    let analyticsErr: string | undefined;
+    try {
+      analytics = await api.analytics(batch, first, today);
+    } catch (e) {
+      analyticsErr = msg(e);
+    }
+    for (const id of batch) {
+      const old: VideoMetrics = out[id] ?? { fetchedAt: now };
+      const s = stats?.[id];
+      const a = analytics?.[id];
+      const m: VideoMetrics = { ...old };
+      if (s) Object.assign(m, { views: s.views, likes: s.likes, comments: s.comments });
+      if (a) Object.assign(m, { averageViewPercentage: a.averageViewPercentage, averageViewDuration: a.averageViewDuration, subscribersGained: a.subscribersGained });
+      if (s || a) m.fetchedAt = now;
+      const errors: NonNullable<VideoMetrics['errors']> = { ...old.errors };
+      setError(errors, 'stats', statsErr ?? (stats && !s ? 'not returned by videos.list' : undefined));
+      setError(errors, 'analytics', analyticsErr ?? (analytics && !a ? 'not returned by Analytics API' : undefined));
+      if (Object.keys(errors).length) m.errors = errors;
+      else delete m.errors;
+      out[id] = m;
+    }
   }
-};
-const stats = {
-  youtube: await safe('youtube', () => youtube.stats(ids('youtube')), {}),
-  instagram: PLATFORMS.includes('instagram') ? await safe('instagram', () => instagramStats(ids('instagram')), {}) : {},
-};
+  return out;
+}
 
-const rows = recent.map((h) => {
-  const v = (p: Platform) => stats[p][h.platforms[p]?.id ?? '']?.views ?? 0;
-  return { id: h.id, date: h.date, slot: h.slot, family: h.family, idea: h.idea, title: h.title, youtube: v('youtube'), instagram: v('instagram'), total: v('youtube') + v('instagram') };
-});
-const week = rows.filter((r) => daysBetween(r.date, today) <= 7);
-const avg = (xs: number[]) => (xs.length ? Math.round(xs.reduce((a, b) => a + b, 0) / xs.length) : 0);
-const by = <K extends string>(key: (r: (typeof rows)[number]) => K) => {
-  const m = new Map<K, number[]>();
-  for (const r of rows) m.set(key(r), [...(m.get(key(r)) ?? []), r.total]);
-  return [...m.entries()].map(([k, v]) => ({ k, posts: v.length, avg: avg(v) })).sort((a, b) => b.avg - a.avg);
-};
-const families = by((r) => r.family);
-const slots = by((r) => `slot ${r.slot} (${SLOT_TIMES[r.slot] ?? '?'})` as string);
-const categories = by((r) => categoryOf(r.family) as string);
+function setError(errors: NonNullable<VideoMetrics['errors']>, key: 'stats' | 'analytics', err?: string) {
+  if (err) errors[key] = err;
+  else delete errors[key];
+}
 
-// Families that do better get scheduled a little more often; the range is kept narrow so variety holds.
-const overall = avg(rows.map((r) => r.total)) || 1;
-const weights: Record<string, number> = {};
-if (rows.length >= 14) for (const f of families) weights[f.k] = Math.min(1.4, Math.max(0.7, f.avg / overall));
-writeJson('weights.json', weights);
-writeJson(`analytics/${today}.json`, { date: today, rows, families, categories, slots, weights });
+export async function main() {
+  const today = localDate();
+  const now = new Date().toISOString();
+  const history = loadHistory();
+  const refs = videoRefs(history);
+  const metrics = await collectMetrics(refs, today, loadMetrics(), now);
+  saveMetrics(metrics);
+  const scored = scoreVideos(refs, metrics, today);
+  const scoredCount = scored.filter((s) => s.scored).length;
+  console.log(`[analytics] ${refs.length} videos, ${scoredCount} scored, ${refs.length - scoredCount} not yet scored or missing metrics`);
 
-const ideas = discoverIdeas().size;
-const queued = loadQueue().filter((q) => q.status === 'queued').length;
-const waiting = loadQueue().filter((q) => q.status === 'review').length;
-const table = (head: string[], body: (string | number)[][]) => [`| ${head.join(' | ')} |`, `|${head.map(() => '---').join('|')}|`, ...body.map((b) => `| ${b.join(' | ')} |`)].join('\n');
-const md = [
-  `# Weekly report, ${today}`,
-  '',
-  `Posts in the last 7 days: **${week.length}**. Views counted so far: **${week.reduce((s, r) => s + r.total, 0)}** (YouTube ${week.reduce((s, r) => s + r.youtube, 0)}, Instagram ${week.reduce((s, r) => s + r.instagram, 0)}).`,
-  `Queue: ${queued} posts planned, ${waiting} waiting for your review.`,
-  ideas < IDEA_GAP_DAYS * 2 ? `\n**Idea pool is too small:** ${ideas} ideas, but ${IDEA_GAP_DAYS * 2} are needed so none repeats within ${IDEA_GAP_DAYS} days. Add variants.` : `Idea pool: ${ideas} ideas (${IDEA_GAP_DAYS * 2} needed for the ${IDEA_GAP_DAYS}-day rule).`,
-  '',
-  '## This week, best first',
-  table(['Post', 'Idea', 'YouTube', 'Instagram', 'Total'], [...week].sort((a, b) => b.total - a.total).map((r) => [r.id, r.idea, r.youtube, r.instagram, r.total])),
-  '',
-  '## Last 28 days by family (average views per post)',
-  table(['Family', 'Posts', 'Average'], families.map((f) => [f.k, f.posts, f.avg])),
-  '',
-  '## Last 28 days by category (average views per post)',
-  table(['Category', 'Posts', 'Average'], categories.map((c) => [c.k, c.posts, c.avg])),
-  '',
-  '## Last 28 days by posting slot',
-  table(['Slot', 'Posts', 'Average'], slots.map((s) => [s.k, s.posts, s.avg])),
-  '',
-  'Views are the public counters at the time of this report; recent posts are still growing. Instagram numbers may be missing if its insights API refused the request.',
-].join('\n');
-(await import('node:fs')).writeFileSync((await import('node:path')).join(import.meta.dirname, `../../data/analytics/${today}.md`), md + '\n');
-await openIssue(`Weekly report ${today}`, md, ['report']);
-console.log(md);
+  const plan = loadPlan();
+  const total = plan?.total ?? EXPERIMENT_SIZE;
+  const scoredExp = experimentScored(scored);
+  const actions: string[] = [];
+  const file = loadFormatsFile();
+  if (!file) {
+    const made = decideInitial({ planNs: plan?.posts.map((p) => p.n) ?? [], scoredExperiments: scoredExp, scores: formatScores(scored), today });
+    if (made) {
+      saveFormatsFile(made);
+      actions.push(`selected ${made.formats.length} formats`);
+    }
+  } else {
+    const log = loadSwapLog();
+    const posted = new Set([...history, ...loadQueue()].map((h) => h.idea));
+    const discovered = [...discoverIdeas(400, 'experiment').keys()];
+    const swap = decideSwap({ file, log, today, scored, posted, discovered });
+    if (swap) {
+      saveFormatsFile({ selectedAt: file.selectedAt, formats: swap.formats });
+      saveSwapLog([...log, swap.entry]);
+      actions.push(`swap: dropped ${swap.entry.dropped.length}, added ${swap.entry.added.length}`);
+    }
+  }
+  for (const a of actions) console.log(`[analytics] ${a}`);
+
+  writeJson(`analytics/${today}.json`, {
+    date: today,
+    experiment: { scored: scoredExp.size, total },
+    formatScores: [...formatScores(scored)].map(([idea, g]) => ({ idea, ...g })).sort((a, b) => b.score - a.score),
+    nicheScores: Object.fromEntries(nicheScores(scored)),
+    videos: scored,
+    actions,
+  });
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main();

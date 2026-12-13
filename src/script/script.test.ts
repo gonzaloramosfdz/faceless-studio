@@ -7,7 +7,7 @@ import { IDEA_GAP_DAYS } from './queue';
 import { categoryOf } from '../core/categories';
 import { daysBetween, localDate } from '../core/util';
 
-test('planner (puzzles): 8 weeks of 2 posts a day, no repeated puzzle, no family twice a day, at most 2 per category, ideas rest 12 days when the pool allows', () => {
+test('planner (puzzles): 8 weeks of 2 posts a day, no repeated puzzle, no family twice a day, at most 2 per category, ideas rest 7 days when the pool allows', () => {
   const ideas = discoverIdeas(400, 'puzzles');
   const past: any[] = [];
   let gapBreaks = 0;
@@ -28,8 +28,8 @@ test('planner (puzzles): 8 weeks of 2 posts a day, no repeated puzzle, no family
       past.push(it);
     }
   }
-  // 12 days at 2 posts a day needs 24 ideas. With fewer, some reuse is unavoidable and is reported as a warning.
-  if (ideas.size >= 24) assert.equal(gapBreaks, 0);
+  // 7 days at 2 posts a day needs 14 ideas. With fewer, some reuse is unavoidable and is reported as a warning.
+  if (ideas.size >= 14) assert.equal(gapBreaks, 0);
   console.log(`ideas available: ${ideas.size}, early reuses in 8 weeks: ${gapBreaks}`);
 });
 

@@ -32,7 +32,7 @@ test('stories: every arc beat shows at least one character', () => {
   for (const arc of ARCS) for (const b of arc.beats) assert.ok(b.scene.actors.length >= 1, `${arc.id}: empty shot`);
 });
 
-test('planner (stories): 8 weeks of 2 a day, two different worlds a day, no repeat, ideas rest 12 days', () => {
+test('planner (stories): 8 weeks of 2 a day, two different worlds a day, no repeat, ideas rest 7 days', () => {
   const ideas = discoverIdeas(400, 'stories');
   assert.ok(ideas.size >= 24, `only ${ideas.size} story ideas`);
   const past: any[] = [];

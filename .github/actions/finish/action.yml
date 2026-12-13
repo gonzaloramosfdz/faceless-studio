@@ -13,6 +13,10 @@ inputs:
 runs:
   using: composite
   steps:
+    # Fail-safe: a second failed run in a row opens one "paused" issue; post.yml then skips until it is closed.
+    - if: always()
+      shell: bash
+      run: npx tsx src/cli/failsafe.ts record --status "${{ inputs.status }}" --dry "${DRY:-false}" || true
     - if: always() && inputs.commit == 'true'
       shell: bash
       run: |
