@@ -2,7 +2,13 @@
 import { readFileSync, statSync } from 'node:fs';
 import { http, need } from '../core/util';
 
-let cached: { token: string; until: number } | undefined;
+let cached: { token: string; until: number; scope: string } | undefined;
+
+export const SCOPES = [
+  'https://www.googleapis.com/auth/youtube.upload',
+  'https://www.googleapis.com/auth/youtube.force-ssl',
+  'https://www.googleapis.com/auth/yt-analytics.readonly',
+];
 
 export async function accessToken(): Promise<string> {
   if (cached && cached.until > Date.now()) return cached.token;
@@ -19,7 +25,7 @@ export async function accessToken(): Promise<string> {
     }),
   });
   const data: any = await res.json();
-  cached = { token: data.access_token, until: Date.now() + (data.expires_in - 60) * 1000 };
+  cached = { token: data.access_token, until: Date.now() + (data.expires_in - 60) * 1000, scope: data.scope ?? '' };
   return cached.token;
 }
 
@@ -98,7 +104,18 @@ export function describeSecrets(): string {
   ].join('\n');
 }
 
-export async function check() {
+// Login check: the refresh token works, carries every scope the pipeline needs, and both APIs answer.
+export async function check(): Promise<string> {
   cached = undefined;
-  await accessToken();
+  const token = await accessToken();
+  const granted = cached!.scope.split(' ');
+  const missing = SCOPES.filter((s) => !granted.includes(s));
+  if (missing.length) throw new Error(`refresh token lacks scopes: ${missing.join(', ')}`);
+  const auth = { headers: { Authorization: `Bearer ${token}` } };
+  const ch: any = await (await http('https://www.googleapis.com/youtube/v3/channels?part=id&mine=true', auth)).json();
+  if (!ch.items?.length) throw new Error('token works but sees no YouTube channel');
+  const end = new Date().toISOString().slice(0, 10);
+  const start = new Date(Date.now() - 28 * 864e5).toISOString().slice(0, 10);
+  const rep: any = await (await http(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${start}&endDate=${end}&metrics=views`, auth)).json();
+  return `channel found, scopes ok, Analytics API answered (28-day views: ${rep.rows?.[0]?.[0] ?? 0})`;
 }

@@ -8,8 +8,7 @@ import { PLATFORMS } from '../script/queue';
 
 const problems: string[] = [];
 try {
-  await ytCheck();
-  console.log('YouTube login works');
+  console.log(`YouTube login works: ${await ytCheck()}`);
 } catch (e) {
   console.log(describeSecrets());
   problems.push(`YouTube: ${(e as Error).message}. Re-authorize and replace the YT_REFRESH_TOKEN secret (RUNBOOK.md, "Refresh tokens").`);
