@@ -23,6 +23,9 @@ import { matchsticks } from './matchsticks';
 import { space } from './space';
 import { elements } from './elements';
 import { moneyMath } from './money-math';
+import { sortRace } from './sort-race';
+import { galton } from './galton';
+import { jugs } from './jugs';
 import { storyFamilies } from '../stories';
 
 export const families: Record<string, Family<any>> = {
@@ -50,5 +53,8 @@ export const families: Record<string, Family<any>> = {
   [space.id]: space,
   [elements.id]: elements,
   [moneyMath.id]: moneyMath,
+  [sortRace.id]: sortRace,
+  [galton.id]: galton,
+  [jugs.id]: jugs,
   ...Object.fromEntries(storyFamilies.map((f) => [f.id, f])),
 };
