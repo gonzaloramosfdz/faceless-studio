@@ -131,7 +131,7 @@ function generate(seed: number): Puzzle<JugsParams> {
       if (eats.length < 2) continue;
       const room = r.pick([1, 1, 2]);
       const sol = solveRiver(n, eats, room);
-      if (!sol || sol.length < 5 || sol.length > 15) continue;
+      if (!sol || sol.length < 5 || sol.length > 11) continue;
       const ans = sol.length;
       const options = numberOptions(r, ans, [-4, -2, 2, 4]);
       const rules = eats.map(([a, b]) => `${names[a]} and ${names[b]}`).join(', ');
@@ -167,7 +167,7 @@ function generate(seed: number): Puzzle<JugsParams> {
     }
     if (caps.includes(target)) continue;
     const moves = solveJugs(caps, start, target, variant === 'measure');
-    if (!moves || moves.length < 4 || moves.length > 14) continue;
+    if (!moves || moves.length < 4 || moves.length > 10) continue;
     const ans = moves.length;
     const options = numberOptions(r, ans, [-2, -1, 1, 2, 3]);
     const q = variant === 'measure'

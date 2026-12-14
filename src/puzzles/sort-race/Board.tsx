@@ -31,7 +31,7 @@ export const SortRaceBoard: React.FC<BoardProps> = ({ puzzle, timeline, size }) 
           const done = pos >= lane.cost;
           const s = done ? 1 : pos - k;
           const a = lane.frames[done ? lane.cost : k], b = lane.frames[done ? lane.cost : k + 1];
-          const hot = done || lane.cost === 0 ? null : lane.hl[k];
+          const hot = done || f <= 0 ? null : lane.hl[k];
           const moving = !done && lane.kind[k] === 'm';
           const winner = answered && li === p.target;
           const y0 = 8 + li * LANE_H;
