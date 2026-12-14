@@ -26,6 +26,9 @@ import { moneyMath } from './money-math';
 import { maze } from './maze';
 import { cubeNet } from './cube-net';
 import { spotDiff } from './spot-diff';
+import { sequence } from './sequence';
+import { mentalMath } from './mental-math';
+import { timePuzzle } from './time-puzzle';
 import { storyFamilies } from '../stories';
 
 export const families: Record<string, Family<any>> = {
@@ -56,5 +59,8 @@ export const families: Record<string, Family<any>> = {
   [maze.id]: maze,
   [cubeNet.id]: cubeNet,
   [spotDiff.id]: spotDiff,
+  [sequence.id]: sequence,
+  [mentalMath.id]: mentalMath,
+  [timePuzzle.id]: timePuzzle,
   ...Object.fromEntries(storyFamilies.map((f) => [f.id, f])),
 };
