@@ -25,6 +25,7 @@ import { elements } from './elements';
 import { moneyMath } from './money-math';
 import { chess } from './chess';
 import { codebreak } from './codebreak';
+import { unscramble } from './unscramble';
 import { storyFamilies } from '../stories';
 
 export const families: Record<string, Family<any>> = {
@@ -54,5 +55,6 @@ export const families: Record<string, Family<any>> = {
   [moneyMath.id]: moneyMath,
   [chess.id]: chess,
   [codebreak.id]: codebreak,
+  [unscramble.id]: unscramble,
   ...Object.fromEntries(storyFamilies.map((f) => [f.id, f])),
 };

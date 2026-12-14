@@ -22,3 +22,4 @@ Checked 2026-11-11. Items marked [unverified] must be confirmed on the linked pa
 | Money-math puzzles | original | `src/puzzles/money-math/` | Exact arithmetic only, no dataset |
 | Chess puzzles (chess) | original | `src/puzzles/chess/` | Own move generator and piece drawings; no chess library, font or image asset |
 | Codebreak puzzles (codebreak) | original | `src/puzzles/codebreak/` | Generated codes and clues, no dataset |
+| Unscramble puzzles (unscramble) | original code; word list public domain | `src/puzzles/unscramble/words.json`, research/words-2026-12-13.md | 445 common words chosen by us from ENABLE (public domain), filtered for unique anagrams and a blocklist |
