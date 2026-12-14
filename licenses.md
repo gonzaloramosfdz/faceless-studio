@@ -21,3 +21,4 @@ Checked 2026-11-11. Items marked [unverified] must be confirmed on the linked pa
 | PubChem periodic table data (elements) | NCBI: "places no restrictions on the use or distribution of the data"; US government information is public domain; some third-party claims possible, so not a formal CC0 label | https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON , https://www.ncbi.nlm.nih.gov/home/about/policies/ | Vendored subset in `src/puzzles/elements/data.json`, accessed 2026-12-13; physical constants; credited on screen |
 | Money-math puzzles | original | `src/puzzles/money-math/` | Exact arithmetic only, no dataset |
 | Chess puzzles (chess) | original | `src/puzzles/chess/` | Own move generator and piece drawings; no chess library, font or image asset |
+| Codebreak puzzles (codebreak) | original | `src/puzzles/codebreak/` | Generated codes and clues, no dataset |

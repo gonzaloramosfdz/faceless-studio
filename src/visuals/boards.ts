@@ -25,6 +25,7 @@ import { SpaceBoard } from '../puzzles/space/Board';
 import { ElementsBoard } from '../puzzles/elements/Board';
 import { MoneyBoard } from '../puzzles/money-math/Board';
 import { ChessBoard } from '../puzzles/chess/Board';
+import { CodebreakBoard } from '../puzzles/codebreak/Board';
 
 export type BoardProps = { puzzle: Puzzle<any>; timeline: Timeline; size: number };
 
@@ -55,4 +56,5 @@ export const boards: Record<string, React.FC<BoardProps>> = {
   elements: ElementsBoard,
   'money-math': MoneyBoard,
   chess: ChessBoard,
+  codebreak: CodebreakBoard,
 };
