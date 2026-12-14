@@ -11,8 +11,9 @@ import { isStory, storyWording } from '../stories';
 import { applyHook, loadPlan, type ExperimentPost } from '../script/experiment';
 import { loadFormats } from '../script/formats';
 
-// Dry runs plan at least two days so the first six experiment posts (every early niche, and the story) can be test-rendered by id.
-const days = Math.max(Number(arg('days', '7')), process.env.DRY === 'true' ? 2 : 0);
+// Dry runs plan the whole experiment (17 days at 3 a day) so any post can be test-rendered by id: post n is
+// <start + floor((n-1)/3) days>-<(n-1)%3 + 1>. Nothing from a dry run is committed.
+const days = Math.max(Number(arg('days', '7')), process.env.DRY === 'true' ? 17 : 0);
 const queue = loadQueue().filter((q) => q.status === 'queued' || q.status === 'review');
 // --if-empty: plan only when nothing is waiting (used by the daily post job so an empty queue never stops posting).
 if (flag('if-empty') && queue.some((q) => q.status === 'queued')) {
