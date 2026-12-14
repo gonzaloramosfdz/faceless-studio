@@ -32,6 +32,9 @@ import { timePuzzle } from './time-puzzle';
 import { sortRace } from './sort-race';
 import { galton } from './galton';
 import { jugs } from './jugs';
+import { chess } from './chess';
+import { codebreak } from './codebreak';
+import { unscramble } from './unscramble';
 import { storyFamilies } from '../stories';
 
 export const families: Record<string, Family<any>> = {
@@ -68,5 +71,8 @@ export const families: Record<string, Family<any>> = {
   [sortRace.id]: sortRace,
   [galton.id]: galton,
   [jugs.id]: jugs,
+  [chess.id]: chess,
+  [codebreak.id]: codebreak,
+  [unscramble.id]: unscramble,
   ...Object.fromEntries(storyFamilies.map((f) => [f.id, f])),
 };

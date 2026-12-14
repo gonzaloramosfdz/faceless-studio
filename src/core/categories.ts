@@ -39,6 +39,9 @@ export const CATEGORY_OF: Record<string, Category> = {
   'sort-race': 'logic',
   galton: 'chance',
   jugs: 'logic',
+  chess: 'logic',
+  codebreak: 'logic',
+  unscramble: 'logic',
 };
 
 export const categoryOf = (family: string): Category => (family.startsWith('story-') ? 'story' : CATEGORY_OF[family] ?? 'physics');

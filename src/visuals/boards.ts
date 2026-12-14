@@ -33,6 +33,9 @@ import { TimePuzzleBoard } from '../puzzles/time-puzzle/Board';
 import { SortRaceBoard } from '../puzzles/sort-race/Board';
 import { GaltonBoard } from '../puzzles/galton/Board';
 import { JugsBoard } from '../puzzles/jugs/Board';
+import { ChessBoard } from '../puzzles/chess/Board';
+import { CodebreakBoard } from '../puzzles/codebreak/Board';
+import { UnscrambleBoard } from '../puzzles/unscramble/Board';
 
 export type BoardProps = { puzzle: Puzzle<any>; timeline: Timeline; size: number };
 
@@ -71,4 +74,7 @@ export const boards: Record<string, React.FC<BoardProps>> = {
   'sort-race': SortRaceBoard,
   galton: GaltonBoard,
   jugs: JugsBoard,
+  chess: ChessBoard,
+  codebreak: CodebreakBoard,
+  unscramble: UnscrambleBoard,
 };
