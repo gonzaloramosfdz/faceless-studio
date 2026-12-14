@@ -1465,5 +1465,72 @@
    }
   },
   "seconds": 39.233333333333334
+ },
+ {
+  "id": "2026-12-14-2",
+  "date": "2026-12-14",
+  "slot": 2,
+  "family": "money-math",
+  "seed": 1723408381,
+  "key": "money-math:invest:20:$200 at 3%|$300 at 10%|$500 at 3%",
+  "idea": "money-math:invest",
+  "experiment": 2,
+  "hook": "question",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which one ends with the most money?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Three plans, each left alone for 20 years, with interest added once a year: 200 dollars at 3 percent, 500 dollars at 3 percent or 300 dollars at 10 percent."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the math."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "text": "300 dollars at 10 percent.",
+    "step": 1
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "text": "Each year the balance is multiplied by 1.10. After 20 years, 300 dollars becomes 2,018 dollars. 200 dollars at 3 percent reaches 361; 500 dollars at 3 percent reaches 903.",
+    "step": 2
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Time and rate can beat a bigger start. This is math, not financial advice. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which ends highest? Each plan is left alone for 20 years, with interest added once a…",
+  "description": "Each plan is left alone for 20 years, with interest added once a year: $200 at 3%, $500 at 3% or $300 at 10%. Which ends with the most money?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "moneymath"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "lM1VtqATH48",
+    "url": "https://youtu.be/lM1VtqATH48"
+   }
+  },
+  "seconds": 52.8
  }
 ]
