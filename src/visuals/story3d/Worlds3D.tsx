@@ -392,8 +392,8 @@ export const World3D: React.FC<{ id: string; f: number; night?: boolean; lavaRis
         castShadow
         position={[10, 22, 14]}
         intensity={look.sun}
-        shadow-mapSize-width={2048}
-        shadow-mapSize-height={2048}
+        shadow-mapSize-width={1024}
+        shadow-mapSize-height={1024}
         shadow-camera-left={-24}
         shadow-camera-right={24}
         shadow-camera-top={24}

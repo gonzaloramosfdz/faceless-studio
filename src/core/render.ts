@@ -1,6 +1,7 @@
 // Renders one puzzle video end to end: voice -> timeline -> audio -> video -> mux.
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, rmSync, writeFileSync, readFileSync } from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { bundle } from '@remotion/bundler';
 import { ensureBrowser, renderMedia, renderStill, selectComposition } from '@remotion/renderer';
@@ -76,7 +77,12 @@ export async function renderVideo(o: RenderOptions): Promise<RenderResult> {
   const composition = await selectComposition({ serveUrl, id: story ? 'Story' : 'Puzzle', inputProps, browserExecutable, chromiumOptions: { gl: story ? 'swangle' : undefined } });
   const silent = path.join(work, 'silent.mp4');
   await timed('render', () =>
-    renderMedia({ composition, serveUrl, codec: 'h264', outputLocation: silent, inputProps, browserExecutable, crf: 20, muted: true, chromiumOptions: { gl: story ? 'swangle' : undefined } }),
+    renderMedia({
+      composition, serveUrl, codec: 'h264', outputLocation: silent, inputProps, browserExecutable, crf: 20, muted: true,
+      chromiumOptions: { gl: story ? 'swangle' : undefined },
+      // Story frames are CPU-bound software WebGL: use every core (Remotion's default is half). Keeps a story under 20 min on the runner.
+      ...(story ? { concurrency: os.cpus().length } : {}),
+    }),
   );
   const thumbnail = path.join(outDir, `${o.name}.jpg`);
   await timed('thumbnail', () =>
