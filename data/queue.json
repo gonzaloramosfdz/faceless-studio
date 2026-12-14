@@ -1,1 +1,1311 @@
-[]
+[
+ {
+  "id": "2026-12-14-2",
+  "date": "2026-12-14",
+  "slot": 2,
+  "family": "money-math",
+  "seed": 1723408381,
+  "key": "money-math:invest:20:$200 at 3%|$300 at 10%|$500 at 3%",
+  "idea": "money-math:invest",
+  "experiment": 2,
+  "hook": "question",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which one ends with the most money?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Three plans, each left alone for 20 years, with interest added once a year: 200 dollars at 3 percent, 500 dollars at 3 percent or 300 dollars at 10 percent."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the math."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "text": "300 dollars at 10 percent.",
+    "step": 1
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "text": "Each year the balance is multiplied by 1.10. After 20 years, 300 dollars becomes 2,018 dollars. 200 dollars at 3 percent reaches 361; 500 dollars at 3 percent reaches 903.",
+    "step": 2
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Time and rate can beat a bigger start. This is math, not financial advice. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which ends highest? Each plan is left alone for 20 years, with interest added once a…",
+  "description": "Each plan is left alone for 20 years, with interest added once a year: $200 at 3%, $500 at 3% or $300 at 10%. Which ends with the most money?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "moneymath"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-14-3",
+  "date": "2026-12-14",
+  "slot": 3,
+  "family": "elements",
+  "seed": 1714047382,
+  "key": "elements:boils:last:Ir-K-S",
+  "idea": "elements:boils",
+  "experiment": 3,
+  "hook": "dare",
+  "length": "short",
+  "extraThink": -3,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Three elements: Iridium, Potassium or Sulfur. Heat them up."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which one boils last?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now check the table."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "text": "Iridium.",
+    "step": 1
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "text": "Iridium boils at 4,428 degrees Celsius. Potassium boils at 759 degrees Celsius. Sulfur boils at 445 degrees Celsius.",
+    "step": 2
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Every element has its own place in the table. Data from PubChem. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which boils last? Heat all three",
+  "description": "Heat all three. Which one boils last: Iridium, Potassium or Sulfur?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "elements"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-15-1",
+  "date": "2026-12-15",
+  "slot": 1,
+  "family": "spot-diff",
+  "seed": 114126158,
+  "key": "spot-diff:count:sea:7osalz:3",
+  "idea": "spot-diff:count",
+  "experiment": 4,
+  "hook": "setup",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "These two pictures look the same, but a few small details are different."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "How many differences can you find?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the circles."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "There are three differences."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "That is one colour change, one missing object and one moved object."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Scan one corner at a time, and check colours, sizes, positions and missing objects. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "How many differences? These two pictures look the same, but they are not",
+  "description": "These two pictures look the same, but they are not. How many differences are there?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "spotdiff"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-15-2",
+  "date": "2026-12-15",
+  "slot": 2,
+  "family": "story-mansion",
+  "seed": 810532570,
+  "key": "story-mansion:kindness:Eli-Kendra-Toby:40fi1",
+  "idea": "story-mansion:kindness",
+  "experiment": 5,
+  "hook": "setup",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "b0",
+    "kind": "hook",
+    "step": 0,
+    "text": "This is Eli. Eli had saved for months to get the hiding champion title.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b1",
+    "kind": "step",
+    "step": 1,
+    "text": "He only needed one more coin.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b2",
+    "kind": "step",
+    "step": 2,
+    "text": "But then Eli saw a new player sitting alone, crying.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b3",
+    "kind": "step",
+    "step": 3,
+    "text": "Nobody wants to play with me. I have zero coins.",
+    "voice": "am_adam",
+    "speaker": "F"
+   },
+   {
+    "id": "b4",
+    "kind": "step",
+    "step": 4,
+    "text": "Ew, a new player. Go back to the lobby!",
+    "voice": "af_jessica",
+    "speaker": "R"
+   },
+   {
+    "id": "b5",
+    "kind": "step",
+    "step": 5,
+    "text": "Eli looked at his savings... and gave every single coin away.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b6",
+    "kind": "step",
+    "step": 6,
+    "text": "Why would you do that for me?",
+    "voice": "am_adam",
+    "speaker": "F"
+   },
+   {
+    "id": "b7",
+    "kind": "step",
+    "step": 7,
+    "text": "Because nobody helped me when I was new.",
+    "voice": "am_liam",
+    "speaker": "H"
+   },
+   {
+    "id": "b8",
+    "kind": "step",
+    "step": 8,
+    "text": "The next day, Eli logged in... and couldn't believe his eyes.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b9",
+    "kind": "step",
+    "step": 9,
+    "text": "The crying new player was actually the owner of the haunted mansion.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b10",
+    "kind": "step",
+    "step": 10,
+    "text": "You were the only one who was kind to me. So this is for you.",
+    "voice": "am_adam",
+    "speaker": "F"
+   },
+   {
+    "id": "b11",
+    "kind": "step",
+    "step": 11,
+    "text": "Eli got the hiding champion title, plus a giant bag of coins.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b12",
+    "kind": "step",
+    "step": 12,
+    "text": "And Kendra? Kendra got banned for being mean.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b13",
+    "kind": "final",
+    "step": 13,
+    "text": "Would you have helped the new player? Tell me in the comments.",
+    "voice": "am_michael",
+    "speaker": "N"
+   }
+  ],
+  "title": "This new player had nothing, so Eli did this",
+  "description": "This is Eli. Eli had saved for months to get the hiding champion title. Watch to the end.\n\nA new story every day.\n\nOriginal animated story with blocky characters made by our own code. Voices are AI-generated. Not affiliated with or endorsed by Roblox Corporation.",
+  "tags": [
+   "roblox",
+   "robloxstory",
+   "animation",
+   "story",
+   "hideandseek"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-15-3",
+  "date": "2026-12-15",
+  "slot": 3,
+  "family": "maze",
+  "seed": 719078068,
+  "key": "maze:key:7:qylfms:6.0-4.2-5.4:2.0",
+  "idea": "maze:key",
+  "experiment": 6,
+  "hook": "question",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which key can you actually grab?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "You start at the green dot. Three keys, A, B and C, lie in the maze, but only one of them can be reached."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the runners."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Key C is reachable, in 17 steps."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The other two keys sit in sealed-off pockets. Walls surround them, so no path leads there."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "A key you can see is not always a key you can reach. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which key? You start at the green dot",
+  "description": "You start at the green dot. Keys A, B and C are lying in the maze, but only one can be reached. Which key?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "maze"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-16-1",
+  "date": "2026-12-16",
+  "slot": 1,
+  "family": "galton",
+  "seed": 1800395352,
+  "key": "galton:most:6r30b:1800395352002",
+  "idea": "galton:most",
+  "experiment": 7,
+  "hook": "dare",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "30 balls fall through 6 rows of pegs. At every peg, a ball goes left or right."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which bin gets the most balls?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the balls fall."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Bin 4 gets the most, with 13 balls."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Most paths zigzag back to the middle, so the middle bin collects the most."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "The pile is chance, but the shape is not. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which bin wins? 30 balls fall through 6 rows of pegs, going left or right by chance at…",
+  "description": "30 balls fall through 6 rows of pegs, going left or right by chance at each peg. Bins are numbered 1 to 7 from the left. Which bin gets the most balls?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "galton"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-16-2",
+  "date": "2026-12-16",
+  "slot": 2,
+  "family": "make-number",
+  "seed": 582187510,
+  "key": "make-number:coins:coins:4-11-13",
+  "idea": "make-number:coins",
+  "experiment": 8,
+  "hook": "setup",
+  "length": "long",
+  "extraThink": 5,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "You have as many coins as you like, worth 4, 11 and 13."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "What is the largest amount you cannot pay exactly?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The answer is 18."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "A search checked every amount one by one. 18 is the last one that fails, and after it every amount works, because the smallest coin then keeps filling the gaps."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Past a certain point, nothing is impossible. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Impossible amount: What is the largest amount you can't pay with 4, 11 and 13 coins?",
+  "description": "What is the largest amount you can't pay with 4, 11 and 13 coins? You have as many coins of each kind as you like.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "makenumber"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-16-3",
+  "date": "2026-12-16",
+  "slot": 3,
+  "family": "codebreak",
+  "seed": 1246143373,
+  "key": "codebreak:digits3:874:105.976.079.235.618",
+  "idea": "codebreak:digits3",
+  "experiment": 9,
+  "hook": "question",
+  "length": "long",
+  "extraThink": 6,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Clue 4: 2 3 5, no digit is right. Clue 5: 6 1 8, one digit right, wrong place. Is it 8 4 9, 9 8 4, or 8 7 4?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Crack the 3 digit code. Clue 1: 1 0 5, no digit is right. Clue 2: 9 7 6, one digit right and in place. Clue 3: 0 7 9, one digit right and in place."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your guess. Now watch the clues cross out the wrong digits."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The code is 8 7 4."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Only 8 7 4 fits all 5 clues, and every other code breaks at least one."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Test each clue against each option. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Crack the 3-digit code: Crack the 3-digit code",
+  "description": "Crack the 3-digit code. Each clue is a guess and what it got right. Which code fits every clue?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "codebreak"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-17-1",
+  "date": "2026-12-17",
+  "slot": 1,
+  "family": "chance",
+  "seed": 1153532790,
+  "key": "chance:dice-duel:112266:133334",
+  "idea": "chance:dice-duel",
+  "experiment": 10,
+  "hook": "dare",
+  "length": "long",
+  "extraThink": 5,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Two fair dice with unusual faces. Die A has 1, 1, 2, 2, 6, 6. Die B has 1, 3, 3, 3, 3, 4."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "You roll both, and the higher number wins. Ties are rolled again. Which die wins more often?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch hundreds of rolls."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Die B wins more often: 20 of the 36 possible pairings, against 14 for die A, with 2 ties."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Die B has the smaller total, 17 against 18, yet it wins more often. Winning means beating the other die roll by roll, not having the bigger total."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "The bigger total does not decide who wins. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which die wins? Roll both dice, higher number wins: which die wins more?",
+  "description": "Roll both dice, higher number wins: which die wins more? Die A: 1, 1, 2, 2, 6, 6. Die B: 1, 3, 3, 3, 3, 4. Both are fair; ties are rerolled.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "chance"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-17-2",
+  "date": "2026-12-17",
+  "slot": 2,
+  "family": "space",
+  "seed": 802216067,
+  "key": "space:weigh:most:Jupiter-Moon-Venus",
+  "idea": "space:weigh",
+  "experiment": 11,
+  "hook": "setup",
+  "length": "short",
+  "extraThink": -3,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "A 60 kilogram person visits three worlds: the Moon, Venus or Jupiter."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Where would they weigh most?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the numbers."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "text": "Jupiter.",
+    "step": 1
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "text": "Weight is mass times gravity. Gravity on Jupiter is 23.1 meters per second squared, so 60 kilograms weigh 1,386 newtons.",
+    "step": 2
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Mass stays the same everywhere. Only weight changes. Data from NASA. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Where would you weigh most? A 60 kg person stands on the Moon, Venus or Jupiter",
+  "description": "A 60 kg person stands on the Moon, Venus or Jupiter. Where would they weigh most?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "space"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-17-3",
+  "date": "2026-12-17",
+  "slot": 3,
+  "family": "matchsticks",
+  "seed": 677561794,
+  "key": "matchsticks:add:7-2=9>7+2=9",
+  "idea": "matchsticks:add",
+  "experiment": 12,
+  "hook": "question",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Add exactly one stick to fix it. Which equation do you get?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "This equation is built from matchsticks, and it is wrong: 7 minus 2 equals 9."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the stick."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "You get 7 plus 2 equals 9."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "One stick goes in: the minus becomes plus. Now both sides match."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Check every symbol, not only the digits. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Add one matchstick: This equation is made of matchsticks, and it is wrong: 7 - 2 = 9",
+  "description": "This equation is made of matchsticks, and it is wrong: 7 - 2 = 9. Add exactly one matchstick to make it true. Which equation do you get?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "matchsticks"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-18-1",
+  "date": "2026-12-18",
+  "slot": 1,
+  "family": "sequence",
+  "seed": 1105816502,
+  "key": "sequence:alternating:altmul:2,6,9,27,30,90",
+  "idea": "sequence:alternating",
+  "experiment": 13,
+  "hook": "dare",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Look at this number pattern. 2, 6, 9, 27, 30, 90."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "What number comes next?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the pattern."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The next number is 93."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The rule: multiply by 3, then add 3, and repeat. That takes 90 to 93."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Find the rule between neighbours and the rest follows. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "What comes next? 2, 6, 9, 27, 30, 90, ..",
+  "description": "2, 6, 9, 27, 30, 90, ... What number comes next?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "sequence"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-18-2",
+  "date": "2026-12-18",
+  "slot": 2,
+  "family": "unscramble",
+  "seed": 495210335,
+  "key": "unscramble:make:think:hnftiak",
+  "idea": "unscramble:make",
+  "experiment": 14,
+  "hook": "setup",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Here are 7 letter tiles: H N F T I A K."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which word can you spell with them: knight, think, or thick? Each tile once."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the letters move."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The word is think, spelled T H I N K."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "It uses 5 of the tiles and leaves 2 spare. Thick needs a C, so it fails."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Look for common endings and letter pairs first. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which word can you make? Which of these words can you spell using the letters H N F T I…",
+  "description": "Which of these words can you spell using the letters H N F T I A K? Each tile once.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "unscramble"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-18-3",
+  "date": "2026-12-18",
+  "slot": 3,
+  "family": "jugs",
+  "seed": 1178068033,
+  "key": "jugs:split:8-5-3>4",
+  "idea": "jugs:split",
+  "experiment": 15,
+  "hook": "question",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Each pour is one step. What is the fewest steps to get exactly 4 litres in one jug?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "You have a 8 litre jug that is full, plus a 5 litre and a 3 litre jug."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the pours."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "It takes 6 steps."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The shortest route starts: pour the 8 into the 5, then pour the 5 into the 3, then pour the 3 into the 8, and keeps going until 4 litres sits in one jug."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Search every possible state and the shortest path is certain. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Three jugs: A 8 litre jug starts full; a 5 litre jug and a 3 litre jug start empty",
+  "description": "A 8 litre jug starts full; a 5 litre jug and a 3 litre jug start empty. The jugs have no markings and you can only pour from one jug into another. Fewest pours to get exactly 4 litres in one jug?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "jugs"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-19-1",
+  "date": "2026-12-19",
+  "slot": 1,
+  "family": "data-cross",
+  "seed": 1070202421,
+  "key": "data-cross:co2-overtake:2005:GRC-MYS-NZL",
+  "idea": "data-cross:co2-overtake",
+  "experiment": 16,
+  "hook": "dare",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Three countries: New Zealand, Greece and Malaysia. We follow their CO2 emissions per person from 2005 to 2023, using World Bank numbers."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "One of them was lowest in 2005 and is highest in 2023. Which one?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the lines."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Malaysia."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "In 2005 it had 7.01 tonnes, the lowest of the three. By 2023 it had 8.04 tonnes, ahead of New Zealand with 6.11 tonnes and Greece with 4.92 tonnes."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Source: the World Bank. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Who overtook? Which country had the lowest CO2 emissions per person in 2005 but the…",
+  "description": "Which country had the lowest CO2 emissions per person in 2005 but the highest in 2023?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "datacross"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-19-2",
+  "date": "2026-12-19",
+  "slot": 2,
+  "family": "count-shapes",
+  "seed": 280712060,
+  "key": "count-shapes:squares-grid:4x3",
+  "idea": "count-shapes:squares-grid",
+  "experiment": 17,
+  "hook": "setup",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Look at this figure. It is a grid of four columns and three rows."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "How many squares of any size can you count?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch me count them."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "There are 20 squares."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Count every size: 12 of size 1, 6 of size 2, 2 of size 3. That adds up to 20."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Counting only the small ones is the classic mistake. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "How many squares? This figure is a grid of four columns and three rows",
+  "description": "This figure is a grid of four columns and three rows. How many squares of any size can you find?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "countshapes"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-19-3",
+  "date": "2026-12-19",
+  "slot": 3,
+  "family": "mental-math",
+  "seed": 396250593,
+  "key": "mental-math:square-5:45",
+  "idea": "mental-math:square-5",
+  "experiment": 18,
+  "hook": "question",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Numbers ending in five have a shortcut."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "What is 45 squared? Try it without a calculator."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the trick."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "It is 2025."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Take the tens digit, 4. Multiply it by the next number up, 5, to get 20. Then write twenty five after it."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Every square ending in five ends in twenty five. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Mental math race: What is 45 squared?",
+  "description": "What is 45 squared? Beat the calculator with a trick.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "mentalmath"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-20-1",
+  "date": "2026-12-20",
+  "slot": 1,
+  "family": "chess",
+  "seed": 1731119091,
+  "key": "chess:mate-black:bBd7bKb5bNb4bPf3bQg8wKa1",
+  "idea": "chess:mate-black",
+  "experiment": 19,
+  "hook": "dare",
+  "length": "long",
+  "extraThink": 5,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Black to move. Can you find checkmate in one move?"
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which move mates? Queen to a8, Queen to g1, or Queen to a2?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the board."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The answer is Queen to a2."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The queen gives check, and the king has no safe square and no piece can help."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Always check every move that gives check. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Mate in one for Black: Black to move",
+  "description": "Black to move. Find checkmate in one move.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "chess"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-20-2",
+  "date": "2026-12-20",
+  "slot": 2,
+  "family": "geo-length",
+  "seed": 752364211,
+  "key": "geo-length:longer:CZE:MOZ",
+  "idea": "geo-length:longer",
+  "experiment": 20,
+  "hook": "setup",
+  "length": "short",
+  "extraThink": -3,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Measure Czechia and Mozambique from their northern tip to their southern tip."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which one stretches further?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch both measured on the same scale."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Mozambique does. It spans 17 degrees of latitude, about 1,800 kilometers. Czechia spans 2 degrees, about 300 kilometers."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Mozambique runs from 27 degrees south to 10 degrees south. One degree of latitude is always about 111 kilometers, so the difference in latitude gives the length."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Width on a map can fool you, but latitude does not. Follow for a new map puzzle every day."
+   }
+  ],
+  "title": "Which is longer? Which country stretches further from its northern tip to its southern…",
+  "description": "Which country stretches further from its northern tip to its southern tip: Czechia or Mozambique?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "geolength"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-20-3",
+  "date": "2026-12-20",
+  "slot": 3,
+  "family": "illusion",
+  "seed": 1810948587,
+  "key": "illusion:muller-lyer:44:44:tips",
+  "idea": "illusion:muller-lyer",
+  "experiment": 21,
+  "hook": "question",
+  "length": "short",
+  "extraThink": -3,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which line is longer?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Here are two horizontal lines. One ends in arrowheads, the other in reversed arrowheads."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the proof."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "They are exactly the same length."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The fins fool your sense of depth, so your brain misjudges the line."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Trust the ruler, not your eyes. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which line is longer? Two horizontal lines, one with arrowheads at its ends and one with…",
+  "description": "Two horizontal lines, one with arrowheads at its ends and one with reversed arrowheads. Which is longer?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "illusion"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ }
+]
