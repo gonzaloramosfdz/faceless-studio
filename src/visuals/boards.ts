@@ -30,6 +30,9 @@ import { SpotDiffBoard } from '../puzzles/spot-diff/Board';
 import { SequenceBoard } from '../puzzles/sequence/Board';
 import { MentalMathBoard } from '../puzzles/mental-math/Board';
 import { TimePuzzleBoard } from '../puzzles/time-puzzle/Board';
+import { SortRaceBoard } from '../puzzles/sort-race/Board';
+import { GaltonBoard } from '../puzzles/galton/Board';
+import { JugsBoard } from '../puzzles/jugs/Board';
 
 export type BoardProps = { puzzle: Puzzle<any>; timeline: Timeline; size: number };
 
@@ -65,4 +68,7 @@ export const boards: Record<string, React.FC<BoardProps>> = {
   sequence: SequenceBoard,
   'mental-math': MentalMathBoard,
   'time-puzzle': TimePuzzleBoard,
+  'sort-race': SortRaceBoard,
+  galton: GaltonBoard,
+  jugs: JugsBoard,
 };

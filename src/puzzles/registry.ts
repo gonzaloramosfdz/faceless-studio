@@ -29,6 +29,9 @@ import { spotDiff } from './spot-diff';
 import { sequence } from './sequence';
 import { mentalMath } from './mental-math';
 import { timePuzzle } from './time-puzzle';
+import { sortRace } from './sort-race';
+import { galton } from './galton';
+import { jugs } from './jugs';
 import { storyFamilies } from '../stories';
 
 export const families: Record<string, Family<any>> = {
@@ -62,5 +65,8 @@ export const families: Record<string, Family<any>> = {
   [sequence.id]: sequence,
   [mentalMath.id]: mentalMath,
   [timePuzzle.id]: timePuzzle,
+  [sortRace.id]: sortRace,
+  [galton.id]: galton,
+  [jugs.id]: jugs,
   ...Object.fromEntries(storyFamilies.map((f) => [f.id, f])),
 };
