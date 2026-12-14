@@ -1,6 +1,6 @@
 # faceless-studio
 
-Automated channel of Roblox-style animated story shorts (original blocky characters, narrator plus character voices, captions). The older physics puzzles ("predict, then watch") are still in the code and come back with the repo variable `CONTENT=puzzles`. English. YouTube Shorts only for now; Instagram Reels is built but off (repo variable `PLATFORMS`, default `youtube`; set `youtube,instagram` to add it). Facebook and TikTok dropped. Weekly long-form is built but off (`LONGFORM_ENABLED`). Budget $0. Public repo. Full plan: PLAN.md. Research cache: research/ (reuse if under 30 days old).
+Automated YouTube Shorts channel running a 50-video experiment over 25 niches (2 videos each; the Roblox-style story exactly 1), then posting only the 15 best formats. Every video is "predict, then watch": generated and verified by code. English. YouTube only (Instagram built, off: no working IG token). Budget $0. Public repo. Plan: PLAN.md. Research cache: research/ (reuse if under 30 days old).
 
 ## Rules that always apply
 - The daily pipeline is plain code. No Claude session, no extensions.
@@ -53,10 +53,14 @@ Node 22 + TypeScript (tsx), Remotion 4 for visuals, Python (kokoro-onnx) for voi
 ## Measured (4-CPU machine, same size as the public-repo runner)
 - Voice about 2 s per sentence plus about 10 s model load. Render about 60 to 80 s for a 40 to 60 s video. Whole video under 2 minutes.
 
-## Status (2026-12-13)
-- Switched to story shorts on branch `roblox-stories`. Queue cleared; the Post job plans 7 days by itself when the queue is empty.
-- Posting has failed since 2026-11-19: `invalid_grant`, the YouTube refresh token expired because the Google OAuth app is still in Testing. Owner must publish the app to production and replace `YT_REFRESH_TOKEN` (SETUP.md block 2). Schedules are off (`SCHEDULE_ENABLED` is not `true`).
-- `data/review.json` already counts 5 YouTube approvals, so once the schedule is on, stories go public with no review step. Set `youtube` to 0 there to review the first stories again.
+## Experiment (from 2026-12-13)
+- Niche = `nicheOf(family)` in `src/script/experiment.ts`: one family each, except physics (8 families), data (`data-*`), geography (`geo-*`) and story (`story-*`). Format = idea key `family:variant`.
+- `CONTENT=experiment` (repo variable, also the code default): `src/cli/batch.ts` queues `experiments/plan.json` at 3 a day (variables per post: niche, format, seed, hook setup/question/dare, length short/standard/long = 0.5x/1x/1.5x thinking time); then, until `data/formats.json` exists, every non-story format at 2 a day; then only the selected formats, weighted by score, 2 a day. `npx tsx src/cli/experiment.ts [--force]` rebuilds the plan (refuses once posting has started).
+- Planner rule: a format at most once per 7 days; a seed never reused.
+- Weekly (Sunday): `src/analytics/report.ts` fetches Data API + Analytics per video (back-fills the 22 old physics videos), scores videos live 7+ days (z-scores: views 40%, avg view % 30%, engagement 20%, subs per 1k views 10%), writes the top 15 to `data/formats.json` once all 50 are scored, swaps bottom 3 for 3 trials every 28 days (`data/formats-log.json`). `src/analytics/review.ts` opens the one issue "Weekly review <date>" (run from the end of batch.ts in the Weekly workflow).
+- Fail-safe: two failed runs of a workflow in a row open one issue labeled `paused` (`src/publish/failsafe.ts`, from the finish action); `post.ts` posts nothing while it is open. Close it to resume. Pause everything: `gh variable set SCHEDULE_ENABLED --body false`.
+- The gh token here lacks the `workflow` scope, so `.github/workflows/` cannot be pushed from this machine. Cleaner workflow versions (3 explicit post slots, gate step, review step) are on local branch `workflows-pending`; push after `gh auth refresh -s workflow`.
+- Story renders on the runner: 12 min (1024 shadow map, all cores). Puzzle renders: about 1 min.
 
 ## Cloud status (2026-11-11)
 - Repo: github.com/gonzaloramosfdz/faceless-studio (public). `gh` GraphQL is blocked in Claude sessions: use `gh api` REST calls.
