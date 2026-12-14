@@ -23,6 +23,9 @@ import { matchsticks } from './matchsticks';
 import { space } from './space';
 import { elements } from './elements';
 import { moneyMath } from './money-math';
+import { maze } from './maze';
+import { cubeNet } from './cube-net';
+import { spotDiff } from './spot-diff';
 import { storyFamilies } from '../stories';
 
 export const families: Record<string, Family<any>> = {
@@ -50,5 +53,8 @@ export const families: Record<string, Family<any>> = {
   [space.id]: space,
   [elements.id]: elements,
   [moneyMath.id]: moneyMath,
+  [maze.id]: maze,
+  [cubeNet.id]: cubeNet,
+  [spotDiff.id]: spotDiff,
   ...Object.fromEntries(storyFamilies.map((f) => [f.id, f])),
 };

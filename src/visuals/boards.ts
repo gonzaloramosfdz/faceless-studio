@@ -24,6 +24,9 @@ import { MatchsticksBoard } from '../puzzles/matchsticks/Board';
 import { SpaceBoard } from '../puzzles/space/Board';
 import { ElementsBoard } from '../puzzles/elements/Board';
 import { MoneyBoard } from '../puzzles/money-math/Board';
+import { MazeBoard } from '../puzzles/maze/Board';
+import { CubeNetBoard } from '../puzzles/cube-net/Board';
+import { SpotDiffBoard } from '../puzzles/spot-diff/Board';
 
 export type BoardProps = { puzzle: Puzzle<any>; timeline: Timeline; size: number };
 
@@ -53,4 +56,7 @@ export const boards: Record<string, React.FC<BoardProps>> = {
   space: SpaceBoard,
   elements: ElementsBoard,
   'money-math': MoneyBoard,
+  maze: MazeBoard,
+  'cube-net': CubeNetBoard,
+  'spot-diff': SpotDiffBoard,
 };
