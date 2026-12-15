@@ -1671,5 +1671,151 @@
    }
   },
   "seconds": 36.36666666666667
+ },
+ {
+  "id": "2026-12-15-2",
+  "date": "2026-12-15",
+  "slot": 2,
+  "family": "story-mansion",
+  "seed": 810532570,
+  "key": "story-mansion:kindness:Eli-Kendra-Toby:40fi1",
+  "idea": "story-mansion:kindness",
+  "experiment": 5,
+  "hook": "setup",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "b0",
+    "kind": "hook",
+    "step": 0,
+    "text": "This is Eli. Eli had saved for months to get the hiding champion title.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b1",
+    "kind": "step",
+    "step": 1,
+    "text": "He only needed one more coin.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b2",
+    "kind": "step",
+    "step": 2,
+    "text": "But then Eli saw a new player sitting alone, crying.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b3",
+    "kind": "step",
+    "step": 3,
+    "text": "Nobody wants to play with me. I have zero coins.",
+    "voice": "am_adam",
+    "speaker": "F"
+   },
+   {
+    "id": "b4",
+    "kind": "step",
+    "step": 4,
+    "text": "Ew, a new player. Go back to the lobby!",
+    "voice": "af_jessica",
+    "speaker": "R"
+   },
+   {
+    "id": "b5",
+    "kind": "step",
+    "step": 5,
+    "text": "Eli looked at his savings... and gave every single coin away.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b6",
+    "kind": "step",
+    "step": 6,
+    "text": "Why would you do that for me?",
+    "voice": "am_adam",
+    "speaker": "F"
+   },
+   {
+    "id": "b7",
+    "kind": "step",
+    "step": 7,
+    "text": "Because nobody helped me when I was new.",
+    "voice": "am_liam",
+    "speaker": "H"
+   },
+   {
+    "id": "b8",
+    "kind": "step",
+    "step": 8,
+    "text": "The next day, Eli logged in... and couldn't believe his eyes.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b9",
+    "kind": "step",
+    "step": 9,
+    "text": "The crying new player was actually the owner of the haunted mansion.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b10",
+    "kind": "step",
+    "step": 10,
+    "text": "You were the only one who was kind to me. So this is for you.",
+    "voice": "am_adam",
+    "speaker": "F"
+   },
+   {
+    "id": "b11",
+    "kind": "step",
+    "step": 11,
+    "text": "Eli got the hiding champion title, plus a giant bag of coins.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b12",
+    "kind": "step",
+    "step": 12,
+    "text": "And Kendra? Kendra got banned for being mean.",
+    "voice": "am_michael",
+    "speaker": "N"
+   },
+   {
+    "id": "b13",
+    "kind": "final",
+    "step": 13,
+    "text": "Would you have helped the new player? Tell me in the comments.",
+    "voice": "am_michael",
+    "speaker": "N"
+   }
+  ],
+  "title": "This new player had nothing, so Eli did this",
+  "description": "This is Eli. Eli had saved for months to get the hiding champion title. Watch to the end.\n\nA new story every day.\n\nOriginal animated story with blocky characters made by our own code. Voices are AI-generated. Not affiliated with or endorsed by Roblox Corporation.",
+  "tags": [
+   "roblox",
+   "robloxstory",
+   "animation",
+   "story",
+   "hideandseek"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "QV4I98NGl4Y",
+    "url": "https://youtu.be/QV4I98NGl4Y"
+   }
+  },
+  "seconds": 44.166666666666664
  }
 ]
