@@ -1532,5 +1532,77 @@
    }
   },
   "seconds": 52.8
+ },
+ {
+  "id": "2026-12-14-3",
+  "date": "2026-12-14",
+  "slot": 3,
+  "family": "elements",
+  "seed": 1714047382,
+  "key": "elements:boils:last:Ir-K-S",
+  "idea": "elements:boils",
+  "experiment": 3,
+  "hook": "dare",
+  "length": "short",
+  "extraThink": -3,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Three elements: Iridium, Potassium or Sulfur. Heat them up."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which one boils last?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now check the table."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "text": "Iridium.",
+    "step": 1
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "text": "Iridium boils at 4,428 degrees Celsius. Potassium boils at 759 degrees Celsius. Sulfur boils at 445 degrees Celsius.",
+    "step": 2
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Every element has its own place in the table. Data from PubChem. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which boils last? Heat all three",
+  "description": "Heat all three. Which one boils last: Iridium, Potassium or Sulfur?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "elements"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "-ISDduVOh4U",
+    "url": "https://youtu.be/-ISDduVOh4U"
+   }
+  },
+  "seconds": 37.53333333333333
  }
 ]
