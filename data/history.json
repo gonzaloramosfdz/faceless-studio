@@ -2229,5 +2229,72 @@
    }
   },
   "seconds": 35.8
+ },
+ {
+  "id": "2026-12-17-3",
+  "date": "2026-12-17",
+  "slot": 3,
+  "family": "matchsticks",
+  "seed": 677561794,
+  "key": "matchsticks:add:7-2=9>7+2=9",
+  "idea": "matchsticks:add",
+  "experiment": 12,
+  "hook": "question",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Add exactly one stick to fix it. Which equation do you get?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "This equation is built from matchsticks, and it is wrong: 7 minus 2 equals 9."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the stick."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "You get 7 plus 2 equals 9."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "One stick goes in: the minus becomes plus. Now both sides match."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Check every symbol, not only the digits. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Add one matchstick: This equation is made of matchsticks, and it is wrong: 7 - 2 = 9",
+  "description": "This equation is made of matchsticks, and it is wrong: 7 - 2 = 9. Add exactly one matchstick to make it true. Which equation do you get?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "matchsticks"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "DrXj2saDq-0",
+    "url": "https://youtu.be/DrXj2saDq-0"
+   }
+  },
+  "seconds": 31.533333333333335
  }
 ]
