@@ -2641,5 +2641,72 @@
    }
   },
   "seconds": 39.36666666666667
+ },
+ {
+  "id": "2026-12-19-3",
+  "date": "2026-12-19",
+  "slot": 3,
+  "family": "mental-math",
+  "seed": 396250593,
+  "key": "mental-math:square-5:45",
+  "idea": "mental-math:square-5",
+  "experiment": 18,
+  "hook": "question",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Numbers ending in five have a shortcut."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "What is 45 squared? Try it without a calculator."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the trick."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "It is 2025."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Take the tens digit, 4. Multiply it by the next number up, 5, to get 20. Then write twenty five after it."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Every square ending in five ends in twenty five. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Mental math race: What is 45 squared?",
+  "description": "What is 45 squared? Beat the calculator with a trick.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "mentalmath"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "KlVy3RjFO2U",
+    "url": "https://youtu.be/KlVy3RjFO2U"
+   }
+  },
+  "seconds": 38.7
  }
 ]
