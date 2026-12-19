@@ -2435,5 +2435,72 @@
    }
   },
   "seconds": 35.6
+ },
+ {
+  "id": "2026-12-18-3",
+  "date": "2026-12-18",
+  "slot": 3,
+  "family": "jugs",
+  "seed": 1178068033,
+  "key": "jugs:split:8-5-3>4",
+  "idea": "jugs:split",
+  "experiment": 15,
+  "hook": "question",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Each pour is one step. What is the fewest steps to get exactly 4 litres in one jug?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "You have a 8 litre jug that is full, plus a 5 litre and a 3 litre jug."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the pours."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "It takes 6 steps."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The shortest route starts: pour the 8 into the 5, then pour the 5 into the 3, then pour the 3 into the 8, and keeps going until 4 litres sits in one jug."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Search every possible state and the shortest path is certain. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Three jugs: A 8 litre jug starts full; a 5 litre jug and a 3 litre jug start empty",
+  "description": "A 8 litre jug starts full; a 5 litre jug and a 3 litre jug start empty. The jugs have no markings and you can only pour from one jug into another. Fewest pours to get exactly 4 litres in one jug?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "jugs"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "f-9cbKps3MI",
+    "url": "https://youtu.be/f-9cbKps3MI"
+   }
+  },
+  "seconds": 44.53333333333333
  }
 ]
