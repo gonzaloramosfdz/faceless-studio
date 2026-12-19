@@ -2574,5 +2574,72 @@
    }
   },
   "seconds": 52.96666666666667
+ },
+ {
+  "id": "2026-12-19-2",
+  "date": "2026-12-19",
+  "slot": 2,
+  "family": "count-shapes",
+  "seed": 280712060,
+  "key": "count-shapes:squares-grid:4x3",
+  "idea": "count-shapes:squares-grid",
+  "experiment": 17,
+  "hook": "setup",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Look at this figure. It is a grid of four columns and three rows."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "How many squares of any size can you count?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch me count them."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "There are 20 squares."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Count every size: 12 of size 1, 6 of size 2, 2 of size 3. That adds up to 20."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Counting only the small ones is the classic mistake. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "How many squares? This figure is a grid of four columns and three rows",
+  "description": "This figure is a grid of four columns and three rows. How many squares of any size can you find?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "countshapes"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "ExeNR5LuGAk",
+    "url": "https://youtu.be/ExeNR5LuGAk"
+   }
+  },
+  "seconds": 39.36666666666667
  }
 ]
