@@ -118,5 +118,1300 @@
   "wording": "template",
   "status": "queued",
   "platforms": {}
+ },
+ {
+  "id": "2026-12-21-1",
+  "date": "2026-12-21",
+  "slot": 1,
+  "family": "cube-net",
+  "seed": 1292317093,
+  "key": "cube-net:which-net:001011213141|000111213102|000102122232",
+  "idea": "cube-net:which-net",
+  "experiment": 22,
+  "hook": "dare",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Here are three flat patterns made of six squares, marked A, B and C. Only one of them folds into a cube."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which one is a real cube net?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch it fold."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Pattern B folds into a perfect cube."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "In the other two, some squares would land on top of each other, and a side of the cube would be left open."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "A row of four squares wraps around the cube, and one square on each side caps it. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which folds into a cube? Three flat patterns of six squares",
+  "description": "Three flat patterns of six squares. Only one of them folds into a cube. Which one?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "cubenet"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-21-2",
+  "date": "2026-12-21",
+  "slot": 2,
+  "family": "pendulum",
+  "seed": 438057233,
+  "key": "pendulum:mass:3:5:0.5:8",
+  "idea": "pendulum:mass",
+  "experiment": 23,
+  "hook": "setup",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Two pendulums have strings of the same length. Pendulum A carries a bob of 5 kilograms. Pendulum B carries a bob of 0.5 kilograms. Both are released together from the same small angle."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which one swings faster?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch what actually happens."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Neither. They swing at exactly the same rate, about 3.5 seconds for one full swing."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "A heavier bob is pulled harder by gravity, but it is also harder to get moving. The two effects cancel exactly, so the mass makes no difference."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Only the length of the string and the strength of gravity set the pace. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which swings faster? Two pendulums have strings of the same length, 3 m",
+  "description": "Two pendulums have strings of the same length, 3 m. Bob A has a mass of 5 kg, bob B has a mass of 0.5 kg. Both are released together from the same small angle. No air resistance. Which swings faster, meaning which takes less time for one full swing back and forth?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "pendulum"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-21-3",
+  "date": "2026-12-21",
+  "slot": 3,
+  "family": "time-puzzle",
+  "seed": 241108771,
+  "key": "time-puzzle:clock-angle:6:5",
+  "idea": "time-puzzle:clock-angle",
+  "experiment": 24,
+  "hook": "question",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "What is the angle between the two hands?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "It is exactly 6:05 on an analog clock."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch it work out."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "It is 152 and a half degrees."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The minute hand sits at 30 degrees. The hour hand has already moved on, to 182 and a half degrees, because it creeps half a degree every minute. The gap is 152 and a half degrees."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Do not forget the hour hand moves too. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Clock hands: What is the smaller angle between the hour hand and the minute hand at 6:05?",
+  "description": "What is the smaller angle between the hour hand and the minute hand at 6:05?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "timepuzzle"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-22-1",
+  "date": "2026-12-22",
+  "slot": 1,
+  "family": "sort-race",
+  "seed": 1905779213,
+  "key": "sort-race:first:quick+insertion+merge:10653918472",
+  "idea": "sort-race:first",
+  "experiment": 25,
+  "hook": "dare",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "These 10 bars are in random order. Three sorting algorithms race on the very same bars."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Score is comparisons plus moves. Quick sort, Insertion sort, or Merge sort: which finishes first?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the race."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Quick sort finishes first with 32 steps. The others took 65 and 58."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Quick sort splits the row around a pivot and the pivots here landed near the middle."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Count the work, not the reputation. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which sort finishes first? 10 bars are in random order",
+  "description": "10 bars are in random order. Three sorting algorithms race to sort the same bars. Score = comparisons plus moves, and the lowest score finishes first. Which finishes first?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "sortrace"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-22-2",
+  "date": "2026-12-22",
+  "slot": 2,
+  "family": "liars",
+  "seed": 949733677,
+  "key": "liars:culprit-liar:5:w4.e04.w3.e34.w3:JonIvyKitFinnLeo",
+  "idea": "liars:culprit-liar",
+  "experiment": 26,
+  "hook": "setup",
+  "length": "long",
+  "extraThink": 5,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Five suspects, and exactly one did it. Exactly one of them is lying. Jon says, it wasn't Leo. Ivy says, it was Jon or Leo. Kit says, it was Finn."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Finn says, it was me or Leo. Leo says, it was Finn. Who did it?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now let us check."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "It was Finn."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Imagine each suspect guilty and count the true statements. Only Finn gives exactly 4 true statements, so only Finn fits."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Assume a suspect, count the true statements, and only one assumption survives. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Exactly one liar: Five suspects, exactly one of them lies",
+  "description": "Five suspects, exactly one of them lies. Who did it? Exactly one suspect is guilty, and each makes one statement.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "liars"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-22-3",
+  "date": "2026-12-22",
+  "slot": 3,
+  "family": "money-math",
+  "seed": 1792113531,
+  "key": "money-math:lossgain:loss-first:200:60",
+  "idea": "money-math:lossgain",
+  "experiment": 27,
+  "hook": "question",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "How much is in it now?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "A pot of 200 dollars loses 60 percent. Then it gains 60 percent."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the math."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "text": "128 dollars.",
+    "step": 1
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "text": "After the first move you have 80 dollars. The second percentage is taken from that new amount, not the old one, so the pot ends 72 dollars short.",
+    "step": 2
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Percentages always apply to the current amount. This is math, not financial advice. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Where do you end up? A pot of $200 loses 60%, then the next round gains 60%",
+  "description": "A pot of $200 loses 60%, then the next round gains 60%. How much is in it now?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "moneymath"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-23-1",
+  "date": "2026-12-23",
+  "slot": 1,
+  "family": "elements",
+  "seed": 1568356707,
+  "key": "elements:heavier:heavier:Au-Cr-Nb",
+  "idea": "elements:heavier",
+  "experiment": 28,
+  "hook": "dare",
+  "length": "long",
+  "extraThink": 3,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Three atoms: Gold, Chromium or Niobium."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which atom is heavier?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now check the table."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "text": "Gold.",
+    "step": 1
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "text": "Gold weighs 196.96657 atomic mass units per atom. Chromium weighs 51.996 atomic mass units. Niobium weighs 92.90637 atomic mass units.",
+    "step": 2
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Every element has its own place in the table. Data from PubChem. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which atom is heavier? Which atom is heavier: Gold, Chromium or Niobium?",
+  "description": "Which atom is heavier: Gold, Chromium or Niobium?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "elements"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-23-2",
+  "date": "2026-12-23",
+  "slot": 2,
+  "family": "spot-diff",
+  "seed": 234857199,
+  "key": "spot-diff:panel:sea:1a6dj9f:1:1",
+  "idea": "spot-diff:panel",
+  "experiment": 29,
+  "hook": "setup",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Here are three pictures. Two are exactly the same, and one has been changed."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which picture is the odd one out?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the circles."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The top right picture is different."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "It has one missing object, so that one detail give it away."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Compare two pictures first, and the third will tell you who is right. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which one changed? Three pictures, but only two are identical",
+  "description": "Three pictures, but only two are identical. One has been changed. Which one is different?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "spotdiff"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-23-3",
+  "date": "2026-12-23",
+  "slot": 3,
+  "family": "maze",
+  "seed": 222188161,
+  "key": "maze:entrance:7:gx4bwm:0.0-0.4-6.3:5.0",
+  "idea": "maze:entrance",
+  "experiment": 30,
+  "hook": "question",
+  "length": "short",
+  "extraThink": -3,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which entrance gets you out?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Three entrances lead into this maze, marked A, B and C. Only one of them connects to the exit."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the runners."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Entrance A reaches the exit, in 5 steps."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The other two runners search every corridor, hit dead ends, and never find the way out."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Tracing back from the exit is often faster than guessing from the start. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which entrance? Three entrances, A, B and C, lead into this maze",
+  "description": "Three entrances, A, B and C, lead into this maze. Only one of them connects to the exit star. Which one?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "maze"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-24-1",
+  "date": "2026-12-24",
+  "slot": 1,
+  "family": "galton",
+  "seed": 1114204884,
+  "key": "galton:middle:6r30b:1114204884000",
+  "idea": "galton:middle",
+  "experiment": 31,
+  "hook": "dare",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "30 balls fall through 6 rows of pegs. At every peg, a ball goes left or right."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "How many balls land in the middle three bins?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the balls fall."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "22 of the 30 balls land in the middle three bins."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Paths that zigzag end near the middle, and there are many more of them than paths that always go one way."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "The pile is chance, but the shape is not. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "How many land in the middle? 30 balls fall through 6 rows of pegs",
+  "description": "30 balls fall through 6 rows of pegs. At every peg a ball goes left or right by chance. How many balls land in the middle three bins?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "galton"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-24-2",
+  "date": "2026-12-24",
+  "slot": 2,
+  "family": "make-number",
+  "seed": 1918492882,
+  "key": "make-number:cannot-make:3789|2999|1145",
+  "idea": "make-number:cannot-make",
+  "experiment": 32,
+  "hook": "setup",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Set A is 3, 7, 8, 9. Set B is 2, 9, 9, 9. Set C is 1, 1, 4, 5."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Use each number once, with plus, minus, times, divided by and brackets. One set can never make 24. Which one?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Set B can never make 24."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "A search tried every order, every operation and every placement of brackets. The other two sets each have a way, shown on screen."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Proving something is impossible means checking everything. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "One set cannot: One of these sets can never make 24",
+  "description": "One of these sets can never make 24. Which one? Use each number once, with plus, minus, times, divide and brackets.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "makenumber"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-24-3",
+  "date": "2026-12-24",
+  "slot": 3,
+  "family": "codebreak",
+  "seed": 1144267775,
+  "key": "codebreak:letters:ADBF:EFBA.EHGC.CFAE.GBHD.ACEF",
+  "idea": "codebreak:letters",
+  "experiment": 33,
+  "hook": "question",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Clue 4: G B H D, two letters right, wrong places. Clue 5: A C E F, two letters right and in place. Is it A H B F, A G B F, or A D B F?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Crack the four letter code. Clue 1: E F B A, one letter right and in place, two right but in the wrong place. Clue 2: E H G C, no letter is right. Clue 3: C F A E, two letters right, wrong places."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your guess. Now watch the clues cross out the wrong letters."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The code is A D B F."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Only A D B F fits all 5 clues, and every other code breaks at least one."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Test each clue against each option. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Crack the letter code: Crack the letter code",
+  "description": "Crack the letter code. Each clue is a guess and what it got right. Which code fits every clue?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "codebreak"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-25-1",
+  "date": "2026-12-25",
+  "slot": 1,
+  "family": "chance",
+  "seed": 1750679318,
+  "key": "chance:birthday:threshold:400:2",
+  "idea": "chance:birthday",
+  "experiment": 34,
+  "hook": "dare",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "People walk into a room one at a time. Their year has 400 days, every birthday equally likely."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "How many people do you need before a shared birthday is more than 99 percent likely?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch hundreds of random groups."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "You need 60 people. With 59, the chance is about 98.9 percent. With 60, it is about 99.1 percent."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Do not think about one person matching you. Think about pairs. 60 people make 1770 different pairs, and every pair is a chance to match."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Pairs grow much faster than people. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Birthday paradox: How many people until a shared birthday is more than 99 % likely?",
+  "description": "How many people until a shared birthday is more than 99 % likely? Imagine a planet whose year has 400 days, every birthday equally likely.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "chance"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-25-2",
+  "date": "2026-12-25",
+  "slot": 2,
+  "family": "space",
+  "seed": 842619687,
+  "key": "space:fit:Neptune:Moon",
+  "idea": "space:fit",
+  "experiment": 35,
+  "hook": "setup",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Line up Moons side by side across the whole width of Neptune."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "How many would fit?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the numbers."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "text": "About 14.3.",
+    "step": 1
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "text": "Neptune is 49,528 kilometers across and the Moon is 3,475. Divide one by the other and you get 14.3.",
+    "step": 2
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Size compares by diameter, not by looks. Data from NASA. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "How many fit? How many Moons would fit side by side across the diameter of Neptune?",
+  "description": "How many Moons would fit side by side across the diameter of Neptune?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "space"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-25-3",
+  "date": "2026-12-25",
+  "slot": 3,
+  "family": "matchsticks",
+  "seed": 762726523,
+  "key": "matchsticks:move:3-7=4>3+1=4",
+  "idea": "matchsticks:move",
+  "experiment": 36,
+  "hook": "question",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Move exactly one stick to fix it. Which equation do you get?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "This equation is built from matchsticks, and it is wrong: 3 minus 7 equals 4."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the stick."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "You get 3 plus 1 equals 4."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "One stick moves: the minus becomes plus and the 7 becomes 1. Now both sides match."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Check every symbol, not only the digits. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Move one matchstick: This equation is made of matchsticks, and it is wrong: 3 - 7 = 4",
+  "description": "This equation is made of matchsticks, and it is wrong: 3 - 7 = 4. Move exactly one matchstick to make it true. Which equation do you get?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "matchsticks"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-26-1",
+  "date": "2026-12-26",
+  "slot": 1,
+  "family": "sequence",
+  "seed": 140704599,
+  "key": "sequence:special:tri:6,10,15,21,28,36",
+  "idea": "sequence:special",
+  "experiment": 37,
+  "hook": "dare",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Look at this number pattern. 6, 10, 15, 21, 28, 36."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "What number comes next?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the pattern."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The next number is 45."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The rule: these are triangular numbers: the gaps grow by one each step. That takes 36 to 45."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Find the rule between neighbours and the rest follows. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "What comes next? 6, 10, 15, 21, 28, 36, ..",
+  "description": "6, 10, 15, 21, 28, 36, ... What number comes next?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "sequence"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-26-2",
+  "date": "2026-12-26",
+  "slot": 2,
+  "family": "unscramble",
+  "seed": 1684080938,
+  "key": "unscramble:scramble:bring:gbrin",
+  "idea": "unscramble:scramble",
+  "experiment": 38,
+  "hook": "setup",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Unscramble these letters: G B R I N."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Is the word bring, rugby, or brown?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the letters move."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The word is bring, spelled B R I N G."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "All 5 letters fit it exactly. Rugby needs 2 letters the tiles lack, so it fails."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Look for common endings and letter pairs first. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Unscramble the word: Unscramble these letters: G B R I N",
+  "description": "Unscramble these letters: G B R I N. Which word do they spell?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "unscramble"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-26-3",
+  "date": "2026-12-26",
+  "slot": 3,
+  "family": "jugs",
+  "seed": 1407802159,
+  "key": "jugs:river:dog-hen-cat-goat-mouse:2",
+  "idea": "jugs:river",
+  "experiment": 39,
+  "hook": "question",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Left alone, the dog eats the cat, and the cat eats the mouse. What is the fewest number of crossings?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "A farmer must ferry a dog, a hen, a cat, a goat, a mouse across a river. The boat holds the farmer and up to two items."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the boat."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The shortest plan takes 5 crossings."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "It starts: take the cat over, then cross back alone, then take the hen and the goat over, and sometimes brings an item back to keep everyone safe."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Sometimes you must go backwards to move forwards. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "River crossing: A farmer must ferry dog, hen, cat, goat, mouse across a river",
+  "description": "A farmer must ferry dog, hen, cat, goat, mouse across a river. The boat takes the farmer and up to two items at a time. Left alone together: dog and cat, cat and mouse (one eats the other). Fewest crossings to get everything over?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "jugs"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-27-1",
+  "date": "2026-12-27",
+  "slot": 1,
+  "family": "data-rank",
+  "seed": 47295964,
+  "key": "data-rank:life:hi:2013:CAN-GEO-SLB",
+  "idea": "data-rank:life",
+  "experiment": 40,
+  "hook": "dare",
+  "length": "short",
+  "extraThink": -3,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Three countries: Georgia, Canada and Solomon Islands. We are using World Bank numbers for 2013."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which one had the longest life expectancy at birth?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the bars."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Canada, with 81.7 years in 2013."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "That is 1.1 times the figure for Georgia, which had 73.0 years. Solomon Islands had 69.0 years."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Source: the World Bank. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which is higher? Which of these countries had the longest life expectancy at birth in…",
+  "description": "Which of these countries had the longest life expectancy at birth in 2013?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "datarank"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-27-2",
+  "date": "2026-12-27",
+  "slot": 2,
+  "family": "count-shapes",
+  "seed": 362141282,
+  "key": "count-shapes:triangles-fan:61101810161101510161101111016110110101",
+  "idea": "count-shapes:triangles-fan",
+  "experiment": 41,
+  "hook": "setup",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Look at this figure. It is a triangle with 4 lines running from the top corner to the base."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "How many triangles of any size can you count?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch me count them."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "There are 15 triangles."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The small ones are easy to see. The rest are bigger triangles made of several pieces, and those are the ones people miss."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Counting only the small ones is the classic mistake. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "How many triangles? This figure is a triangle with 4 lines running from the top corner…",
+  "description": "This figure is a triangle with 4 lines running from the top corner to the base. How many triangles of any size can you find?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "countshapes"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-27-3",
+  "date": "2026-12-27",
+  "slot": 3,
+  "family": "mental-math",
+  "seed": 1403879825,
+  "key": "mental-math:tip-15:62",
+  "idea": "mental-math:tip-15",
+  "experiment": 42,
+  "hook": "question",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Do it in your head, before the timer ends."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Your bill is 62 dollars. What is a fifteen percent tip?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the trick."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The tip is 9 dollars and 30 cents."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Ten percent is 6 dollars and 20 cents, just move the decimal. Five percent is half of that, 3 dollars and 10 cents. Add them together."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Ten percent plus half of it is fifteen percent. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Mental math race: Your bill is $62",
+  "description": "Your bill is $62. What is a 15% tip? Do it in your head.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "mentalmath"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
  }
 ]
