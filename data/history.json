@@ -2708,5 +2708,77 @@
    }
   },
   "seconds": 38.7
+ },
+ {
+  "id": "2026-12-20-1",
+  "date": "2026-12-20",
+  "slot": 1,
+  "family": "chess",
+  "seed": 1731119091,
+  "key": "chess:mate-black:bBd7bKb5bNb4bPf3bQg8wKa1",
+  "idea": "chess:mate-black",
+  "experiment": 19,
+  "hook": "dare",
+  "length": "long",
+  "extraThink": 5,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Black to move. Can you find checkmate in one move?"
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which move mates? Queen to a8, Queen to g1, or Queen to a2?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the board."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The answer is Queen to a2."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The queen gives check, and the king has no safe square and no piece can help."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Always check every move that gives check. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Mate in one for Black: Black to move",
+  "description": "Black to move. Find checkmate in one move.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "chess"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "QsX0JKj3mT0",
+    "url": "https://youtu.be/QsX0JKj3mT0"
+   }
+  },
+  "seconds": 42.3
  }
 ]
