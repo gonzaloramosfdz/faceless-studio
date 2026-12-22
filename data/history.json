@@ -3259,5 +3259,72 @@
    }
   },
   "seconds": 53.266666666666666
+ },
+ {
+  "id": "2026-12-22-3",
+  "date": "2026-12-22",
+  "slot": 3,
+  "family": "money-math",
+  "seed": 1792113531,
+  "key": "money-math:lossgain:loss-first:200:60",
+  "idea": "money-math:lossgain",
+  "experiment": 27,
+  "hook": "question",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "How much is in it now?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "A pot of 200 dollars loses 60 percent. Then it gains 60 percent."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the math."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "text": "128 dollars.",
+    "step": 1
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "text": "After the first move you have 80 dollars. The second percentage is taken from that new amount, not the old one, so the pot ends 72 dollars short.",
+    "step": 2
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Percentages always apply to the current amount. This is math, not financial advice. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Where do you end up? A pot of $200 loses 60%, then the next round gains 60%",
+  "description": "A pot of $200 loses 60%, then the next round gains 60%. How much is in it now?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "moneymath"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "-zSqL6_tQnM",
+    "url": "https://youtu.be/-zSqL6_tQnM"
+   }
+  },
+  "seconds": 44.6
  }
 ]
