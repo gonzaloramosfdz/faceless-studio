@@ -3604,5 +3604,72 @@
    }
   },
   "seconds": 35.93333333333333
+ },
+ {
+  "id": "2026-12-24-2",
+  "date": "2026-12-24",
+  "slot": 2,
+  "family": "make-number",
+  "seed": 1918492882,
+  "key": "make-number:cannot-make:3789|2999|1145",
+  "idea": "make-number:cannot-make",
+  "experiment": 32,
+  "hook": "setup",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Set A is 3, 7, 8, 9. Set B is 2, 9, 9, 9. Set C is 1, 1, 4, 5."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Use each number once, with plus, minus, times, divided by and brackets. One set can never make 24. Which one?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Set B can never make 24."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "A search tried every order, every operation and every placement of brackets. The other two sets each have a way, shown on screen."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Proving something is impossible means checking everything. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "One set cannot: One of these sets can never make 24",
+  "description": "One of these sets can never make 24. Which one? Use each number once, with plus, minus, times, divide and brackets.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "makenumber"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "Fs7PWg-oXYc",
+    "url": "https://youtu.be/Fs7PWg-oXYc"
+   }
+  },
+  "seconds": 47.63333333333333
  }
 ]
