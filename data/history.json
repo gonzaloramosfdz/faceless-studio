@@ -3671,5 +3671,72 @@
    }
   },
   "seconds": 47.63333333333333
+ },
+ {
+  "id": "2026-12-24-3",
+  "date": "2026-12-24",
+  "slot": 3,
+  "family": "codebreak",
+  "seed": 1144267775,
+  "key": "codebreak:letters:ADBF:EFBA.EHGC.CFAE.GBHD.ACEF",
+  "idea": "codebreak:letters",
+  "experiment": 33,
+  "hook": "question",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Clue 4: G B H D, two letters right, wrong places. Clue 5: A C E F, two letters right and in place. Is it A H B F, A G B F, or A D B F?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Crack the four letter code. Clue 1: E F B A, one letter right and in place, two right but in the wrong place. Clue 2: E H G C, no letter is right. Clue 3: C F A E, two letters right, wrong places."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your guess. Now watch the clues cross out the wrong letters."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The code is A D B F."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Only A D B F fits all 5 clues, and every other code breaks at least one."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Test each clue against each option. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Crack the letter code: Crack the letter code",
+  "description": "Crack the letter code. Each clue is a guess and what it got right. Which code fits every clue?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "codebreak"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "SvwiLTNlqYw",
+    "url": "https://youtu.be/SvwiLTNlqYw"
+   }
+  },
+  "seconds": 57.36666666666667
  }
 ]
