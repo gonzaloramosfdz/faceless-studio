@@ -3944,5 +3944,77 @@
    }
   },
   "seconds": 40.93333333333333
+ },
+ {
+  "id": "2026-12-26-1",
+  "date": "2026-12-26",
+  "slot": 1,
+  "family": "sequence",
+  "seed": 140704599,
+  "key": "sequence:special:tri:6,10,15,21,28,36",
+  "idea": "sequence:special",
+  "experiment": 37,
+  "hook": "dare",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Look at this number pattern. 6, 10, 15, 21, 28, 36."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "What number comes next?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the pattern."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The next number is 45."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The rule: these are triangular numbers: the gaps grow by one each step. That takes 36 to 45."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Find the rule between neighbours and the rest follows. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "What comes next? 6, 10, 15, 21, 28, 36, ..",
+  "description": "6, 10, 15, 21, 28, 36, ... What number comes next?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "sequence"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "iCAXcbjhU88",
+    "url": "https://youtu.be/iCAXcbjhU88"
+   }
+  },
+  "seconds": 41.733333333333334
  }
 ]
