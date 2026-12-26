@@ -4016,5 +4016,72 @@
    }
   },
   "seconds": 41.733333333333334
+ },
+ {
+  "id": "2026-12-26-2",
+  "date": "2026-12-26",
+  "slot": 2,
+  "family": "unscramble",
+  "seed": 1684080938,
+  "key": "unscramble:scramble:bring:gbrin",
+  "idea": "unscramble:scramble",
+  "experiment": 38,
+  "hook": "setup",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Unscramble these letters: G B R I N."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Is the word bring, rugby, or brown?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the letters move."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The word is bring, spelled B R I N G."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "All 5 letters fit it exactly. Rugby needs 2 letters the tiles lack, so it fails."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Look for common endings and letter pairs first. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Unscramble the word: Unscramble these letters: G B R I N",
+  "description": "Unscramble these letters: G B R I N. Which word do they spell?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "unscramble"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "knBsO_sS92A",
+    "url": "https://youtu.be/knBsO_sS92A"
+   }
+  },
+  "seconds": 29.933333333333334
  }
 ]
