@@ -4289,5 +4289,72 @@
    }
   },
   "seconds": 38.53333333333333
+ },
+ {
+  "id": "2026-12-27-3",
+  "date": "2026-12-27",
+  "slot": 3,
+  "family": "mental-math",
+  "seed": 1403879825,
+  "key": "mental-math:tip-15:62",
+  "idea": "mental-math:tip-15",
+  "experiment": 42,
+  "hook": "question",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Do it in your head, before the timer ends."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Your bill is 62 dollars. What is a fifteen percent tip?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the trick."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The tip is 9 dollars and 30 cents."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Ten percent is 6 dollars and 20 cents, just move the decimal. Five percent is half of that, 3 dollars and 10 cents. Add them together."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Ten percent plus half of it is fifteen percent. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Mental math race: Your bill is $62",
+  "description": "Your bill is $62. What is a 15% tip? Do it in your head.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "mentalmath"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "4T9O4FqfTn4",
+    "url": "https://youtu.be/4T9O4FqfTn4"
+   }
+  },
+  "seconds": 37.96666666666667
  }
 ]
