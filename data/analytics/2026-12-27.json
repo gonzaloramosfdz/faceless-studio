@@ -1,0 +1,2420 @@
+{
+ "date": "2026-12-27",
+ "experiment": {
+  "scored": 20,
+  "total": 50
+ },
+ "formatScores": [
+  {
+   "idea": "chess:mate-black",
+   "score": 1.659759954757518,
+   "videos": 1
+  },
+  {
+   "idea": "chance:dice-duel",
+   "score": 1.541952399946166,
+   "videos": 1
+  },
+  {
+   "idea": "gears:speed",
+   "score": 1.0965174411124208,
+   "videos": 1
+  },
+  {
+   "idea": "story-mansion:kindness",
+   "score": 0.858718206272407,
+   "videos": 1
+  },
+  {
+   "idea": "matchsticks:add",
+   "score": 0.8265737549866612,
+   "videos": 1
+  },
+  {
+   "idea": "unscramble:make",
+   "score": 0.806447155356973,
+   "videos": 1
+  },
+  {
+   "idea": "seesaw:which-side",
+   "score": 0.7571079721685203,
+   "videos": 1
+  },
+  {
+   "idea": "sequence:alternating",
+   "score": 0.5004278907564085,
+   "videos": 1
+  },
+  {
+   "idea": "count-shapes:squares-grid",
+   "score": 0.27080374704924437,
+   "videos": 1
+  },
+  {
+   "idea": "illusion:muller-lyer",
+   "score": 0.23134514881531656,
+   "videos": 1
+  },
+  {
+   "idea": "spot-diff:count",
+   "score": 0.1670062511893042,
+   "videos": 1
+  },
+  {
+   "idea": "ramp-race:rolling",
+   "score": 0.13365912249154208,
+   "videos": 1
+  },
+  {
+   "idea": "liars:counting-liars",
+   "score": 0.0944730812996552,
+   "videos": 1
+  },
+  {
+   "idea": "pendulum:length",
+   "score": -0.03712197336135062,
+   "videos": 1
+  },
+  {
+   "idea": "projectile:best-angle",
+   "score": -0.0770370328755775,
+   "videos": 1
+  },
+  {
+   "idea": "gears:direction",
+   "score": -0.0886891371498017,
+   "videos": 1
+  },
+  {
+   "idea": "make-number:coins",
+   "score": -0.08944152940939437,
+   "videos": 1
+  },
+  {
+   "idea": "gears:loop",
+   "score": -0.12870799747727538,
+   "videos": 1
+  },
+  {
+   "idea": "galton:most",
+   "score": -0.12876841011366613,
+   "videos": 1
+  },
+  {
+   "idea": "motion:meeting",
+   "score": -0.1364276811602428,
+   "videos": 1
+  },
+  {
+   "idea": "ramp-race:dip",
+   "score": -0.15058257386257973,
+   "videos": 1
+  },
+  {
+   "idea": "collision:heavy-light",
+   "score": -0.17039234591592084,
+   "videos": 1
+  },
+  {
+   "idea": "collision:cradle",
+   "score": -0.19927287647745087,
+   "videos": 1
+  },
+  {
+   "idea": "space:weigh",
+   "score": -0.20454496406860437,
+   "videos": 1
+  },
+  {
+   "idea": "seesaw:where-to-sit",
+   "score": -0.22145318677398898,
+   "videos": 1
+  },
+  {
+   "idea": "jugs:split",
+   "score": -0.29281161962147384,
+   "videos": 1
+  },
+  {
+   "idea": "geo-length:longer",
+   "score": -0.2991379273126718,
+   "videos": 1
+  },
+  {
+   "idea": "ramp-race:steep-shallow",
+   "score": -0.3538863347604152,
+   "videos": 1
+  },
+  {
+   "idea": "collision:sticky",
+   "score": -0.36166786332981204,
+   "videos": 1
+  },
+  {
+   "idea": "money-math:invest",
+   "score": -0.3626883555815986,
+   "videos": 1
+  },
+  {
+   "idea": "data-cross:co2-overtake",
+   "score": -0.38423481001765203,
+   "videos": 1
+  },
+  {
+   "idea": "elements:boils",
+   "score": -0.4148731043591636,
+   "videos": 1
+  },
+  {
+   "idea": "pendulum:moon",
+   "score": -0.42713584349478295,
+   "videos": 1
+  },
+  {
+   "idea": "motion:round-trip",
+   "score": -0.4751939101769067,
+   "videos": 1
+  },
+  {
+   "idea": "codebreak:digits3",
+   "score": -0.5122127299015514,
+   "videos": 1
+  },
+  {
+   "idea": "projectile:hang-time",
+   "score": -0.5566712941839267,
+   "videos": 1
+  },
+  {
+   "idea": "gears:idler",
+   "score": -0.6197398886822619,
+   "videos": 1
+  },
+  {
+   "idea": "pendulum:mass",
+   "score": -0.7506995787113557,
+   "videos": 1
+  },
+  {
+   "idea": "freefall:sideways",
+   "score": -0.7506995787113557,
+   "videos": 1
+  },
+  {
+   "idea": "mental-math:square-5",
+   "score": -0.7506995787113557,
+   "videos": 1
+  }
+ ],
+ "nicheScores": {
+  "physics": {
+   "score": -0.1759047280666261,
+   "videos": 20,
+   "baseline": 20
+  },
+  "liars": {
+   "score": 0.0944730812996552,
+   "videos": 1,
+   "baseline": 0
+  },
+  "money-math": {
+   "score": -0.3626883555815986,
+   "videos": 1,
+   "baseline": 0
+  },
+  "elements": {
+   "score": -0.4148731043591636,
+   "videos": 1,
+   "baseline": 0
+  },
+  "spot-diff": {
+   "score": 0.1670062511893042,
+   "videos": 1,
+   "baseline": 0
+  },
+  "story": {
+   "score": 0.858718206272407,
+   "videos": 1,
+   "baseline": 0
+  },
+  "galton": {
+   "score": -0.12876841011366613,
+   "videos": 1,
+   "baseline": 0
+  },
+  "make-number": {
+   "score": -0.08944152940939437,
+   "videos": 1,
+   "baseline": 0
+  },
+  "codebreak": {
+   "score": -0.5122127299015514,
+   "videos": 1,
+   "baseline": 0
+  },
+  "chance": {
+   "score": 1.541952399946166,
+   "videos": 1,
+   "baseline": 0
+  },
+  "space": {
+   "score": -0.20454496406860437,
+   "videos": 1,
+   "baseline": 0
+  },
+  "matchsticks": {
+   "score": 0.8265737549866612,
+   "videos": 1,
+   "baseline": 0
+  },
+  "sequence": {
+   "score": 0.5004278907564085,
+   "videos": 1,
+   "baseline": 0
+  },
+  "unscramble": {
+   "score": 0.806447155356973,
+   "videos": 1,
+   "baseline": 0
+  },
+  "jugs": {
+   "score": -0.29281161962147384,
+   "videos": 1,
+   "baseline": 0
+  },
+  "data": {
+   "score": -0.38423481001765203,
+   "videos": 1,
+   "baseline": 0
+  },
+  "count-shapes": {
+   "score": 0.27080374704924437,
+   "videos": 1,
+   "baseline": 0
+  },
+  "mental-math": {
+   "score": -0.7506995787113557,
+   "videos": 1,
+   "baseline": 0
+  },
+  "chess": {
+   "score": 1.659759954757518,
+   "videos": 1,
+   "baseline": 0
+  },
+  "geography": {
+   "score": -0.2991379273126718,
+   "videos": 1,
+   "baseline": 0
+  },
+  "illusion": {
+   "score": 0.23134514881531656,
+   "videos": 1,
+   "baseline": 0
+  }
+ },
+ "videos": [
+  {
+   "id": "YKWfjWVDEoQ",
+   "idea": "motion:meeting",
+   "family": "motion",
+   "niche": "physics",
+   "date": "2026-11-13",
+   "baseline": true,
+   "title": "Speed trap: Two ships start 127.5 km apart and head straight toward each other, one at…",
+   "seconds": 52.03333333333333,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 24,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 36.34,
+    "averageViewDuration": 19,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 24,
+    "avgViewPct": 36.34,
+    "engagement": 0.041666666666666664,
+    "subsPer1k": 0
+   },
+   "live": 44,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.5329988373054269,
+    "avgViewPct": -0.3590634694632161,
+    "engagement": 1.0025185499070075,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.1364276811602428
+  },
+  {
+   "id": "LRr70NtYB_A",
+   "idea": "ramp-race:steep-shallow",
+   "family": "ramp-race",
+   "niche": "physics",
+   "date": "2026-11-13",
+   "baseline": true,
+   "title": "Which is faster at the bottom? Two frictionless ramps are 5 m high",
+   "seconds": 55.233333333333334,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 37,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 40.45,
+    "averageViewDuration": 22,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 37,
+    "avgViewPct": 40.45,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 44,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.4534924129225175,
+    "avgViewPct": -0.25449484467401357,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.3538863347604152
+  },
+  {
+   "id": "X7_-tTsQGc8",
+   "idea": "collision:cradle",
+   "family": "collision",
+   "niche": "physics",
+   "date": "2026-11-14",
+   "baseline": true,
+   "title": "How many swing out? 5 identical steel balls hang in a row, touching",
+   "seconds": 42.93333333333333,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 50,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 56.54,
+    "averageViewDuration": 24,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 50,
+    "avgViewPct": 56.54,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 43,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.3739859885396082,
+    "avgViewPct": 0.1548747837586552,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.19927287647745087
+  },
+  {
+   "id": "LBtRr5PG8S0",
+   "idea": "projectile:cliff",
+   "family": "projectile",
+   "niche": "physics",
+   "date": "2026-11-14",
+   "baseline": true,
+   "title": "Which hits harder? On a 60 m cliff, ball A is thrown straight down at 15 m/s and ball B…",
+   "seconds": 47.266666666666666,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "errors": {
+     "analytics": "not returned by Analytics API"
+    }
+   },
+   "live": 43,
+   "eligible": true,
+   "scored": false
+  },
+  {
+   "id": "ZrpZbEOXFUI",
+   "idea": "pendulum:moon",
+   "family": "pendulum",
+   "niche": "physics",
+   "date": "2026-11-15",
+   "baseline": true,
+   "title": "Where does it swing slower? A pendulum with a 1.5 m string and a 5 kg bob swings on Earth",
+   "seconds": 46.93333333333333,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 41.43,
+    "averageViewDuration": 19,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 4,
+    "avgViewPct": 41.43,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 42,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.6553164132791335,
+    "avgViewPct": -0.22956120664641788,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.42713584349478295
+  },
+  {
+   "id": "wHWpGYXzqeU",
+   "idea": "freefall:higher",
+   "family": "freefall",
+   "niche": "physics",
+   "date": "2026-11-15",
+   "baseline": true,
+   "title": "How much longer? Stone A falls from 20 m",
+   "seconds": 43.6,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "errors": {
+     "analytics": "not returned by Analytics API"
+    }
+   },
+   "live": 42,
+   "eligible": true,
+   "scored": false
+  },
+  {
+   "id": "L70PgIzcJwQ",
+   "idea": "gears:speed",
+   "family": "gears",
+   "niche": "physics",
+   "date": "2026-11-16",
+   "baseline": true,
+   "title": "How many turns? A gear with 21 teeth drives a gear with 14 teeth, and the teeth do not…",
+   "seconds": 45.4,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 11,
+    "likes": 1,
+    "comments": 1,
+    "averageViewPercentage": 78.37,
+    "averageViewDuration": 36,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 11,
+    "avgViewPct": 78.37,
+    "engagement": 0.18181818181818182,
+    "subsPer1k": 0
+   },
+   "live": 41,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.6125052616883362,
+    "avgViewPct": 0.7102842920672421,
+    "engagement": 5.722235367740456,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": 1.0965174411124208
+  },
+  {
+   "id": "15UcYa6yRSg",
+   "idea": "projectile:hang-time",
+   "family": "projectile",
+   "niche": "physics",
+   "date": "2026-11-16",
+   "baseline": true,
+   "title": "Which stays up longer? Two balls are launched from level ground at the same speed, 10…",
+   "seconds": 49.06666666666667,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 25.1,
+    "averageViewDuration": 12,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 2,
+    "avgViewPct": 25.1,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 41,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.6675481708765042,
+    "avgViewPct": -0.6450370321470693,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.5566712941839267
+  },
+  {
+   "id": "uPxyUTM-588",
+   "idea": "pendulum:mass",
+   "family": "pendulum",
+   "niche": "physics",
+   "date": "2026-11-17",
+   "baseline": true,
+   "title": "Which swings faster? Two pendulums have strings of the same length, 3 m",
+   "seconds": 51.766666666666666,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 0,
+    "averageViewDuration": 0,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 1,
+    "avgViewPct": 0,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 40,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.6736640496751894,
+    "avgViewPct": -1.2836434755069195,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.7506995787113557
+  },
+  {
+   "id": "f9xALpbK2Qw",
+   "idea": "freefall:sideways",
+   "family": "freefall",
+   "niche": "physics",
+   "date": "2026-11-17",
+   "baseline": true,
+   "title": "Which lands first? Ball A is dropped from 20 m",
+   "seconds": 39.233333333333334,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 0,
+    "averageViewDuration": 0,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 1,
+    "avgViewPct": 0,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 40,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.6736640496751894,
+    "avgViewPct": -1.2836434755069195,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.7506995787113557
+  },
+  {
+   "id": "LIFZ_HXcLLw",
+   "idea": "gears:direction",
+   "family": "gears",
+   "niche": "physics",
+   "date": "2026-11-13",
+   "baseline": true,
+   "title": "Which way does it turn? 6 gears are meshed in a row, and the teeth do not slip",
+   "seconds": 44.06666666666667,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 75,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 51.24999999999999,
+    "averageViewDuration": 23,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 75,
+    "avgViewPct": 51.24999999999999,
+    "engagement": 0.013333333333333334,
+    "subsPer1k": 0
+   },
+   "live": 44,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.22108901857247484,
+    "avgViewPct": 0.020284023385204575,
+    "engagement": 0.04837039322067793,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.0886891371498017
+  },
+  {
+   "id": "xJhN6OlpAhQ",
+   "idea": "ramp-race:rolling",
+   "family": "ramp-race",
+   "niche": "physics",
+   "date": "2026-11-13",
+   "baseline": true,
+   "title": "Which reaches the bottom first? A solid sphere (A) and a hollow sphere (B) with the same…",
+   "seconds": 49.2,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 141,
+    "likes": 4,
+    "comments": 0,
+    "averageViewPercentage": 45.96,
+    "averageViewDuration": 22,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 141,
+    "avgViewPct": 45.96,
+    "engagement": 0.028368794326241134,
+    "subsPer1k": 0
+   },
+   "live": 44,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": 0.18255898214075716,
+    "avgViewPct": -0.1143067369882457,
+    "engagement": 0.5547018305611081,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": 0.13365912249154208
+  },
+  {
+   "id": "C9Nfbci5Lp0",
+   "idea": "ramp-race:dip",
+   "family": "ramp-race",
+   "niche": "physics",
+   "date": "2026-11-14",
+   "baseline": true,
+   "title": "Which ball wins? Two frictionless tracks start 1.2 m up and end 0.2 m up",
+   "seconds": 47.8,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 68,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 57.15,
+    "averageViewDuration": 27,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 68,
+    "avgViewPct": 57.15,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 43,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.26390017016327216,
+    "avgViewPct": 0.17039470130644438,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.15058257386257973
+  },
+  {
+   "id": "VOFjghUKgjk",
+   "idea": "collision:heavy-light",
+   "family": "collision",
+   "niche": "physics",
+   "date": "2026-11-14",
+   "baseline": true,
+   "title": "How fast does it leave? A heavy ball (5 kg) moving at 3 m/s hits a light ball (0.5 kg)…",
+   "seconds": 51.2,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 76,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 40.38,
+    "averageViewDuration": 20,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 76,
+    "avgViewPct": 40.38,
+    "engagement": 0.013157894736842105,
+    "subsPer1k": 0
+   },
+   "live": 43,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.2149731397737895,
+    "avgViewPct": -0.2562758188188418,
+    "engagement": 0.0424623550987811,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.17039234591592084
+  },
+  {
+   "id": "jOhMN8-DDjc",
+   "idea": "seesaw:where-to-sit",
+   "family": "seesaw",
+   "niche": "physics",
+   "date": "2026-11-15",
+   "baseline": true,
+   "title": "Where must it sit? A weightless seesaw has 5 kg sitting 2 m from the pivot on the left",
+   "seconds": 45.666666666666664,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 58,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 51.07000000000001,
+    "averageViewDuration": 23,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 58,
+    "avgViewPct": 51.07000000000001,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 42,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.3250589581501255,
+    "avgViewPct": 0.015704375584217972,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.22145318677398898
+  },
+  {
+   "id": "v-IoNQ8GkHM",
+   "idea": "motion:round-trip",
+   "family": "motion",
+   "niche": "physics",
+   "date": "2026-11-15",
+   "baseline": true,
+   "title": "Speed trap: A delivery drone travels 120 km at 24 km/h, then returns the same way at 40…",
+   "seconds": 58.5,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 31,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 26.479999999999997,
+    "averageViewDuration": 15,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 31,
+    "avgViewPct": 26.479999999999997,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 42,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.4901876857146295,
+    "avgViewPct": -0.6099263990061693,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.4751939101769067
+  },
+  {
+   "id": "t3ZjlWFCuWo",
+   "idea": "projectile:best-angle",
+   "family": "projectile",
+   "niche": "physics",
+   "date": "2026-11-16",
+   "baseline": true,
+   "title": "Which goes farthest? Three balls are launched from level ground at 10 m/s: A at 70°, B…",
+   "seconds": 43.833333333333336,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 64,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 54.28000000000001,
+    "averageViewDuration": 23,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 64,
+    "avgViewPct": 54.28000000000001,
+    "engagement": 0.015625,
+    "subsPer1k": 0
+   },
+   "live": 41,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.2883636853580135,
+    "avgViewPct": 0.09737476136848568,
+    "engagement": 0.12554414118795457,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.0770370328755775
+  },
+  {
+   "id": "t6x3Crb0h5M",
+   "idea": "seesaw:which-side",
+   "family": "seesaw",
+   "niche": "physics",
+   "date": "2026-11-16",
+   "baseline": true,
+   "title": "Which side goes down? A weightless seesaw rests on a pivot",
+   "seconds": 47.733333333333334,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 144,
+    "likes": 2,
+    "comments": 0,
+    "averageViewPercentage": 55.54,
+    "averageViewDuration": 26,
+    "subscribersGained": 1
+   },
+   "raw": {
+    "views": 144,
+    "avgViewPct": 55.54,
+    "engagement": 0.013888888888888888,
+    "subsPer1k": 6.944444444444444
+   },
+   "live": 41,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": 0.20090661853681316,
+    "avgViewPct": 0.12943229597539427,
+    "engagement": 0.06707918060668434,
+    "subsPer1k": 6.244997998398399
+   },
+   "score": 0.7571079721685203
+  },
+  {
+   "id": "okH5phRIN9M",
+   "idea": "collision:sticky",
+   "family": "collision",
+   "niche": "physics",
+   "date": "2026-11-17",
+   "baseline": true,
+   "title": "How fast after? Cart A (2 kg) rolls at 36 m/s into cart B (2 kg) at rest",
+   "seconds": 43.53333333333333,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 38,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 39.11,
+    "averageViewDuration": 17,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 38,
+    "avgViewPct": 39.11,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 40,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.44737653412383216,
+    "avgViewPct": -0.28858777830358334,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.36166786332981204
+  },
+  {
+   "id": "neEnEoC4LJI",
+   "idea": "gears:loop",
+   "family": "gears",
+   "niche": "physics",
+   "date": "2026-11-17",
+   "baseline": true,
+   "title": "Can they turn? Four equal gears sit in a square, and each one meshes with the two beside…",
+   "seconds": 41.46666666666667,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 40,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 46.93,
+    "averageViewDuration": 19,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 40,
+    "avgViewPct": 46.93,
+    "engagement": 0.025,
+    "subsPer1k": 0
+   },
+   "live": 40,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.4351447765264615,
+    "avgViewPct": -0.0896275238384826,
+    "engagement": 0.4412549283268137,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.12870799747727538
+  },
+  {
+   "id": "btzDaR5LhvE",
+   "idea": "gears:idler",
+   "family": "gears",
+   "niche": "physics",
+   "date": "2026-11-18",
+   "baseline": true,
+   "title": "Does the middle gear matter? Gear A (20 teeth) drives gear C (10 teeth) through a middle…",
+   "seconds": 50.9,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 16,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 12.35,
+    "averageViewDuration": 6,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 16,
+    "avgViewPct": 12.35,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 39,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.5819258676949095,
+    "avgViewPct": -0.9694287513836466,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.6197398886822619
+  },
+  {
+   "id": "wa-XUHh5dyk",
+   "idea": "pendulum:length",
+   "family": "pendulum",
+   "niche": "physics",
+   "date": "2026-11-18",
+   "baseline": true,
+   "title": "Which swings faster? Pendulum A has a string 0.5 m long and pendulum B has a string 1 m…",
+   "seconds": 45.86666666666667,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 36,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 57.76,
+    "averageViewDuration": 26,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 36,
+    "avgViewPct": 57.76,
+    "engagement": 0.027777777777777776,
+    "subsPer1k": 0
+   },
+   "live": 39,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.4596082917212028,
+    "avgViewPct": 0.18591461885423355,
+    "engagement": 0.5347988652568458,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.03712197336135062
+  },
+  {
+   "id": "5LdlXWYCpCk",
+   "idea": "liars:counting-liars",
+   "family": "liars",
+   "niche": "liars",
+   "date": "2026-12-14",
+   "baseline": false,
+   "experiment": 1,
+   "title": "How many liars? How many of these four people tell the truth?",
+   "hook": "setup",
+   "length": "short",
+   "seconds": 39.233333333333334,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 20,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 60.52000000000001,
+    "averageViewDuration": 24,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 20,
+    "avgViewPct": 60.52000000000001,
+    "engagement": 0.05,
+    "subsPer1k": 0
+   },
+   "live": 13,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.5574623525001682,
+    "avgViewPct": 0.25613588513603414,
+    "engagement": 1.2831503606971046,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": 0.0944730812996552
+  },
+  {
+   "id": "lM1VtqATH48",
+   "idea": "money-math:invest",
+   "family": "money-math",
+   "niche": "money-math",
+   "date": "2026-12-14",
+   "baseline": false,
+   "experiment": 2,
+   "title": "Which ends highest? Each plan is left alone for 20 years, with interest added once a…",
+   "hook": "question",
+   "length": "short",
+   "seconds": 52.8,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 11,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 47.63,
+    "averageViewDuration": 25,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 11,
+    "avgViewPct": 47.63,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 13,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.6125052616883362,
+    "avgViewPct": -0.07181778239019986,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.3626883555815986
+  },
+  {
+   "id": "-ISDduVOh4U",
+   "idea": "elements:boils",
+   "family": "elements",
+   "niche": "elements",
+   "date": "2026-12-14",
+   "baseline": false,
+   "experiment": 3,
+   "title": "Which boils last? Heat all three",
+   "hook": "dare",
+   "length": "short",
+   "seconds": 37.53333333333333,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 17,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 38.87,
+    "averageViewDuration": 14,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 17,
+    "avgViewPct": 38.87,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 13,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.5758099888962241,
+    "avgViewPct": -0.294693975371566,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.4148731043591636
+  },
+  {
+   "id": "qnfHGDDEtpk",
+   "idea": "spot-diff:count",
+   "family": "spot-diff",
+   "niche": "spot-diff",
+   "date": "2026-12-15",
+   "baseline": false,
+   "experiment": 4,
+   "title": "How many differences? These two pictures look the same, but they are not",
+   "hook": "setup",
+   "length": "standard",
+   "seconds": 36.36666666666667,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 161,
+    "likes": 2,
+    "comments": 0,
+    "averageViewPercentage": 57.989999999999995,
+    "averageViewDuration": 21,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 161,
+    "avgViewPct": 57.989999999999995,
+    "engagement": 0.012422360248447204,
+    "subsPer1k": 0
+   },
+   "live": 12,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": 0.30487655811446385,
+    "avgViewPct": 0.1917663910443835,
+    "engagement": 0.017692630053561684,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": 0.1670062511893042
+  },
+  {
+   "id": "QV4I98NGl4Y",
+   "idea": "story-mansion:kindness",
+   "family": "story-mansion",
+   "niche": "story",
+   "date": "2026-12-15",
+   "baseline": false,
+   "experiment": 5,
+   "title": "This new player had nothing, so Eli did this",
+   "hook": "setup",
+   "length": "standard",
+   "seconds": 44.166666666666664,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 472,
+    "likes": 4,
+    "comments": 0,
+    "averageViewPercentage": 52.42,
+    "averageViewDuration": 23,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 472,
+    "avgViewPct": 52.42,
+    "engagement": 0.00847457627118644,
+    "subsPer1k": 0
+   },
+   "live": 12,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": 2.2069148645056025,
+    "avgViewPct": 0.05005173409162012,
+    "engagement": -0.1152522218840566,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": 0.858718206272407
+  },
+  {
+   "id": "X3pcE8J8RA8",
+   "idea": "maze:key",
+   "family": "maze",
+   "niche": "maze",
+   "date": "2026-12-15",
+   "baseline": false,
+   "experiment": 6,
+   "title": "Which key? You start at the green dot",
+   "hook": "question",
+   "length": "standard",
+   "seconds": 36.9,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "errors": {
+     "analytics": "not returned by Analytics API"
+    }
+   },
+   "live": 12,
+   "eligible": true,
+   "scored": false
+  },
+  {
+   "id": "24EBN-CRXYA",
+   "idea": "galton:most",
+   "family": "galton",
+   "niche": "galton",
+   "date": "2026-12-16",
+   "baseline": false,
+   "experiment": 7,
+   "title": "Which bin wins? 30 balls fall through 6 rows of pegs, going left or right by chance at…",
+   "hook": "dare",
+   "length": "standard",
+   "seconds": 36.733333333333334,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 64,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 61.29,
+    "averageViewDuration": 22,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 64,
+    "avgViewPct": 61.29,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 11,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.2883636853580135,
+    "avgViewPct": 0.2757266007291448,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.12876841011366613
+  },
+  {
+   "id": "dkXo3cJpEhs",
+   "idea": "make-number:coins",
+   "family": "make-number",
+   "niche": "make-number",
+   "date": "2026-12-16",
+   "baseline": false,
+   "experiment": 8,
+   "title": "Impossible amount: What is the largest amount you can't pay with 4, 11 and 13 coins?",
+   "hook": "setup",
+   "length": "long",
+   "seconds": 45.46666666666667,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 49,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 71.25,
+    "averageViewDuration": 32,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 49,
+    "avgViewPct": 71.25,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 11,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.3801018673382935,
+    "avgViewPct": 0.529133779050424,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.08944152940939437
+  },
+  {
+   "id": "jDA9rUYfYZI",
+   "idea": "codebreak:digits3",
+   "family": "codebreak",
+   "niche": "codebreak",
+   "date": "2026-12-16",
+   "baseline": false,
+   "experiment": 9,
+   "title": "Crack the 3-digit code: Crack the 3-digit code",
+   "hook": "question",
+   "length": "long",
+   "seconds": 62.8,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 31,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 21.63,
+    "averageViewDuration": 13,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 31,
+    "avgViewPct": 21.63,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 11,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.4901876857146295,
+    "avgViewPct": -0.733322464754985,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.5122127299015514
+  },
+  {
+   "id": "2YQWX0YC6Lk",
+   "idea": "chance:dice-duel",
+   "family": "chance",
+   "niche": "chance",
+   "date": "2026-12-17",
+   "baseline": false,
+   "experiment": 10,
+   "title": "Which die wins? Roll both dice, higher number wins: which die wins more?",
+   "hook": "dare",
+   "length": "long",
+   "seconds": 61.2,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 68,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 265.92,
+    "averageViewDuration": 164,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 68,
+    "avgViewPct": 265.92,
+    "engagement": 0.014705882352941176,
+    "subsPer1k": 0
+   },
+   "live": 10,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.26390017016327216,
+    "avgViewPct": 5.482022875817836,
+    "engagement": 0.09459210323316446,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": 1.541952399946166
+  },
+  {
+   "id": "JkYKDlT1vFw",
+   "idea": "space:weigh",
+   "family": "space",
+   "niche": "space",
+   "date": "2026-12-17",
+   "baseline": false,
+   "experiment": 11,
+   "title": "Where would you weigh most? A 60 kg person stands on the Moon, Venus or Jupiter",
+   "hook": "setup",
+   "length": "short",
+   "seconds": 35.8,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 88,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 43.67,
+    "averageViewDuration": 15,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 88,
+    "avgViewPct": 43.67,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 10,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.1415825941895655,
+    "avgViewPct": -0.1725700340119133,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.20454496406860437
+  },
+  {
+   "id": "DrXj2saDq-0",
+   "idea": "matchsticks:add",
+   "family": "matchsticks",
+   "niche": "matchsticks",
+   "date": "2026-12-17",
+   "baseline": false,
+   "experiment": 12,
+   "title": "Add one matchstick: This equation is made of matchsticks, and it is wrong: 7 - 2 = 9",
+   "hook": "question",
+   "length": "short",
+   "seconds": 31.533333333333335,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 438,
+    "likes": 2,
+    "comments": 1,
+    "averageViewPercentage": 60.53999999999999,
+    "averageViewDuration": 19,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 438,
+    "avgViewPct": 60.53999999999999,
+    "engagement": 0.00684931506849315,
+    "subsPer1k": 0
+   },
+   "live": 10,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": 1.9989749853503014,
+    "avgViewPct": 0.25664473489169887,
+    "engagement": -0.16998422120230167,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": 0.8265737549866612
+  },
+  {
+   "id": "vutBRZB2qL4",
+   "idea": "sequence:alternating",
+   "family": "sequence",
+   "niche": "sequence",
+   "date": "2026-12-18",
+   "baseline": false,
+   "experiment": 13,
+   "title": "What comes next? 2, 6, 9, 27, 30, 90, ..",
+   "hook": "dare",
+   "length": "short",
+   "seconds": 31.7,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 306,
+    "likes": 3,
+    "comments": 0,
+    "averageViewPercentage": 57.50999999999999,
+    "averageViewDuration": 18,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 306,
+    "avgViewPct": 57.50999999999999,
+    "engagement": 0.00980392156862745,
+    "subsPer1k": 0
+   },
+   "live": 9,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": 1.191678983923837,
+    "avgViewPct": 0.17955399690841814,
+    "engagement": -0.07048543252571611,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": 0.5004278907564085
+  },
+  {
+   "id": "_MmlD0p13rM",
+   "idea": "unscramble:make",
+   "family": "unscramble",
+   "niche": "unscramble",
+   "date": "2026-12-18",
+   "baseline": false,
+   "experiment": 14,
+   "title": "Which word can you make? Which of these words can you spell using the letters H N F T I…",
+   "hook": "setup",
+   "length": "standard",
+   "seconds": 35.6,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 450,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 58.14,
+    "averageViewDuration": 20,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 450,
+    "avgViewPct": 58.14,
+    "engagement": 0.0022222222222222222,
+    "subsPer1k": 0
+   },
+   "live": 9,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": 2.0723655309345252,
+    "avgViewPct": 0.1955827642118728,
+    "engagement": -0.32580535449945136,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": 0.806447155356973
+  },
+  {
+   "id": "f-9cbKps3MI",
+   "idea": "jugs:split",
+   "family": "jugs",
+   "niche": "jugs",
+   "date": "2026-12-18",
+   "baseline": false,
+   "experiment": 15,
+   "title": "Three jugs: A 8 litre jug starts full; a 5 litre jug and a 3 litre jug start empty",
+   "hook": "question",
+   "length": "standard",
+   "seconds": 44.53333333333333,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 60,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 41.08,
+    "averageViewDuration": 18,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 60,
+    "avgViewPct": 41.08,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 9,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.3128272005527548,
+    "avgViewPct": -0.23846607737055925,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.29281161962147384
+  },
+  {
+   "id": "Yd_raXd4IBE",
+   "idea": "data-cross:co2-overtake",
+   "family": "data-cross",
+   "niche": "data",
+   "date": "2026-12-19",
+   "baseline": false,
+   "experiment": 16,
+   "title": "Who overtook? Which country had the lowest CO2 emissions per person in 2005 but the…",
+   "hook": "dare",
+   "length": "standard",
+   "seconds": 52.96666666666667,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 25,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 40.32,
+    "averageViewDuration": 21,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 25,
+    "avgViewPct": 40.32,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 8,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.5268829585067415,
+    "avgViewPct": -0.25780236808583756,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.38423481001765203
+  },
+  {
+   "id": "ExeNR5LuGAk",
+   "idea": "count-shapes:squares-grid",
+   "family": "count-shapes",
+   "niche": "count-shapes",
+   "date": "2026-12-19",
+   "baseline": false,
+   "experiment": 17,
+   "title": "How many squares? This figure is a grid of four columns and three rows",
+   "hook": "setup",
+   "length": "long",
+   "seconds": 39.36666666666667,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 162,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 82.23,
+    "averageViewDuration": 32,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 162,
+    "avgViewPct": 82.23,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 8,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": 0.31099243691314915,
+    "avgViewPct": 0.8084922949106295,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": 0.27080374704924437
+  },
+  {
+   "id": "KlVy3RjFO2U",
+   "idea": "mental-math:square-5",
+   "family": "mental-math",
+   "niche": "mental-math",
+   "date": "2026-12-19",
+   "baseline": false,
+   "experiment": 18,
+   "title": "Mental math race: What is 45 squared?",
+   "hook": "question",
+   "length": "long",
+   "seconds": 38.7,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 0,
+    "averageViewDuration": 0,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 1,
+    "avgViewPct": 0,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 8,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.6736640496751894,
+    "avgViewPct": -1.2836434755069195,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.7506995787113557
+  },
+  {
+   "id": "QsX0JKj3mT0",
+   "idea": "chess:mate-black",
+   "family": "chess",
+   "niche": "chess",
+   "date": "2026-12-20",
+   "baseline": false,
+   "experiment": 19,
+   "title": "Mate in one for Black: Black to move",
+   "hook": "dare",
+   "length": "long",
+   "seconds": 42.3,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 804,
+    "likes": 3,
+    "comments": 2,
+    "averageViewPercentage": 52.95000000000001,
+    "averageViewDuration": 22,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 804,
+    "avgViewPct": 52.95000000000001,
+    "engagement": 0.006218905472636816,
+    "subsPer1k": 0
+   },
+   "live": 7,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": 4.237386625669133,
+    "avgViewPct": 0.06353625261674864,
+    "engagement": -0.1912137795732556,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": 1.659759954757518
+  },
+  {
+   "id": "dcAfKAP6-SM",
+   "idea": "geo-length:longer",
+   "family": "geo-length",
+   "niche": "geography",
+   "date": "2026-12-20",
+   "baseline": false,
+   "experiment": 20,
+   "title": "Which is longer? Which country stretches further from its northern tip to its southern…",
+   "hook": "setup",
+   "length": "short",
+   "seconds": 46.46666666666667,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 82,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 33.2,
+    "averageViewDuration": 15,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 82,
+    "avgViewPct": 33.2,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 7,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": -0.1782778669816775,
+    "avgViewPct": -0.4389528811026555,
+    "engagement": -0.40064050404347723,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": -0.2991379273126718
+  },
+  {
+   "id": "ap4R6bZPPHM",
+   "idea": "illusion:muller-lyer",
+   "family": "illusion",
+   "niche": "illusion",
+   "date": "2026-12-20",
+   "baseline": false,
+   "experiment": 21,
+   "title": "Which line is longer? Two horizontal lines, one with arrowheads at its ends and one with…",
+   "hook": "question",
+   "length": "short",
+   "seconds": 27.2,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 220,
+    "likes": 0,
+    "comments": 1,
+    "averageViewPercentage": 54.459999999999994,
+    "averageViewDuration": 15,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 220,
+    "avgViewPct": 54.459999999999994,
+    "engagement": 0.004545454545454545,
+    "subsPer1k": 0
+   },
+   "live": 7,
+   "eligible": true,
+   "scored": true,
+   "z": {
+    "views": 0.6657134072368985,
+    "avgViewPct": 0.10195440916947228,
+    "engagement": -0.2475686072488789,
+    "subsPer1k": -0.16012815380508716
+   },
+   "score": 0.23134514881531656
+  },
+  {
+   "id": "MUwqiF9Z3I8",
+   "idea": "cube-net:which-net",
+   "family": "cube-net",
+   "niche": "cube-net",
+   "date": "2026-12-21",
+   "baseline": false,
+   "experiment": 22,
+   "title": "Which folds into a cube? Three flat patterns of six squares",
+   "hook": "dare",
+   "length": "short",
+   "seconds": 37.666666666666664,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 123,
+    "likes": 2,
+    "comments": 0,
+    "averageViewPercentage": 58.099999999999994,
+    "averageViewDuration": 22,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 123,
+    "avgViewPct": 58.099999999999994,
+    "engagement": 0.016260162601626018,
+    "subsPer1k": 0
+   },
+   "live": 6,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "Fyf8s9O5E18",
+   "idea": "pendulum:mass",
+   "family": "pendulum",
+   "niche": "physics",
+   "date": "2026-12-21",
+   "baseline": false,
+   "experiment": 23,
+   "title": "Which swings faster? Two pendulums have strings of the same length, 3 m",
+   "hook": "setup",
+   "length": "standard",
+   "seconds": 52.03333333333333,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 52,
+    "likes": 3,
+    "comments": 0,
+    "averageViewPercentage": 48.25,
+    "averageViewDuration": 25,
+    "subscribersGained": 1
+   },
+   "raw": {
+    "views": 52,
+    "avgViewPct": 48.25,
+    "engagement": 0.057692307692307696,
+    "subsPer1k": 19.230769230769234
+   },
+   "live": 6,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "luv1rwsETaM",
+   "idea": "time-puzzle:clock-angle",
+   "family": "time-puzzle",
+   "niche": "time-puzzle",
+   "date": "2026-12-21",
+   "baseline": false,
+   "experiment": 24,
+   "title": "Clock hands: What is the smaller angle between the hour hand and the minute hand at 6:05?",
+   "hook": "question",
+   "length": "standard",
+   "seconds": 42.766666666666666,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 44,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 52.190000000000005,
+    "averageViewDuration": 22,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 44,
+    "avgViewPct": 52.190000000000005,
+    "engagement": 0.022727272727272728,
+    "subsPer1k": 0
+   },
+   "live": 6,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "JhJ29LWqEE4",
+   "idea": "sort-race:first",
+   "family": "sort-race",
+   "niche": "sort-race",
+   "date": "2026-12-22",
+   "baseline": false,
+   "experiment": 25,
+   "title": "Which sort finishes first? 10 bars are in random order",
+   "hook": "dare",
+   "length": "standard",
+   "seconds": 43.666666666666664,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 5,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 76.17,
+    "averageViewDuration": 33,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 5,
+    "avgViewPct": 76.17,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 5,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "VZrQGEAeFmU",
+   "idea": "liars:culprit-liar",
+   "family": "liars",
+   "niche": "liars",
+   "date": "2026-12-22",
+   "baseline": false,
+   "experiment": 26,
+   "title": "Exactly one liar: Five suspects, exactly one of them lies",
+   "hook": "setup",
+   "length": "long",
+   "seconds": 53.266666666666666,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 16,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 31.66,
+    "averageViewDuration": 17,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 16,
+    "avgViewPct": 31.66,
+    "engagement": 0.0625,
+    "subsPer1k": 0
+   },
+   "live": 5,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "-zSqL6_tQnM",
+   "idea": "money-math:lossgain",
+   "family": "money-math",
+   "niche": "money-math",
+   "date": "2026-12-22",
+   "baseline": false,
+   "experiment": 27,
+   "title": "Where do you end up? A pot of $200 loses 60%, then the next round gains 60%",
+   "hook": "question",
+   "length": "long",
+   "seconds": 44.6,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 0,
+    "averageViewDuration": 0,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 2,
+    "avgViewPct": 0,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 5,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "RiiZvkaWwzs",
+   "idea": "elements:heavier",
+   "family": "elements",
+   "niche": "elements",
+   "date": "2026-12-23",
+   "baseline": false,
+   "experiment": 28,
+   "title": "Which atom is heavier? Which atom is heavier: Gold, Chromium or Niobium?",
+   "hook": "dare",
+   "length": "long",
+   "seconds": 46.06666666666667,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 13,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 60.45,
+    "averageViewDuration": 28,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 13,
+    "avgViewPct": 60.45,
+    "engagement": 0.07692307692307693,
+    "subsPer1k": 0
+   },
+   "live": 4,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "n6KSGbQ7iKk",
+   "idea": "spot-diff:panel",
+   "family": "spot-diff",
+   "niche": "spot-diff",
+   "date": "2026-12-23",
+   "baseline": false,
+   "experiment": 29,
+   "title": "Which one changed? Three pictures, but only two are identical",
+   "hook": "setup",
+   "length": "short",
+   "seconds": 29.7,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 44,
+    "likes": 2,
+    "comments": 0,
+    "averageViewPercentage": 51.629999999999995,
+    "averageViewDuration": 15,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 44,
+    "avgViewPct": 51.629999999999995,
+    "engagement": 0.045454545454545456,
+    "subsPer1k": 0
+   },
+   "live": 4,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "8Vm0qijO79s",
+   "idea": "maze:entrance",
+   "family": "maze",
+   "niche": "maze",
+   "date": "2026-12-23",
+   "baseline": false,
+   "experiment": 30,
+   "title": "Which entrance? Three entrances, A, B and C, lead into this maze",
+   "hook": "question",
+   "length": "short",
+   "seconds": 34.333333333333336,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 33,
+    "likes": 1,
+    "comments": 0,
+    "averageViewPercentage": 60.41,
+    "averageViewDuration": 21,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 33,
+    "avgViewPct": 60.41,
+    "engagement": 0.030303030303030304,
+    "subsPer1k": 0
+   },
+   "live": 4,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "YVzXgJCpIA4",
+   "idea": "galton:middle",
+   "family": "galton",
+   "niche": "galton",
+   "date": "2026-12-24",
+   "baseline": false,
+   "experiment": 31,
+   "title": "How many land in the middle? 30 balls fall through 6 rows of pegs",
+   "hook": "dare",
+   "length": "short",
+   "seconds": 35.93333333333333,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 14,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 93.63,
+    "averageViewDuration": 33,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 14,
+    "avgViewPct": 93.63,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 3,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "Fs7PWg-oXYc",
+   "idea": "make-number:cannot-make",
+   "family": "make-number",
+   "niche": "make-number",
+   "date": "2026-12-24",
+   "baseline": false,
+   "experiment": 32,
+   "title": "One set cannot: One of these sets can never make 24",
+   "hook": "setup",
+   "length": "standard",
+   "seconds": 47.63333333333333,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 20,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 13.56,
+    "averageViewDuration": 6,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 20,
+    "avgViewPct": 13.56,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 3,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "SvwiLTNlqYw",
+   "idea": "codebreak:letters",
+   "family": "codebreak",
+   "niche": "codebreak",
+   "date": "2026-12-24",
+   "baseline": false,
+   "experiment": 33,
+   "title": "Crack the letter code: Crack the letter code",
+   "hook": "question",
+   "length": "standard",
+   "seconds": 57.36666666666667,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "averageViewPercentage": 0,
+    "averageViewDuration": 0,
+    "subscribersGained": 0
+   },
+   "raw": {
+    "views": 3,
+    "avgViewPct": 0,
+    "engagement": 0,
+    "subsPer1k": 0
+   },
+   "live": 3,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "LkcP8PrmN5c",
+   "idea": "chance:birthday",
+   "family": "chance",
+   "niche": "chance",
+   "date": "2026-12-25",
+   "baseline": false,
+   "experiment": 34,
+   "title": "Birthday paradox: How many people until a shared birthday is more than 99 % likely?",
+   "hook": "dare",
+   "length": "standard",
+   "seconds": 54.333333333333336,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 5,
+    "likes": 0,
+    "comments": 0,
+    "errors": {
+     "analytics": "not returned by Analytics API"
+    }
+   },
+   "live": 2,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "e-Kpn9YsMcg",
+   "idea": "space:fit",
+   "family": "space",
+   "niche": "space",
+   "date": "2026-12-25",
+   "baseline": false,
+   "experiment": 35,
+   "title": "How many fit? How many Moons would fit side by side across the diameter of Neptune?",
+   "hook": "setup",
+   "length": "long",
+   "seconds": 43.333333333333336,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 9,
+    "likes": 0,
+    "comments": 0,
+    "errors": {
+     "analytics": "not returned by Analytics API"
+    }
+   },
+   "live": 2,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "Q_Nw4vEAzr8",
+   "idea": "matchsticks:move",
+   "family": "matchsticks",
+   "niche": "matchsticks",
+   "date": "2026-12-25",
+   "baseline": false,
+   "experiment": 36,
+   "title": "Move one matchstick: This equation is made of matchsticks, and it is wrong: 3 - 7 = 4",
+   "hook": "question",
+   "length": "long",
+   "seconds": 40.93333333333333,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 42,
+    "likes": 0,
+    "comments": 0,
+    "errors": {
+     "analytics": "not returned by Analytics API"
+    }
+   },
+   "live": 2,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "iCAXcbjhU88",
+   "idea": "sequence:special",
+   "family": "sequence",
+   "niche": "sequence",
+   "date": "2026-12-26",
+   "baseline": false,
+   "experiment": 37,
+   "title": "What comes next? 6, 10, 15, 21, 28, 36, ..",
+   "hook": "dare",
+   "length": "long",
+   "seconds": 41.733333333333334,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 84,
+    "likes": 4,
+    "comments": 0,
+    "errors": {
+     "analytics": "not returned by Analytics API"
+    }
+   },
+   "live": 1,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "knBsO_sS92A",
+   "idea": "unscramble:scramble",
+   "family": "unscramble",
+   "niche": "unscramble",
+   "date": "2026-12-26",
+   "baseline": false,
+   "experiment": 38,
+   "title": "Unscramble the word: Unscramble these letters: G B R I N",
+   "hook": "setup",
+   "length": "short",
+   "seconds": 29.933333333333334,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 73,
+    "likes": 2,
+    "comments": 0,
+    "errors": {
+     "analytics": "not returned by Analytics API"
+    }
+   },
+   "live": 1,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "ulr9QCdMzLY",
+   "idea": "jugs:river",
+   "family": "jugs",
+   "niche": "jugs",
+   "date": "2026-12-26",
+   "baseline": false,
+   "experiment": 39,
+   "title": "River crossing: A farmer must ferry dog, hen, cat, goat, mouse across a river",
+   "hook": "question",
+   "length": "short",
+   "seconds": 43.7,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 23,
+    "likes": 0,
+    "comments": 0,
+    "errors": {
+     "analytics": "not returned by Analytics API"
+    }
+   },
+   "live": 1,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "12IxAHi7G7Y",
+   "idea": "data-rank:life",
+   "family": "data-rank",
+   "niche": "data",
+   "date": "2026-12-27",
+   "baseline": false,
+   "experiment": 40,
+   "title": "Which is higher? Which of these countries had the longest life expectancy at birth in…",
+   "hook": "dare",
+   "length": "short",
+   "seconds": 39.56666666666667,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 15,
+    "likes": 1,
+    "comments": 0,
+    "errors": {
+     "analytics": "not returned by Analytics API"
+    }
+   },
+   "live": 0,
+   "eligible": false,
+   "scored": false
+  },
+  {
+   "id": "gHvu0zmArkg",
+   "idea": "count-shapes:triangles-fan",
+   "family": "count-shapes",
+   "niche": "count-shapes",
+   "date": "2026-12-27",
+   "baseline": false,
+   "experiment": 41,
+   "title": "How many triangles? This figure is a triangle with 4 lines running from the top corner…",
+   "hook": "setup",
+   "length": "standard",
+   "seconds": 38.53333333333333,
+   "metrics": {
+    "fetchedAt": "2026-12-27T16:22:30.281Z",
+    "views": 20,
+    "likes": 0,
+    "comments": 0,
+    "errors": {
+     "analytics": "not returned by Analytics API"
+    }
+   },
+   "live": 0,
+   "eligible": false,
+   "scored": false
+  }
+ ],
+ "actions": []
+}

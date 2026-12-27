@@ -58,5 +58,500 @@
   "wording": "template",
   "status": "queued",
   "platforms": {}
+ },
+ {
+  "id": "2026-12-28-1",
+  "date": "2026-12-28",
+  "slot": 1,
+  "family": "chess",
+  "seed": 1447908537,
+  "key": "chess:mate-white:bKa8bRg7wKd2wQc1wRc7wRd4",
+  "idea": "chess:mate-white",
+  "experiment": 43,
+  "hook": "dare",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "White to move. Can you find checkmate in one move?"
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which move mates? Queen to a3, Rook to d8, or Queen to h1?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the board."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The answer is Rook to d8."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The rook gives check, and the king has no safe square and no piece can help."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Always check every move that gives check. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Mate in one for White: White to move",
+  "description": "White to move. Find checkmate in one move.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "chess"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-28-2",
+  "date": "2026-12-28",
+  "slot": 2,
+  "family": "geo-size",
+  "seed": 1941340495,
+  "key": "geo-size:fits:BDI:GHA",
+  "idea": "geo-size:fits",
+  "experiment": 44,
+  "hook": "setup",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Burundi covers 27 thousand square kilometers. Ghana covers 240 thousand square kilometers."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "How many times would Burundi fit inside Ghana?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the small country fill the big one."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "About 9 times."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Divide the big area by the small one and you get 8.8, so Burundi fits about 9 times."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Ghana is about 9 times the size of Burundi. Follow for a new map puzzle every day."
+   }
+  ],
+  "title": "How many times? How many times would Burundi fit inside Ghana, going by land area?",
+  "description": "How many times would Burundi fit inside Ghana, going by land area?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "geosize"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-28-3",
+  "date": "2026-12-28",
+  "slot": 3,
+  "family": "illusion",
+  "seed": 284026160,
+  "key": "illusion:contrast:112:160:1",
+  "idea": "illusion:contrast",
+  "experiment": 45,
+  "hook": "question",
+  "length": "long",
+  "extraThink": 3,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which centre square is darker?"
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Two grey squares. One sits on a dark background, the other on a light one."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the proof."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "The left square is really darker."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Your brain judges grey by what surrounds it, not by the grey itself. This time the difference is real, so measuring beats guessing both ways."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Trust the ruler, not your eyes. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which square is darker? A grey square sits on a dark background on one side and on a…",
+  "description": "A grey square sits on a dark background on one side and on a light background on the other. Which centre square is darker?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "illusion"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-29-1",
+  "date": "2026-12-29",
+  "slot": 1,
+  "family": "cube-net",
+  "seed": 405010733,
+  "key": "cube-net:opposite:000111212232:1:452301",
+  "idea": "cube-net:opposite",
+  "experiment": 46,
+  "hook": "dare",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "This flat pattern folds into a cube. One of its faces carries a star, and every face has its own colour."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which colour ends up on the face opposite the star?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch it fold."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Orange is on the opposite side from the star."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "As the squares wrap around, the orange face swings round to the far side. Opposite faces never share an edge."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "In a row of three squares, the first and the last end up on opposite sides. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Opposite the star? This flat pattern folds into a cube",
+  "description": "This flat pattern folds into a cube. One face has a star. Which colour ends up on the face opposite the star?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "cubenet"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-29-2",
+  "date": "2026-12-29",
+  "slot": 2,
+  "family": "projectile",
+  "seed": 919736465,
+  "key": "projectile:pair:15:20-70:Same distance|Ball A|Ball B",
+  "idea": "projectile:pair",
+  "experiment": 47,
+  "hook": "setup",
+  "length": "short",
+  "extraThink": -3,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Two balls are launched at the same speed, 15 meters per second. Ball A goes up at 20 degrees, ball B at 70 degrees. No air resistance."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which one lands farther away?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch what actually happens."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "They land at the same spot, about 15 meters away."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The low shot moves forward faster but is in the air for less time. The high shot moves forward slower but stays up longer. Whenever the two angles add up to ninety degrees, these exactly balance."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Two angles that add up to ninety degrees give the same range. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which lands farther? Two balls are launched from level ground at the same speed, 15 m/s:…",
+  "description": "Two balls are launched from level ground at the same speed, 15 m/s: A at 20°, B at 70°. No air resistance. Which lands farther away?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "projectile"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-29-3",
+  "date": "2026-12-29",
+  "slot": 3,
+  "family": "time-puzzle",
+  "seed": 66424685,
+  "key": "time-puzzle:friday-13:1980",
+  "idea": "time-puzzle:friday-13",
+  "experiment": 48,
+  "hook": "question",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Pick one, two, or three."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Friday the thirteenth. How many times does it happen in 1980?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch it work out."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "It happens once, in June."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Check what weekday the thirteenth falls on in each of the twelve months. Every year has at least one Friday the thirteenth, and no year has more than three."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "The calendar repeats in a pattern, so the unlucky day always comes back. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Unlucky days? How many times does Friday the 13th happen in the year 1980?",
+  "description": "How many times does Friday the 13th happen in the year 1980?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "timepuzzle"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-30-1",
+  "date": "2026-12-30",
+  "slot": 1,
+  "family": "sort-race",
+  "seed": 1728581146,
+  "key": "sort-race:nearly:selection+bubble+quick:213465879",
+  "idea": "sort-race:nearly",
+  "experiment": 49,
+  "hook": "dare",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "These 9 bars are almost sorted already. Three sorting algorithms race on the very same bars."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Score is comparisons plus moves. Selection sort, Bubble sort, or Quick sort: which finishes first?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the race."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Bubble sort finishes first with 18 steps. The others took 39 and 29."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Bubble sort only swaps neighbours, but it stops after the first pass with no swap, so a nearly sorted row is almost free."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Count the work, not the reputation. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Nearly sorted trap: 9 bars are almost in order, with just a couple of neighbours swapped",
+  "description": "9 bars are almost in order, with just a couple of neighbours swapped. Three sorting algorithms race to sort the same bars. Score = comparisons plus moves, and the lowest score finishes first. Which finishes first?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "sortrace"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
+ },
+ {
+  "id": "2026-12-30-2",
+  "date": "2026-12-30",
+  "slot": 2,
+  "family": "matchsticks",
+  "seed": 924822524,
+  "key": "matchsticks:remove:4+1=6>4+1=5",
+  "idea": "matchsticks:remove",
+  "experiment": 50,
+  "hook": "setup",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "This equation is built from matchsticks, and it is wrong: 4 plus 1 equals 6."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Remove exactly one stick to fix it. Which equation do you get?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the stick."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "You get 4 plus 1 equals 5."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "One stick comes out: the 6 becomes 5. Now both sides match."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Check every symbol, not only the digits. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Remove one matchstick: This equation is made of matchsticks, and it is wrong: 4 + 1 = 6",
+  "description": "This equation is made of matchsticks, and it is wrong: 4 + 1 = 6. Remove exactly one matchstick to make it true. Which equation do you get?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "matchsticks"
+  ],
+  "wording": "template",
+  "status": "queued",
+  "platforms": {}
  }
 ]
