@@ -4428,5 +4428,72 @@
    }
   },
   "seconds": 37.36666666666667
+ },
+ {
+  "id": "2026-12-28-2",
+  "date": "2026-12-28",
+  "slot": 2,
+  "family": "geo-size",
+  "seed": 1941340495,
+  "key": "geo-size:fits:BDI:GHA",
+  "idea": "geo-size:fits",
+  "experiment": 44,
+  "hook": "setup",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Burundi covers 27 thousand square kilometers. Ghana covers 240 thousand square kilometers."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "How many times would Burundi fit inside Ghana?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the small country fill the big one."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "About 9 times."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Divide the big area by the small one and you get 8.8, so Burundi fits about 9 times."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Ghana is about 9 times the size of Burundi. Follow for a new map puzzle every day."
+   }
+  ],
+  "title": "How many times? How many times would Burundi fit inside Ghana, going by land area?",
+  "description": "How many times would Burundi fit inside Ghana, going by land area?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "geosize"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "ofybafYoS90",
+    "url": "https://youtu.be/ofybafYoS90"
+   }
+  },
+  "seconds": 43.36666666666667
  }
 ]
