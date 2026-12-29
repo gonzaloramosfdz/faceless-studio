@@ -4562,5 +4562,77 @@
    }
   },
   "seconds": 37.56666666666667
+ },
+ {
+  "id": "2026-12-29-1",
+  "date": "2026-12-29",
+  "slot": 1,
+  "family": "cube-net",
+  "seed": 405010733,
+  "key": "cube-net:opposite:000111212232:1:452301",
+  "idea": "cube-net:opposite",
+  "experiment": 46,
+  "hook": "dare",
+  "length": "long",
+  "extraThink": 4,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "This flat pattern folds into a cube. One of its faces carries a star, and every face has its own colour."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which colour ends up on the face opposite the star?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch it fold."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Orange is on the opposite side from the star."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "As the squares wrap around, the orange face swings round to the far side. Opposite faces never share an edge."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "In a row of three squares, the first and the last end up on opposite sides. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Opposite the star? This flat pattern folds into a cube",
+  "description": "This flat pattern folds into a cube. One face has a star. Which colour ends up on the face opposite the star?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "cubenet"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "3HksMvfLVps",
+    "url": "https://youtu.be/3HksMvfLVps"
+   }
+  },
+  "seconds": 47.6
  }
 ]
