@@ -4701,5 +4701,72 @@
    }
   },
   "seconds": 45.86666666666667
+ },
+ {
+  "id": "2026-12-29-3",
+  "date": "2026-12-29",
+  "slot": 3,
+  "family": "time-puzzle",
+  "seed": 66424685,
+  "key": "time-puzzle:friday-13:1980",
+  "idea": "time-puzzle:friday-13",
+  "experiment": 48,
+  "hook": "question",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Pick one, two, or three."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Friday the thirteenth. How many times does it happen in 1980?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch it work out."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "It happens once, in June."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Check what weekday the thirteenth falls on in each of the twelve months. Every year has at least one Friday the thirteenth, and no year has more than three."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "The calendar repeats in a pattern, so the unlucky day always comes back. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Unlucky days? How many times does Friday the 13th happen in the year 1980?",
+  "description": "How many times does Friday the 13th happen in the year 1980?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "timepuzzle"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "9F2gsjc1qOI",
+    "url": "https://youtu.be/9F2gsjc1qOI"
+   }
+  },
+  "seconds": 35.6
  }
 ]
