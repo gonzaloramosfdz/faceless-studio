@@ -4768,5 +4768,77 @@
    }
   },
   "seconds": 35.6
+ },
+ {
+  "id": "2026-12-30-1",
+  "date": "2026-12-30",
+  "slot": 1,
+  "family": "sort-race",
+  "seed": 1728581146,
+  "key": "sort-race:nearly:selection+bubble+quick:213465879",
+  "idea": "sort-race:nearly",
+  "experiment": 49,
+  "hook": "dare",
+  "length": "short",
+  "extraThink": -4,
+  "lines": [
+   {
+    "id": "h0",
+    "kind": "hook",
+    "text": "Bet you can't get this one."
+   },
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "These 9 bars are almost sorted already. Three sorting algorithms race on the very same bars."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Score is comparisons plus moves. Selection sort, Bubble sort, or Quick sort: which finishes first?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the race."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Bubble sort finishes first with 18 steps. The others took 39 and 29."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Bubble sort only swaps neighbours, but it stops after the first pass with no swap, so a nearly sorted row is almost free."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Count the work, not the reputation. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Nearly sorted trap: 9 bars are almost in order, with just a couple of neighbours swapped",
+  "description": "9 bars are almost in order, with just a couple of neighbours swapped. Three sorting algorithms race to sort the same bars. Score = comparisons plus moves, and the lowest score finishes first. Which finishes first?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "sortrace"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "tw_9snWFdPc",
+    "url": "https://youtu.be/tw_9snWFdPc"
+   }
+  },
+  "seconds": 43.7
  }
 ]
