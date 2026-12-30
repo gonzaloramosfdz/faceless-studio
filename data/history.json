@@ -4840,5 +4840,72 @@
    }
   },
   "seconds": 43.7
+ },
+ {
+  "id": "2026-12-30-2",
+  "date": "2026-12-30",
+  "slot": 2,
+  "family": "matchsticks",
+  "seed": 924822524,
+  "key": "matchsticks:remove:4+1=6>4+1=5",
+  "idea": "matchsticks:remove",
+  "experiment": 50,
+  "hook": "setup",
+  "length": "standard",
+  "extraThink": 0,
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "This equation is built from matchsticks, and it is wrong: 4 plus 1 equals 6."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Remove exactly one stick to fix it. Which equation do you get?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the stick."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "You get 4 plus 1 equals 5."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "One stick comes out: the 6 becomes 5. Now both sides match."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Check every symbol, not only the digits. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Remove one matchstick: This equation is made of matchsticks, and it is wrong: 4 + 1 = 6",
+  "description": "This equation is made of matchsticks, and it is wrong: 4 + 1 = 6. Remove exactly one matchstick to make it true. Which equation do you get?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "matchsticks"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "xrK54NZoFmE",
+    "url": "https://youtu.be/xrK54NZoFmE"
+   }
+  },
+  "seconds": 35.43333333333333
  }
 ]
