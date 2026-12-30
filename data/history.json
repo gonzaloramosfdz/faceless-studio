@@ -4907,5 +4907,70 @@
    }
   },
   "seconds": 35.43333333333333
+ },
+ {
+  "id": "2026-12-30-1",
+  "date": "2026-12-30",
+  "slot": 1,
+  "family": "geo-borders",
+  "seed": 1644333600,
+  "key": "geo-borders:most-of-three:ITA:BEN:DEU",
+  "idea": "geo-borders:most-of-three",
+  "hook": "setup",
+  "length": "standard",
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Here are Italy, Benin and Germany."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which one has the most land neighbours?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch each one count its neighbours."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Germany does, with 9 neighbours."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Italy has 6 neighbours and Benin has 4 neighbours. Germany borders Austria, Belgium, Switzerland, Czechia, Denmark, France, Luxembourg, Netherlands and Poland."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "More borders means more neighbours to trade and travel with. Follow for a new map puzzle every day."
+   }
+  ],
+  "title": "Most neighbours? Which of these has the most land neighbours: Italy, Benin or Germany?",
+  "description": "Which of these has the most land neighbours: Italy, Benin or Germany?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "geoborders"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "1NEh2I0baPc",
+    "url": "https://youtu.be/1NEh2I0baPc"
+   }
+  },
+  "seconds": 36.8
  }
 ]
