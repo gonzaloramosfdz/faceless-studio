@@ -5102,5 +5102,70 @@
    }
   },
   "seconds": 38.36666666666667
+ },
+ {
+  "id": "2026-12-31-2",
+  "date": "2026-12-31",
+  "slot": 2,
+  "family": "make-number",
+  "seed": 608598272,
+  "key": "make-number:insert-signs:8:119",
+  "idea": "make-number:insert-signs",
+  "hook": "setup",
+  "length": "standard",
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Take the digits 1 to 8 in order. Put a plus, a minus or nothing between each pair, so 1 and 2 can join into 12."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "How many different ways give a total of 119?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "There are exactly 4 ways. One of them is 1 minus 2 plus 3 plus 45 minus 6 plus 78."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Each of the 7 gaps has 3 choices, so there are 2187 combinations. A computer checked them all, and 4 reach 119."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Small choices multiply fast. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Sign puzzle: How many ways can 1 2 3 4 5 6 7 8 make 119?",
+  "description": "How many ways can 1 2 3 4 5 6 7 8 make 119? Put a plus, a minus or nothing between the digits, so 1 and 2 can join to make 12.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "makenumber"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "icQ55kIGbok",
+    "url": "https://youtu.be/icQ55kIGbok"
+   }
+  },
+  "seconds": 50.36666666666667
  }
 ]
