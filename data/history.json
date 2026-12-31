@@ -5037,5 +5037,70 @@
    }
   },
   "seconds": 38.56666666666667
+ },
+ {
+  "id": "2026-12-31-1",
+  "date": "2026-12-31",
+  "slot": 1,
+  "family": "galton",
+  "seed": 1362549555,
+  "key": "galton:tilt:6r31b:1362549555000",
+  "idea": "galton:tilt",
+  "hook": "setup",
+  "length": "standard",
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "31 balls fall through 6 rows of pegs. At every peg, a ball goes left or right."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "But the board is tilted: a ball goes left more often. Which bin gets the most balls?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the balls fall."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Bin 3 gets the most, with 12 balls."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "The tilt pushes the pile left, so the peak moves away from the middle."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "The pile is chance, but the shape is not. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which bin wins? 31 balls fall through 6 rows of pegs, going left or right by chance at…",
+  "description": "31 balls fall through 6 rows of pegs, going left or right by chance at each peg. The board is tilted: each ordinary peg sends a ball left 65 percent of the time. Bins are numbered 1 to 7 from the left. Which bin gets the most balls?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "galton"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "_9lOS6iN5Hc",
+    "url": "https://youtu.be/_9lOS6iN5Hc"
+   }
+  },
+  "seconds": 38.36666666666667
  }
 ]
