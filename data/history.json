@@ -5232,5 +5232,70 @@
    }
   },
   "seconds": 50.93333333333333
+ },
+ {
+  "id": "2027-01-01-2",
+  "date": "2027-01-01",
+  "slot": 2,
+  "family": "data-growth",
+  "seed": 1871397511,
+  "key": "data-growth:urban-growth:2000:COD-KIR-LIE",
+  "idea": "data-growth:urban-growth",
+  "hook": "setup",
+  "length": "standard",
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "Three countries: Liechtenstein, Kiribati and DR Congo. We follow their share of people living in cities from 2000 to 2023, using World Bank numbers."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "Which one gained the most points?"
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the lines."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "Kiribati."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "Its share of people living in cities rose by 18.2 percentage points since 2000. DR Congo rose by 9.5 percentage points and Liechtenstein fell by 0.3 percentage points."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "Source: the World Bank. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Which grew more? Between 2000 and 2023, which country's share of people living in cities…",
+  "description": "Between 2000 and 2023, which country's share of people living in cities gained the most points?\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "datagrowth"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "AzTo0hm1cXQ",
+    "url": "https://youtu.be/AzTo0hm1cXQ"
+   }
+  },
+  "seconds": 45.43333333333333
  }
 ]
