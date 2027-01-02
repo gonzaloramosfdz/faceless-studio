@@ -5297,5 +5297,70 @@
    }
   },
   "seconds": 45.43333333333333
+ },
+ {
+  "id": "2027-01-02-1",
+  "date": "2027-01-02",
+  "slot": 1,
+  "family": "mental-math",
+  "seed": 1590577647,
+  "key": "mental-math:near-100:91:95",
+  "idea": "mental-math:near-100",
+  "hook": "setup",
+  "length": "standard",
+  "lines": [
+   {
+    "id": "h1",
+    "kind": "hook",
+    "text": "What is 91 times 95? Both numbers are close to a hundred."
+   },
+   {
+    "id": "h2",
+    "kind": "hook",
+    "text": "That makes it a two second trick."
+   },
+   {
+    "id": "s0",
+    "kind": "step",
+    "step": 0,
+    "text": "Lock in your answer. Now watch the trick."
+   },
+   {
+    "id": "s1",
+    "kind": "step",
+    "step": 1,
+    "text": "It is 8645."
+   },
+   {
+    "id": "s2",
+    "kind": "step",
+    "step": 2,
+    "text": "You are 9 and 5 under a hundred. Take 5 from 91 to get 86. Multiply the gaps, 9 times 5, to get 45. Join them."
+   },
+   {
+    "id": "f1",
+    "kind": "final",
+    "text": "The closer to a hundred, the easier it gets. Follow for a new puzzle every day."
+   }
+  ],
+  "title": "Mental math race: 91 × 95 in your head",
+  "description": "91 × 95 in your head. No pen, no calculator.\n\nPause, pick your answer, then watch what really happens.\nA new physics puzzle twice a day.\n\nVoice and script assistance are AI-generated. The physics is computed and checked by code.",
+  "tags": [
+   "physics",
+   "puzzle",
+   "science",
+   "brainteaser",
+   "mentalmath"
+  ],
+  "wording": "template",
+  "status": "published",
+  "platforms": {
+   "youtube": {
+    "state": "published",
+    "id": "QFtux7tvQp0",
+    "url": "https://youtu.be/QFtux7tvQp0"
+   }
+  },
+  "seconds": 39.266666666666666
  }
 ]
